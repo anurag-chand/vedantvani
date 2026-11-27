@@ -47,7 +47,7 @@ export const TRADITIONS = [
     name: 'Itihāsas (Epics)',
     sanskrit: 'इतिहास',
     subtitle: 'Canonical Epics of Dharma',
-    description: 'Explore the monumental narratives of Sanātana Dharma: the Adhyātma Rāmāyaṇa (Brahmāṇḍa Purāṇa) and the Śrīmad Bhagavad Gītā (Mahābhārata) with non-dual Advaita realization.',
+    description: 'Explore the monumental narratives of Sanātana Dharma: Śrīmad Vālmīki Rāmāyaṇa (23,504 verses, 648 sargas), Adhyātma Rāmāyaṇa (4,247 verses), and Śrīmad Bhagavad Gītā (701 verses).',
     icon: '⚔️',
     gradient: 'from-orange-500/20 via-amber-500/10 to-transparent',
     color: '#d4af37',

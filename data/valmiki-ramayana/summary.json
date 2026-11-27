@@ -1,0 +1,3967 @@
+{
+  "id": "valmiki-ramayana",
+  "title": "Śrīmad Vālmīki Rāmāyaṇam",
+  "title_sanskrit": "श्रीमद्वाल्मीकिरामायणम्",
+  "category": "Canonical Sanskrit Epics (Ādikāvya)",
+  "tradition": "itihasa",
+  "author": "Maharṣi Vālmīki (महर्षि वाल्मीकिः)",
+  "source": "Southern Recension collated with Baroda Critical Edition",
+  "total_kandas": 7,
+  "total_sargas": 648,
+  "total_verses": 23504,
+  "description": "The foundational epic (Ādikāvya) of classical Sanskrit literature composed by Maharṣi Vālmīki in 24,000 verses. Presented in complete 7 Kāṇḍas and 648 Sargas, collated line-by-line against the Baroda Critical Edition, complete with first-principles metrical scansion (Chando-vimarśaḥ), textual variants (Pāṭhabhedaḥ), word-by-word Pāṇinian grammar (Vyākaraṇam), exegesis from the Three Classical Commentaries (Tilaka, Bhūṣaṇa, and Śiromaṇi), and metered Sanskrit chant audio powered by Vāgdhenu (IISc).",
+  "description_hindi": "महर्षि वाल्मीकि द्वारा प्रणीत संस्कृत साहित्य का परम आदि काव्य—श्रीमद्वाल्मीकिरामायणम्। सम्पूर्ण ७ काण्ड, ६४८ सर्ग एवं २४,००० श्लोकों का प्रामाणिक पाठ, बड़ौदा क्रिटिकल एडिशन के साथ पाठ-संवाद, छन्दोविमर्श, व्याकरण, तीन प्रमुख शास्त्रीय टीकाओं (तिलक, भूषण, शिरोमणि) का सार तथा वाग्धेनु द्वारा प्रस्तुत स्वर-बद्ध छन्दोमय मन्त्र-गान।",
+  "kandas": [
+    {
+      "kanda": 1,
+      "name": "Bālakāṇḍa",
+      "name_sanskrit": "बालकाण्डम्",
+      "total_sargas": 77,
+      "total_verses": 2270,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "श्रीसङ्क्षेपरामायणम्",
+          "title_iast": "Saṅkṣepa-Rāmāyaṇam",
+          "verse_count": 100
+        },
+        {
+          "sarga": 2,
+          "title_dev": "ब्रह्मवरप्रदानम्",
+          "title_iast": "Brahmavarapradānam",
+          "verse_count": 43
+        },
+        {
+          "sarga": 3,
+          "title_dev": "काव्यार्थानुक्रमणी",
+          "title_iast": "Kāvyārthānukramaṇī",
+          "verse_count": 39
+        },
+        {
+          "sarga": 4,
+          "title_dev": "कुशलवगानोपक्रमः",
+          "title_iast": "Kuśalava-gānopakramaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 5,
+          "title_dev": "अयोध्यावर्णनम्",
+          "title_iast": "Ayodhyā-varṇanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 6,
+          "title_dev": "दशरथराज्यवर्णनम्",
+          "title_iast": "Daśaratharājya-varṇanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 7,
+          "title_dev": "अमात्यवर्णनम्",
+          "title_iast": "Amātya-varṇanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 8,
+          "title_dev": "अश्वमेधनिश्चयः",
+          "title_iast": "Aśvamedha-niścayaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 9,
+          "title_dev": "ऋश्यशृङ्गोपाख्यानोपक्रमः",
+          "title_iast": "Ṛśyaśṛṅgopākhyānopakramaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 10,
+          "title_dev": "ऋश्यशृङ्गानयनम्",
+          "title_iast": "Ṛśyaśṛṅgānayanam",
+          "verse_count": 33
+        },
+        {
+          "sarga": 11,
+          "title_dev": "ऋष्यशृङ्गागमनम्",
+          "title_iast": "Ṛṣyaśṛṅgāgamanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 12,
+          "title_dev": "अश्वमेधप्रस्तावः",
+          "title_iast": "Aśvamedha-prastāvaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 13,
+          "title_dev": "अश्वमेधसम्भाराः",
+          "title_iast": "Aśvamedha-sambhārāḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 14,
+          "title_dev": "अश्वमेधयज्ञः",
+          "title_iast": "Aśvamedha-yajñaḥ",
+          "verse_count": 60
+        },
+        {
+          "sarga": 15,
+          "title_dev": "पुत्रकामेष्टिः",
+          "title_iast": "Putrakāmeṣṭiḥ",
+          "verse_count": 34
+        },
+        {
+          "sarga": 16,
+          "title_dev": "पायसप्रदानम्",
+          "title_iast": "Pāyasa-pradānam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 17,
+          "title_dev": "वानरांशावतरणम्",
+          "title_iast": "Vānarāṃśāvataraṇam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 18,
+          "title_dev": "श्रीरामावतारः",
+          "title_iast": "Śrī-Rāmāvatāraḥ",
+          "verse_count": 59
+        },
+        {
+          "sarga": 19,
+          "title_dev": "विश्वामित्रवाक्यम्",
+          "title_iast": "Viśvāmitra-vākyam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 20,
+          "title_dev": "दशरथवाक्यम्",
+          "title_iast": "Daśaratha-vākyam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 21,
+          "title_dev": "वसिष्ठवाक्यम्",
+          "title_iast": "Vasiṣṭha-vākyam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 22,
+          "title_dev": "बलातिबलाप्रदानम्",
+          "title_iast": "Balātibalā-pradānam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 23,
+          "title_dev": "कामाश्रमवासः",
+          "title_iast": "Kāmāśrama-vāsaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 24,
+          "title_dev": "ताटकावनप्रवेशः",
+          "title_iast": "Tāṭakāvana-praveśaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 25,
+          "title_dev": "ताटकावृत्तान्तः",
+          "title_iast": "Tāṭakā-vṛttāntaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 26,
+          "title_dev": "ताटकावधः",
+          "title_iast": "Tāṭakā-vadhaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 27,
+          "title_dev": "दिव्यास्त्रप्रदानम्",
+          "title_iast": "Divyāstra-pradānam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 28,
+          "title_dev": "संहारास्त्रप्रदानम्",
+          "title_iast": "Saṃhārāstra-pradānam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 29,
+          "title_dev": "सिद्धाश्रमप्रवेशः",
+          "title_iast": "Siddhāśrama-praveśaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 30,
+          "title_dev": "यागसंरक्षणम्",
+          "title_iast": "Yāga-saṃrakṣaṇam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 31,
+          "title_dev": "मिथिलाप्रस्थानम्",
+          "title_iast": "Mithilā-prasthānam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 32,
+          "title_dev": "कुशनाभकन्यावृत्तान्तः",
+          "title_iast": "Kuśanābhakanyā-vṛttāntaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 33,
+          "title_dev": "ब्रह्मदत्तविवाहः",
+          "title_iast": "Brahmadatta-vivāhaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 34,
+          "title_dev": "विश्वामित्रवंशकीर्तनम्",
+          "title_iast": "Viśvāmitravaṃśa-kīrtanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 35,
+          "title_dev": "गङ्गोत्पत्तिप्रस्तावः",
+          "title_iast": "Gaṅgotpatti-prastāvaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 36,
+          "title_dev": "उमाशापः",
+          "title_iast": "Umā-śāpaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 37,
+          "title_dev": "कुमारसंभवः",
+          "title_iast": "Kumāra-sambhavaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 38,
+          "title_dev": "सगरपुत्रोत्पत्तिः",
+          "title_iast": "Sagaraputrotpattiḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 39,
+          "title_dev": "यज्ञाश्वापहारः",
+          "title_iast": "Yajñāśvāpahāraḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 40,
+          "title_dev": "सगरपुत्रदाहः",
+          "title_iast": "Sagaraputra-dāhaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 41,
+          "title_dev": "अंशुमदागमनम्",
+          "title_iast": "Aṃśumad-āgamanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 42,
+          "title_dev": "भगीरथतपः",
+          "title_iast": "Bhagīratha-tapaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 43,
+          "title_dev": "गङ्गावतरणम्",
+          "title_iast": "Gaṅgāvataraṇam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 44,
+          "title_dev": "सगरपुत्रोद्धारः",
+          "title_iast": "Sagaraputroddhāraḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 45,
+          "title_dev": "अमृतमन्थनम्",
+          "title_iast": "Amṛta-manthanam",
+          "verse_count": 45
+        },
+        {
+          "sarga": 46,
+          "title_dev": "दितिगर्भविदारणम्",
+          "title_iast": "Ditigarbha-vidāraṇam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 47,
+          "title_dev": "विशालाप्रवेशः",
+          "title_iast": "Viśālā-praveśaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 48,
+          "title_dev": "अहल्याशापः",
+          "title_iast": "Ahalyā-śāpaḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 49,
+          "title_dev": "अहल्याशापमोचनम्",
+          "title_iast": "Ahalyā-śāpamocanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 50,
+          "title_dev": "मिथिलागमनम्",
+          "title_iast": "Mithilā-gamanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 51,
+          "title_dev": "शतानन्दवाक्यम्",
+          "title_iast": "Śatānanda-vākyam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 52,
+          "title_dev": "वसिष्ठातिथ्यम्",
+          "title_iast": "Vasiṣṭhātithyam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 53,
+          "title_dev": "शबलायाचनम्",
+          "title_iast": "Śabalā-yācanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 54,
+          "title_dev": "शबलापहारः",
+          "title_iast": "Śabalāpahāraḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 55,
+          "title_dev": "विश्वामित्रपुत्रवधः",
+          "title_iast": "Viśvāmitraputra-vadhaḥ",
+          "verse_count": 28
+        },
+        {
+          "sarga": 56,
+          "title_dev": "ब्रह्मबलप्रशंसा",
+          "title_iast": "Brahmabala-praśaṃsā",
+          "verse_count": 24
+        },
+        {
+          "sarga": 57,
+          "title_dev": "त्रिशङ्कुयाजनाभ्यर्थना",
+          "title_iast": "Triśaṅkuyājanābhyarthanā",
+          "verse_count": 22
+        },
+        {
+          "sarga": 58,
+          "title_dev": "त्रिशङ्कुशापः",
+          "title_iast": "Triśaṅku-śāpaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 59,
+          "title_dev": "वासिष्ठशापः",
+          "title_iast": "Vāsiṣṭha-śāpaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 60,
+          "title_dev": "त्रिशङ्कुस्वर्गनिर्माणम्",
+          "title_iast": "Triśaṅkusvarga-nirmāṇam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 61,
+          "title_dev": "शुनःशेपक्रयः",
+          "title_iast": "Śunaḥśepa-krayaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 62,
+          "title_dev": "शुनःशेपमोक्षः",
+          "title_iast": "Śunaḥśepa-mokṣaḥ",
+          "verse_count": 28
+        },
+        {
+          "sarga": 63,
+          "title_dev": "मेनकाप्रलोभनम्",
+          "title_iast": "Menakā-pralobhanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 64,
+          "title_dev": "रम्भाशापः",
+          "title_iast": "Rambhā-śāpaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 65,
+          "title_dev": "ब्रह्मर्षित्वलाभः",
+          "title_iast": "Brahmarṣitva-lābhaḥ",
+          "verse_count": 40
+        },
+        {
+          "sarga": 66,
+          "title_dev": "सीतोत्पत्तिः",
+          "title_iast": "Sītotpattiḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 67,
+          "title_dev": "शिवधनुर्भङ्गः",
+          "title_iast": "Śivadhanur-bhaṅgaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 68,
+          "title_dev": "जनकदूतवाक्यम्",
+          "title_iast": "Janakadūta-vākyam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 69,
+          "title_dev": "दशरथमिथिलागमनम्",
+          "title_iast": "Daśaratha-Mithilāgamanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 70,
+          "title_dev": "इक्ष्वाकुवंशकीर्तनम्",
+          "title_iast": "Ikṣvākuvaṃśa-kīrtanam",
+          "verse_count": 45
+        },
+        {
+          "sarga": 71,
+          "title_dev": "जनकवंशकीर्तनम्",
+          "title_iast": "Janakavaṃśa-kīrtanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 72,
+          "title_dev": "गोदानमङ्गलम्",
+          "title_iast": "Godāna-maṅgalam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 73,
+          "title_dev": "सीतादिविवाहः",
+          "title_iast": "Sītādi-vivāhaḥ",
+          "verse_count": 40
+        },
+        {
+          "sarga": 74,
+          "title_dev": "भार्गवागमनम्",
+          "title_iast": "Bhārgavāgamanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 75,
+          "title_dev": "जामदग्न्यवाक्यम्",
+          "title_iast": "Jāmadagnya-vākyam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 76,
+          "title_dev": "जामदग्न्यगर्वभङ्गः",
+          "title_iast": "Jāmadagnya-garvabhaṅgaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 77,
+          "title_dev": "अयोध्याप्रत्यागमनम्",
+          "title_iast": "Ayodhyā-pratyāgamanam",
+          "verse_count": 29
+        }
+      ]
+    },
+    {
+      "kanda": 2,
+      "name": "Ayodhyākāṇḍa",
+      "name_sanskrit": "अयोध्याकाण्डम्",
+      "total_sargas": 119,
+      "total_verses": 4302,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "रामगुणवर्णनम् — अभिषेकमन्त्रणा",
+          "title_iast": "Rāmaguṇa-varṇanam — Abhiṣeka-mantraṇā",
+          "verse_count": 51
+        },
+        {
+          "sarga": 2,
+          "title_dev": "पौरसभासम्मेलनम् — पौरप्रार्थना",
+          "title_iast": "Paurasabhā-sammelanam — Paura-prārthanā",
+          "verse_count": 54
+        },
+        {
+          "sarga": 3,
+          "title_dev": "अभिषेकसम्भारविधिः — रामोपदेशः",
+          "title_iast": "Abhiṣeka-sambhāravidhiḥ — Rāmopadeśaḥ",
+          "verse_count": 49
+        },
+        {
+          "sarga": 4,
+          "title_dev": "श्वोभिषेकनिवेदनम् — कौसल्याशीर्वादः",
+          "title_iast": "Śvo'bhiṣeka-nivedanam — Kausalyāśīrvādaḥ",
+          "verse_count": 45
+        },
+        {
+          "sarga": 5,
+          "title_dev": "वसिष्ठोपदेशः — रामसीतोपवासः",
+          "title_iast": "Vasiṣṭhopadeśaḥ — Rāmasītopavāsaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 6,
+          "title_dev": "नारायणार्चनम् — पुरालङ्कारः",
+          "title_iast": "Nārāyaṇārcanam — Purālaṅkāraḥ",
+          "verse_count": 28
+        },
+        {
+          "sarga": 7,
+          "title_dev": "मन्थराप्रलापः — कैकेयीसन्तोषः",
+          "title_iast": "Mantharā-pralāpaḥ — Kaikeyī-santoṣaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 8,
+          "title_dev": "मन्थराकृतकैकेयीभेदः",
+          "title_iast": "Mantharākṛta-Kaikeyī-bhedaḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 9,
+          "title_dev": "कैकेयीकोपागारप्रवेशः",
+          "title_iast": "Kaikeyī-kopāgāra-praveśaḥ",
+          "verse_count": 66
+        },
+        {
+          "sarga": 10,
+          "title_dev": "दशरथस्य कोपागारप्रवेशः — कैकेयीसान्त्वनम्",
+          "title_iast": "Daśarathasya Kopāgāra-praveśaḥ — Kaikeyī-sāntvanam",
+          "verse_count": 40
+        },
+        {
+          "sarga": 11,
+          "title_dev": "कैकेयीवरद्वययाचनम्",
+          "title_iast": "Kaikeyī-varadvaya-yācanam",
+          "verse_count": 29
+        },
+        {
+          "sarga": 12,
+          "title_dev": "दशरथविलापः — कैकेयीनिन्दा",
+          "title_iast": "Daśaratha-vilāpaḥ — Kaikeyī-nindā",
+          "verse_count": 112
+        },
+        {
+          "sarga": 13,
+          "title_dev": "दशरथकृपणविलापः",
+          "title_iast": "Daśaratha-kṛpaṇa-vilāpaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 14,
+          "title_dev": "कैकेयीनिर्बन्धः — सुमन्त्रप्रेषणम्",
+          "title_iast": "Kaikeyī-nirbandhaḥ — Sumantra-preṣaṇam",
+          "verse_count": 69
+        },
+        {
+          "sarga": 15,
+          "title_dev": "अभिषेकसम्भारसज्जीकरणम् — सुमन्त्रप्रस्थानम्",
+          "title_iast": "Abhiṣeka-sambhāra-sajjīkaraṇam — Sumantra-prasthānam",
+          "verse_count": 48
+        },
+        {
+          "sarga": 16,
+          "title_dev": "सुमन्त्ररामसंवादः — राजभवनप्रस्थानम्",
+          "title_iast": "Sumantra-Rāma-saṃvādaḥ — Rājabhavana-prasthānam",
+          "verse_count": 47
+        },
+        {
+          "sarga": 17,
+          "title_dev": "राजमार्गविभूतिदर्शनम्",
+          "title_iast": "Rājamārga-vibhūti-darśanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 18,
+          "title_dev": "कैकेयीरामसंवादः — वरद्वयकथनम्",
+          "title_iast": "Kaikeyī-Rāma-saṃvādaḥ — Varadvaya-kathanam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 19,
+          "title_dev": "रामस्य वनवासप्रतिज्ञा",
+          "title_iast": "Rāmasya Vanavāsa-pratijñā",
+          "verse_count": 40
+        },
+        {
+          "sarga": 20,
+          "title_dev": "कौसल्याभवनप्रवेशः — कौसल्याविलापः",
+          "title_iast": "Kausalyā-bhavana-praveśaḥ — Kausalyā-vilāpaḥ",
+          "verse_count": 55
+        },
+        {
+          "sarga": 21,
+          "title_dev": "लक्ष्मणरोषः — रामकृतानुनयः",
+          "title_iast": "Lakṣmaṇa-roṣaḥ — Rāmakṛtānunayaḥ",
+          "verse_count": 64
+        },
+        {
+          "sarga": 22,
+          "title_dev": "दैवप्रभाववर्णनम् — अभिषेकनिवर्तनम्",
+          "title_iast": "Daiva-prabhāva-varṇanam — Abhiṣeka-nivartanam",
+          "verse_count": 30
+        },
+        {
+          "sarga": 23,
+          "title_dev": "लक्ष्मणपौरुषवादः — रामधर्मनिश्चयः",
+          "title_iast": "Lakṣmaṇa-pauruṣavādaḥ — Rāma-dharma-niścayaḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 24,
+          "title_dev": "कौसल्यानुगमनप्रार्थना — पातिव्रत्योपदेशः",
+          "title_iast": "Kausalyānugamana-prārthanā — Pātivratyopadeśaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 25,
+          "title_dev": "कौसल्याकृतमङ्गलाशासनम्",
+          "title_iast": "Kausalyākṛta-maṅgalāśāsanam",
+          "verse_count": 47
+        },
+        {
+          "sarga": 26,
+          "title_dev": "सीतारामसंवादः — वनवासकथनम्",
+          "title_iast": "Sītā-Rāma-saṃvādaḥ — Vanavāsa-kathanam",
+          "verse_count": 38
+        },
+        {
+          "sarga": 27,
+          "title_dev": "सीतायाः सहगमनप्रार्थना",
+          "title_iast": "Sītāyāḥ Sahagamana-prārthanā",
+          "verse_count": 24
+        },
+        {
+          "sarga": 28,
+          "title_dev": "वनवासदुःखकीर्तनम्",
+          "title_iast": "Vanavāsa-duḥkha-kīrtanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 29,
+          "title_dev": "सीतायाः सहगमननिर्बन्धः",
+          "title_iast": "Sītāyāḥ Sahagamana-nirbandhaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 30,
+          "title_dev": "सीतानुज्ञापनम्",
+          "title_iast": "Sītānujñāpanam",
+          "verse_count": 47
+        },
+        {
+          "sarga": 31,
+          "title_dev": "लक्ष्मणानुज्ञापनम्",
+          "title_iast": "Lakṣmaṇānujñāpanam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 32,
+          "title_dev": "सुयज्ञादिभ्यो गोधनादिदानम् — त्रिजटगवादिदानम्",
+          "title_iast": "Suyajñādibhyo Godhanādi-dānam — Trijaṭa-gavādi-dānam",
+          "verse_count": 45
+        },
+        {
+          "sarga": 33,
+          "title_dev": "पौरप्रलापः — दशरथभवनगमनम्",
+          "title_iast": "Paura-pralāpaḥ — Daśaratha-bhavana-gamanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 34,
+          "title_dev": "दशरथरामसंवादः — पितृमूर्च्छा",
+          "title_iast": "Daśaratha-Rāma-saṃvādaḥ — Pitṛ-mūrcchā",
+          "verse_count": 61
+        },
+        {
+          "sarga": 35,
+          "title_dev": "सुमन्त्रकृतकैकेयीनिन्दा",
+          "title_iast": "Sumantrakṛta-Kaikeyī-nindā",
+          "verse_count": 37
+        },
+        {
+          "sarga": 36,
+          "title_dev": "चतुरङ्गबलदानप्रस्तावः — सिद्धार्थवाक्यम्",
+          "title_iast": "Caturaṅgabala-dāna-prastāvaḥ — Siddhārtha-vākyam",
+          "verse_count": 33
+        },
+        {
+          "sarga": 37,
+          "title_dev": "चीरपरिधानम् — वसिष्ठकृतकैकेयीभर्त्सनम्",
+          "title_iast": "Cīra-paridhānam — Vasiṣṭhakṛta-Kaikeyī-bhartsanam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 38,
+          "title_dev": "कौसल्यासंरक्षणप्रार्थना",
+          "title_iast": "Kausalyā-saṃrakṣaṇa-prārthanā",
+          "verse_count": 17
+        },
+        {
+          "sarga": 39,
+          "title_dev": "सीताभूषणप्रदानम् — सुमित्रादिसमाभाषणम्",
+          "title_iast": "Sītā-bhūṣaṇa-pradānam — Sumitrādi-samābhāṣaṇam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 40,
+          "title_dev": "सुमित्राकृतलक्ष्मणोपदेशः — रथारोहणम्",
+          "title_iast": "Sumitrākṛta-Lakṣmaṇopadeśaḥ — Rathārohaṇam",
+          "verse_count": 51
+        },
+        {
+          "sarga": 41,
+          "title_dev": "अन्तःपुरपौरजनविलापः",
+          "title_iast": "Antaḥpura-paurajana-vilāpaḥ",
+          "verse_count": 21
+        },
+        {
+          "sarga": 42,
+          "title_dev": "दशरथप्रलापः — कौसल्यागृहप्रवेशः",
+          "title_iast": "Daśaratha-pralāpaḥ — Kausalyā-gṛha-praveśaḥ",
+          "verse_count": 35
+        },
+        {
+          "sarga": 43,
+          "title_dev": "कौसल्याविलापः",
+          "title_iast": "Kausalyā-vilāpaḥ",
+          "verse_count": 21
+        },
+        {
+          "sarga": 44,
+          "title_dev": "सुमित्राकृतकौसल्यासान्त्वनम्",
+          "title_iast": "Sumitrākṛta-Kausalyā-sāntvanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 45,
+          "title_dev": "पौरानुगमनम् — तमसातीरप्राप्तिः",
+          "title_iast": "Paurānugamanam — Tamasātīra-prāptiḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 46,
+          "title_dev": "तमसातीरनिवासः — सुप्तपौरपरित्यागः",
+          "title_iast": "Tamasātīra-nivāsaḥ — Suptapaura-parityāgaḥ",
+          "verse_count": 34
+        },
+        {
+          "sarga": 47,
+          "title_dev": "पौरजनप्रत्यागमनम्",
+          "title_iast": "Paurajana-pratyāgamanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 48,
+          "title_dev": "पौरस्त्रीविलापः",
+          "title_iast": "Paurastrī-vilāpaḥ",
+          "verse_count": 37
+        },
+        {
+          "sarga": 49,
+          "title_dev": "वेदश्रुत्यादिनदीतरणम् — कोसलसीमातिक्रमणम्",
+          "title_iast": "Vedaśrutyādi-nadī-taraṇam — Kosala-sīmātikramaṇam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 50,
+          "title_dev": "गङ्गादर्शनम् — निषादराजगुहसमागमः",
+          "title_iast": "Gaṅgā-darśanam — Niṣādarāja-Guha-samāgamaḥ",
+          "verse_count": 51
+        },
+        {
+          "sarga": 51,
+          "title_dev": "गुहलक्ष्मणसंवादः — लक्ष्मणजागरणम्",
+          "title_iast": "Guha-Lakṣmaṇa-saṃvādaḥ — Lakṣmaṇa-jāgaraṇam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 52,
+          "title_dev": "न्यग्रोधक्षीरं जटाकरणम् — सुमन्त्रविसर्जनम् — गङ्गातरणम्",
+          "title_iast": "Nyagrodha-kṣīra-jaṭākaraṇam — Sumantra-visarjanam — Gaṅgā-taraṇam",
+          "verse_count": 102
+        },
+        {
+          "sarga": 53,
+          "title_dev": "रामविलापः — वत्सदेशनिवासः",
+          "title_iast": "Rāma-vilāpaḥ — Vatsadeśa-nivāsaḥ",
+          "verse_count": 35
+        },
+        {
+          "sarga": 54,
+          "title_dev": "भरद्वाजाश्रमप्राप्तिः — चित्रकूटगमनोपदेशः",
+          "title_iast": "Bharadvājāśrama-prāptiḥ — Citrakūṭa-gamanopadeśaḥ",
+          "verse_count": 43
+        },
+        {
+          "sarga": 55,
+          "title_dev": "कालिन्दीतरणम् — श्यामावटवन्दनम्",
+          "title_iast": "Kālindī-taraṇam — Śyāmāvaṭa-vandanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 56,
+          "title_dev": "चित्रकूटप्राप्तिः — पर्णशालानिर्माणम् — वास्तुशान्तिः",
+          "title_iast": "Citrakūṭa-prāptiḥ — Parṇaśālā-nirmāṇam — Vāstu-śāntiḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 57,
+          "title_dev": "सुमन्त्रस्यायोध्याप्रत्यागमनम्",
+          "title_iast": "Sumantrasyāyodhyā-pratyāgamanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 58,
+          "title_dev": "सुमन्त्रोक्तरामसन्देशः",
+          "title_iast": "Sumantrokta-Rāma-sandeśaḥ",
+          "verse_count": 37
+        },
+        {
+          "sarga": 59,
+          "title_dev": "दशरथविलापः — नगरवैवर्ण्यम्",
+          "title_iast": "Daśaratha-vilāpaḥ — Nagara-vaivarṇyam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 60,
+          "title_dev": "सुमन्त्रकृतकौसल्यासान्त्वनम्",
+          "title_iast": "Sumantrakṛta-Kausalyā-sāntvanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 61,
+          "title_dev": "कौसल्याकृतदशरथोपलम्भः",
+          "title_iast": "Kausalyākṛta-Daśarathopalambhaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 62,
+          "title_dev": "दशरथानुतापः — तापसकुमारवधस्मरणम्",
+          "title_iast": "Daśarathānutāpaḥ — Tāpasa-kumāra-vadha-smaraṇam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 63,
+          "title_dev": "शब्दवेधोपाख्यानम् — मुनिकुमारवधः",
+          "title_iast": "Śabdavedhopākhyānam — Munikumāra-vadhaḥ",
+          "verse_count": 55
+        },
+        {
+          "sarga": 64,
+          "title_dev": "वृद्धदम्पतिशापः — दशरथस्वर्गारोहणम्",
+          "title_iast": "Vṛddha-dampati-śāpaḥ — Daśaratha-svargārohaṇam",
+          "verse_count": 79
+        },
+        {
+          "sarga": 65,
+          "title_dev": "अन्तःपुरक्रन्दनम् — कौसल्यादिविलापः",
+          "title_iast": "Antaḥpura-krandanam — Kausalyādi-vilāpaḥ",
+          "verse_count": 29
+        },
+        {
+          "sarga": 66,
+          "title_dev": "तैलद्रोण्यां राजदेहसंरक्षणम्",
+          "title_iast": "Tailadroṇyāṃ Rājadeha-saṃrakṣaṇam",
+          "verse_count": 29
+        },
+        {
+          "sarga": 67,
+          "title_dev": "अराजकराष्ट्रदोषवर्णनम्",
+          "title_iast": "Arājaka-rāṣṭra-doṣa-varṇanam",
+          "verse_count": 38
+        },
+        {
+          "sarga": 68,
+          "title_dev": "भरतानयनाय दूतप्रेषणम्",
+          "title_iast": "Bharatānayanāya Dūta-preṣaṇam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 69,
+          "title_dev": "भरतदुःस्वप्नदर्शनम्",
+          "title_iast": "Bharata-duḥsvapna-darśanam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 70,
+          "title_dev": "दूतसन्देशः — भरतस्य केकयात्प्रस्थानम्",
+          "title_iast": "Dūta-sandeśaḥ — Bharatasya Kekayāt Prasthānam",
+          "verse_count": 30
+        },
+        {
+          "sarga": 71,
+          "title_dev": "भरतस्यायोध्याप्रवेशः",
+          "title_iast": "Bharatasyāyodhyā-praveśaḥ",
+          "verse_count": 46
+        },
+        {
+          "sarga": 72,
+          "title_dev": "कैकेयीभरतसंवादः — पितृमरणश्रवणम्",
+          "title_iast": "Kaikeyī-Bharata-saṃvādaḥ — Pitṛ-maraṇa-śravaṇam",
+          "verse_count": 54
+        },
+        {
+          "sarga": 73,
+          "title_dev": "भरतशोकः — कैकेयीभर्त्सनम्",
+          "title_iast": "Bharata-śokaḥ — Kaikeyī-bhartsanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 74,
+          "title_dev": "भरतप्रतिज्ञा — कैकेयीनिन्दा",
+          "title_iast": "Bharata-pratijñā — Kaikeyī-nindā",
+          "verse_count": 36
+        },
+        {
+          "sarga": 75,
+          "title_dev": "भरतस्य कौसल्यासमागमः — भरतशपथः",
+          "title_iast": "Bharatasya Kausalyā-samāgamaḥ — Bharata-śapathaḥ",
+          "verse_count": 65
+        },
+        {
+          "sarga": 76,
+          "title_dev": "दशरथप्रेतसंस्कारः",
+          "title_iast": "Daśaratha-preta-saṃskāraḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 77,
+          "title_dev": "अस्थिसञ्चयनम् — द्वादशाहक्रिया",
+          "title_iast": "Asthi-sañcayanam — Dvādaśāha-kriyā",
+          "verse_count": 26
+        },
+        {
+          "sarga": 78,
+          "title_dev": "शत्रुघ्नकृतमन्थराकर्षः — भरतसान्त्वनम्",
+          "title_iast": "Śatrughnakṛta-Mantharā-karṣaḥ — Bharata-sāntvanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 79,
+          "title_dev": "राज्याभिषेकप्रत्याख्यानम् — मार्गसंस्काराज्ञा",
+          "title_iast": "Rājyābhiṣeka-pratyākhyānam — Mārga-saṃskārājñā",
+          "verse_count": 17
+        },
+        {
+          "sarga": 80,
+          "title_dev": "वनमार्गसंस्कारः",
+          "title_iast": "Vanamārga-saṃskāraḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 81,
+          "title_dev": "राजसभासन्निपातः",
+          "title_iast": "Rājasabhā-sannipātaḥ",
+          "verse_count": 16
+        },
+        {
+          "sarga": 82,
+          "title_dev": "वसिष्ठवाक्यम् — भरतस्य वनप्रस्थानोद्योगः",
+          "title_iast": "Vasiṣṭha-vākyam — Bharatasya Vana-prasthānodyogaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 83,
+          "title_dev": "भरतस्य ससैन्यवनप्रस्थानम् — गङ्गातीरप्राप्तिः",
+          "title_iast": "Bharatasya Sasainya-vana-prasthānam — Gaṅgātīra-prāptiḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 84,
+          "title_dev": "गुहशङ्का — भरतगुहसमागमः",
+          "title_iast": "Guha-śaṅkā — Bharata-Guha-samāgamaḥ",
+          "verse_count": 18
+        },
+        {
+          "sarga": 85,
+          "title_dev": "गुहकृतभरतसत्कारः",
+          "title_iast": "Guhakṛta-Bharata-satkāraḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 86,
+          "title_dev": "गुहोक्तलक्ष्मणगुणवर्णनम्",
+          "title_iast": "Guhokta-Lakṣmaṇa-guṇa-varṇanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 87,
+          "title_dev": "गुहोक्तरामशय्याप्रदर्शनम्",
+          "title_iast": "Guhokta-Rāma-śayyā-pradarśanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 88,
+          "title_dev": "इङ्गुदीमूलशय्यादर्शनम् — भरतविलापः",
+          "title_iast": "Iṅgudīmūla-śayyā-darśanam — Bharata-vilāpaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 89,
+          "title_dev": "भरतसैन्यस्य गङ्गातरणम्",
+          "title_iast": "Bharata-sainyasya Gaṅgā-taraṇam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 90,
+          "title_dev": "भरद्वाजभरतसंवादः",
+          "title_iast": "Bharadvāja-Bharata-saṃvādaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 91,
+          "title_dev": "भरद्वाजातिथ्यम् — दिव्यसृष्टिः",
+          "title_iast": "Bharadvājātithyam — Divya-sṛṣṭiḥ",
+          "verse_count": 82
+        },
+        {
+          "sarga": 92,
+          "title_dev": "भरद्वाजाभिवादनम् — चित्रकूटप्रस्थानम्",
+          "title_iast": "Bharadvājābhivādanam — Citrakūṭa-prasthānam",
+          "verse_count": 39
+        },
+        {
+          "sarga": 93,
+          "title_dev": "चित्रकूटवनदर्शनम्",
+          "title_iast": "Citrakūṭa-vana-darśanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 94,
+          "title_dev": "चित्रकूटवर्णनम्",
+          "title_iast": "Citrakūṭa-varṇanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 95,
+          "title_dev": "मन्दाकिनीवर्णनम्",
+          "title_iast": "Mandākinī-varṇanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 96,
+          "title_dev": "भरतसैन्यदर्शनम् — लक्ष्मणकोपः",
+          "title_iast": "Bharata-sainya-darśanam — Lakṣmaṇa-kopaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 97,
+          "title_dev": "रामकृतभरतप्रशंसा — लक्ष्मणसान्त्वनम्",
+          "title_iast": "Rāmakṛta-Bharata-praśaṃsā — Lakṣmaṇa-sāntvanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 98,
+          "title_dev": "भरतस्य पर्णशालान्वेषणम्",
+          "title_iast": "Bharatasya Parṇaśālānveṣaṇam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 99,
+          "title_dev": "रामभरतसमागमः",
+          "title_iast": "Rāma-Bharata-samāgamaḥ",
+          "verse_count": 42
+        },
+        {
+          "sarga": 100,
+          "title_dev": "कच्चित्सर्गः — राजनीतिप्रश्नः",
+          "title_iast": "Kaccit-sargaḥ — Rājanīti-praśnaḥ",
+          "verse_count": 76
+        },
+        {
+          "sarga": 101,
+          "title_dev": "भरतोक्तदशरथस्वर्गगमनवार्ता",
+          "title_iast": "Bharatokta-Daśaratha-svargagamana-vārtā",
+          "verse_count": 9
+        },
+        {
+          "sarga": 102,
+          "title_dev": "रामशोकः — मन्दाकिन्यां पितृजलक्रिया",
+          "title_iast": "Rāma-śokaḥ — Mandākinyāṃ Pitṛ-jalakriyā",
+          "verse_count": 49
+        },
+        {
+          "sarga": 103,
+          "title_dev": "मातृसमागमः — रामकृतसान्त्वनम्",
+          "title_iast": "Mātṛ-samāgamaḥ — Rāmakṛta-sāntvanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 104,
+          "title_dev": "वसिष्ठप्रबोधनम् — भरतप्रार्थना",
+          "title_iast": "Vasiṣṭha-prabodhanam — Bharata-prārthanā",
+          "verse_count": 27
+        },
+        {
+          "sarga": 105,
+          "title_dev": "रामकृतानित्यतादिप्रबोधः — भरतसान्त्वनम्",
+          "title_iast": "Rāmakṛtānityatādi-prabodhaḥ — Bharata-sāntvanam",
+          "verse_count": 46
+        },
+        {
+          "sarga": 106,
+          "title_dev": "भरतकृतरामप्रत्यावर्तनप्रार्थना",
+          "title_iast": "Bharatakṛta-Rāma-pratyāvartana-prārthanā",
+          "verse_count": 35
+        },
+        {
+          "sarga": 107,
+          "title_dev": "पुरुवंशाद्युपाख्यानम् — पितृसत्यपरिपालनम्",
+          "title_iast": "Puruvaṃśādyupākhyānam — Pitṛ-satya-paripālanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 108,
+          "title_dev": "जाबालिनास्तिकवादः",
+          "title_iast": "Jābāli-nāstikavādaḥ",
+          "verse_count": 18
+        },
+        {
+          "sarga": 109,
+          "title_dev": "रामकृतजाबालिमतखण्डनम् — सत्यधर्मप्रशंसा",
+          "title_iast": "Rāmakṛta-Jābālimata-khaṇḍanam — Satya-dharma-praśaṃsā",
+          "verse_count": 39
+        },
+        {
+          "sarga": 110,
+          "title_dev": "वसिष्ठोक्तैक्ष्वाकुवंशवर्णनम्",
+          "title_iast": "Vasiṣṭhoktaikṣvāku-vaṃśa-varṇanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 111,
+          "title_dev": "आचार्यगौरववर्णनम् — भरतप्रायोपवेशः",
+          "title_iast": "Ācārya-gaurava-varṇanam — Bharata-prāyopaveśaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 112,
+          "title_dev": "पादुकाप्रदानम् — भरतानुज्ञापनम्",
+          "title_iast": "Pādukā-pradānam — Bharatānujñāpanam",
+          "verse_count": 30
+        },
+        {
+          "sarga": 113,
+          "title_dev": "भरतस्य पादुकाग्रहणपूर्वकं प्रत्यागमनम्",
+          "title_iast": "Bharatasya Pādukā-grahaṇa-pūrvakaṃ Pratyāgamanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 114,
+          "title_dev": "शून्यायोध्याप्रवेशः",
+          "title_iast": "Śūnyāyodhyā-praveśaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 115,
+          "title_dev": "नन्दिग्रामप्रवेशः — पादुकापट्टाभिषेकः",
+          "title_iast": "Nandigrāma-praveśaḥ — Pādukā-paṭṭābhiṣekaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 116,
+          "title_dev": "कुलपतितापसानां चित्रकूटत्यागः",
+          "title_iast": "Kulapati-tāpasānāṃ Citrakūṭa-tyāgaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 117,
+          "title_dev": "अत्र्याश्रमप्रवेशः — अनसूयासीतासमागमः",
+          "title_iast": "Atryāśrama-praveśaḥ — Anasūyā-Sītā-samāgamaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 118,
+          "title_dev": "अनसूयासीतासंवादः — दिव्याङ्गरागादिप्रदानम्",
+          "title_iast": "Anasūyā-Sītā-saṃvādaḥ — Divyāṅgarāgādi-pradānam",
+          "verse_count": 53
+        },
+        {
+          "sarga": 119,
+          "title_dev": "सीतास्वयंवरकथा — दण्डकारण्यप्रवेशः",
+          "title_iast": "Sītā-svayaṃvara-kathā — Daṇḍakāraṇya-praveśaḥ",
+          "verse_count": 21
+        }
+      ]
+    },
+    {
+      "kanda": 3,
+      "name": "Araṇyakāṇḍa",
+      "name_sanskrit": "अरण्यकाण्डम्",
+      "total_sargas": 75,
+      "total_verses": 2447,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "दण्डकारण्यप्रवेशः — मुनिमण्डलसत्कारः",
+          "title_iast": "Daṇḍakāraṇya-praveśaḥ — Munimaṇḍala-satkāraḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 2,
+          "title_dev": "विराधदर्शनम् — सीतापहारे रामविलापः",
+          "title_iast": "Virādha-darśanam — Sītāpahāre Rāma-vilāpaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 3,
+          "title_dev": "विराधयुद्धम्",
+          "title_iast": "Virādha-yuddham",
+          "verse_count": 26
+        },
+        {
+          "sarga": 4,
+          "title_dev": "विराधवधः — तुम्बुरुशापमोचनम्",
+          "title_iast": "Virādha-vadhaḥ — Tumburu-śāpa-mocanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 5,
+          "title_dev": "शरभङ्गाश्रमप्रवेशः — शरभङ्गब्रह्मलोकगमनम्",
+          "title_iast": "Śarabhaṅgāśrama-praveśaḥ — Śarabhaṅga-Brahmaloka-gamanam",
+          "verse_count": 43
+        },
+        {
+          "sarga": 6,
+          "title_dev": "मुनिसमूहप्रार्थना — राक्षसवधप्रतिज्ञा",
+          "title_iast": "Munisamūha-prārthanā — Rākṣasa-vadha-pratijñā",
+          "verse_count": 26
+        },
+        {
+          "sarga": 7,
+          "title_dev": "सुतीक्ष्णाश्रमप्रवेशः",
+          "title_iast": "Sutīkṣṇāśrama-praveśaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 8,
+          "title_dev": "सुतीक्ष्णाभ्यनुज्ञा — आश्रमपरिभ्रमणप्रस्थानम्",
+          "title_iast": "Sutīkṣṇābhyanujñā — Āśrama-paribhramaṇa-prasthānam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 9,
+          "title_dev": "सीताकृतधर्मोपदेशः — अधर्महिंसानिवारणप्रार्थना",
+          "title_iast": "Sītākṛta-dharmopadeśaḥ — Adharma-hiṃsā-nivāraṇa-prārthanā",
+          "verse_count": 33
+        },
+        {
+          "sarga": 10,
+          "title_dev": "रामकृतप्रतिज्ञासमर्थनम् — क्षात्रधर्मप्रशंसा",
+          "title_iast": "Rāmakṛta-pratijñā-samarthanam — Kṣātradharma-praśaṃsā",
+          "verse_count": 22
+        },
+        {
+          "sarga": 11,
+          "title_dev": "पञ्चाप्सरस्तीर्थदर्शनम् — माण्डकर्ण्युपाख्यानम् — अगस्त्यभ्रात्राश्रमप्रवेशः",
+          "title_iast": "Pañcāpsaras-tīrtha-darśanam — Māṇḍakarṇyupākhyānam — Agastyabhrātrāśrama-praveśaḥ",
+          "verse_count": 94
+        },
+        {
+          "sarga": 12,
+          "title_dev": "अगस्त्याश्रमप्रवेशः — दिव्यधनुरादिप्रदानम्",
+          "title_iast": "Agastyāśrama-praveśaḥ — Divya-dhanurādi-pradānam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 13,
+          "title_dev": "अगस्त्यकृतपञ्चवटीगमनोपदेशः",
+          "title_iast": "Agastyakṛta-Pañcavaṭī-gamanopadeśaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 14,
+          "title_dev": "जटायुःसमागमः — कश्यपप्रजासर्गवर्णनम्",
+          "title_iast": "Jaṭāyuḥ-samāgamaḥ — Kaśyapa-prajāsarga-varṇanam",
+          "verse_count": 36
+        },
+        {
+          "sarga": 15,
+          "title_dev": "पञ्चवटीप्राप्तिः — लक्ष्मणकृतपर्णशालानिर्माणम्",
+          "title_iast": "Pañcavaṭī-prāptiḥ — Lakṣmaṇakṛta-parṇaśālā-nirmāṇam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 16,
+          "title_dev": "हेमन्तर्तुवर्णनम् — गोदावरीस्नानम्",
+          "title_iast": "Hemanta-ṛtu-varṇanam — Godāvarī-snānam",
+          "verse_count": 43
+        },
+        {
+          "sarga": 17,
+          "title_dev": "शूर्पणखागमनम् — रामशूर्पणखासंवादः",
+          "title_iast": "Śūrpaṇakhā-gamanam — Rāma-Śūrpaṇakhā-saṃvādaḥ",
+          "verse_count": 29
+        },
+        {
+          "sarga": 18,
+          "title_dev": "लक्ष्मणकृतशूर्पणखाविरूपणम् — खरसमीपे शूर्पणखाक्रन्दनम्",
+          "title_iast": "Lakṣmaṇakṛta-Śūrpaṇakhā-virūpaṇam — Khara-samīpe Śūrpaṇakhā-krandanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 19,
+          "title_dev": "खरशूर्पणखासंवादः — चतुर्दशराक्षसप्रेषणम्",
+          "title_iast": "Khara-Śūrpaṇakhā-saṃvādaḥ — Caturdaśa-rākṣasa-preṣaṇam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 20,
+          "title_dev": "चतुर्दशराक्षसवधः",
+          "title_iast": "Caturdaśa-rākṣasa-vadhaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 21,
+          "title_dev": "पुनः शूर्पणखाविलापः — खरप्रकोपनम्",
+          "title_iast": "Punaḥ Śūrpaṇakhā-vilāpaḥ — Khara-prakopanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 22,
+          "title_dev": "खरप्रतिज्ञा — चतुर्दशसहस्रराक्षससैन्यप्रस्थानम्",
+          "title_iast": "Khara-pratijñā — Caturdaśa-sahasra-rākṣasa-sainya-prasthānam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 23,
+          "title_dev": "औत्पातिकनिमित्तदर्शनम् — खरगर्वोक्तिः",
+          "title_iast": "Autpātika-nimitta-darśanam — Khara-garvoktiḥ",
+          "verse_count": 34
+        },
+        {
+          "sarga": 24,
+          "title_dev": "रामकृतसीतासंरक्षणविधाः — युद्धसन्नद्धता",
+          "title_iast": "Rāmakṛta-Sītā-saṃrakṣaṇa-vidhāḥ — Yuddha-sannaddhatā",
+          "verse_count": 36
+        },
+        {
+          "sarga": 25,
+          "title_dev": "खरसैन्येन सह रामस्य तुमुलयुद्धम्",
+          "title_iast": "Khara-sainyena Saha Rāmasya Tumula-yuddham",
+          "verse_count": 47
+        },
+        {
+          "sarga": 26,
+          "title_dev": "दूषणवधः — चतुर्दशसहस्रराक्षससंहारः",
+          "title_iast": "Dūṣaṇa-vadhaḥ — Caturdaśa-sahasra-rākṣasa-saṃhāraḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 27,
+          "title_dev": "त्रिशिरोवधः",
+          "title_iast": "Triśiro-vadhaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 28,
+          "title_dev": "रामखरयोर्महायुद्धम् — खररथभङ्गः",
+          "title_iast": "Rāma-Kharayor Mahāyuddham — Khara-ratha-bhaṅgaḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 29,
+          "title_dev": "खररामवाग्युद्धम्",
+          "title_iast": "Khara-Rāma-vāgyuddham",
+          "verse_count": 28
+        },
+        {
+          "sarga": 30,
+          "title_dev": "खरवधः — देवर्षिसिद्धकृतरामप्रशंसा",
+          "title_iast": "Khara-vadhaḥ — Devarṣi-siddhakṛta-Rāma-praśaṃsā",
+          "verse_count": 41
+        },
+        {
+          "sarga": 31,
+          "title_dev": "अकम्पनोक्तजनस्थानवधवृत्तान्तः — सीताहरणमन्त्रणा — मारीचोपदेशात् प्रत्यावर्तनम्",
+          "title_iast": "Akampanokta-Janasthāna-vadha-vṛttāntaḥ — Sītā-haraṇa-mantraṇā — Mārīcopadeśāt Pratyāvartanam",
+          "verse_count": 50
+        },
+        {
+          "sarga": 32,
+          "title_dev": "शूर्पणखाया लङ्कागमनम्",
+          "title_iast": "Śūrpaṇakhāyā Laṅkā-gamanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 33,
+          "title_dev": "शूर्पणखाकृतरावणोपालम्भः — राजनीतिनिन्दा",
+          "title_iast": "Śūrpaṇakhākṛta-Rāvaṇopālambhaḥ — Rājanīti-nindā",
+          "verse_count": 24
+        },
+        {
+          "sarga": 34,
+          "title_dev": "रामपराक्रमसीतासौन्दर्यवर्णनम् — सीताहरणप्रोत्साहनम्",
+          "title_iast": "Rāma-parākrama-Sītā-saundarya-varṇanam — Sītā-haraṇa-protsāhanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 35,
+          "title_dev": "रावणस्य समुद्रतीरयात्रा — मारीचाश्रमप्रवेशः",
+          "title_iast": "Rāvaṇasya Samudratīra-yātrā — Mārīcāśrama-praveśaḥ",
+          "verse_count": 42
+        },
+        {
+          "sarga": 36,
+          "title_dev": "रावणोक्तसीताहरणसहायप्रार्थना",
+          "title_iast": "Rāvaṇokta-Sītā-haraṇa-sahāya-prārthanā",
+          "verse_count": 24
+        },
+        {
+          "sarga": 37,
+          "title_dev": "मारीचकृतरावणहितोपदेशः — रामधर्मशौर्यप्रशंसा",
+          "title_iast": "Mārīcakṛta-Rāvaṇa-hitopadeśaḥ — Rāma-dharma-śaurya-praśaṃsā",
+          "verse_count": 25
+        },
+        {
+          "sarga": 38,
+          "title_dev": "मारीचोक्तपूर्वानुभूतरामपराक्रमकथनम्",
+          "title_iast": "Mārīcokta-pūrvānubhūta-Rāma-parākrama-kathanam",
+          "verse_count": 33
+        },
+        {
+          "sarga": 39,
+          "title_dev": "दण्डकारण्यपूर्ववृत्तान्तकथनम् — मारीचनीतिवाक्यम्",
+          "title_iast": "Daṇḍakāraṇya-pūrvavṛttānta-kathanam — Mārīca-nītivākyam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 40,
+          "title_dev": "रावणपरुषवाक्यम् — स्वर्णमृगत्वस्वीकाराज्ञा",
+          "title_iast": "Rāvaṇa-paruṣa-vākyam — Svarṇamṛgatva-svīkārājñā",
+          "verse_count": 27
+        },
+        {
+          "sarga": 41,
+          "title_dev": "मारीचस्य पुनरुपदेशः — मरणनिश्चयपूर्वकं प्रस्थानम्",
+          "title_iast": "Mārīcasya Punar-upadeśaḥ — Maraṇa-niścaya-pūrvakaṃ Prasthānam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 42,
+          "title_dev": "मारीचस्य काञ्चनमृगरूपधारणम् — सीताकौतूहलम्",
+          "title_iast": "Mārīcasya Kāñcanamṛga-rūpa-dhāraṇam — Sītā-kautūhalam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 43,
+          "title_dev": "सीतायाः काञ्चनमृगग्रहणनिर्बन्धः — रामोत्साहः",
+          "title_iast": "Sītāyāḥ Kāñcanamṛga-grahaṇa-nirbandhaḥ — Rāmotsāhaḥ",
+          "verse_count": 51
+        },
+        {
+          "sarga": 44,
+          "title_dev": "मारीचवधः — हा सीते लक्ष्मणेति मायाक्रन्दनम्",
+          "title_iast": "Mārīca-vadhaḥ — Hā Sīte Lakṣmaṇeti Māyā-krandanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 45,
+          "title_dev": "सीतायाः परुषवाक्यैः लक्ष्मणप्रेषणम्",
+          "title_iast": "Sītāyāḥ Paruṣa-vākyaiḥ Lakṣmaṇa-preṣaṇam",
+          "verse_count": 40
+        },
+        {
+          "sarga": 46,
+          "title_dev": "परिव्राजकवेषेण रावणस्य पर्णशालाप्रवेशः",
+          "title_iast": "Parivrājaka-veṣeṇa Rāvaṇasya Parṇaśālā-praveśaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 47,
+          "title_dev": "सीतारावणसंवादः — सीताकृतरामप्रशंसा — रावणस्वरूपप्रकाशनम्",
+          "title_iast": "Sītā-Rāvaṇa-saṃvādaḥ — Sītākṛta-Rāma-praśaṃsā — Rāvaṇa-svarūpa-prakāśanam",
+          "verse_count": 50
+        },
+        {
+          "sarga": 48,
+          "title_dev": "रावणात्मप्रशंसा — सीताकृतरावणतिरस्कारः",
+          "title_iast": "Rāvaṇātma-praśaṃsā — Sītākṛta-Rāvaṇa-tiraskāraḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 49,
+          "title_dev": "रावणकृतसीतापहरणम् — जटायुराह्वानम्",
+          "title_iast": "Rāvaṇakṛta-Sītāpaharaṇam — Jaṭāyur-āhvānam",
+          "verse_count": 40
+        },
+        {
+          "sarga": 50,
+          "title_dev": "जटायुषा रावणसम्भर्त्सनम्",
+          "title_iast": "Jaṭāyuṣā Rāvaṇa-sambhartsanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 51,
+          "title_dev": "जटायूरावणयोर्महायुद्धम् — जटायुःपक्षच्छेदनम्",
+          "title_iast": "Jaṭāyū-Rāvaṇayor Mahāyuddham — Jaṭāyuḥ-pakṣa-cchedanam",
+          "verse_count": 46
+        },
+        {
+          "sarga": 52,
+          "title_dev": "आकाशमार्गेण प्रणादिनी सीता",
+          "title_iast": "Ākāśa-mārgeṇa Praṇādinī Sītā",
+          "verse_count": 44
+        },
+        {
+          "sarga": 53,
+          "title_dev": "सीताया रावणसन्तर्जनम्",
+          "title_iast": "Sītāyā Rāvaṇa-santarjanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 54,
+          "title_dev": "पञ्चवानरमध्ये सीतया वस्त्रालङ्कारप्रक्षेपणम् — लङ्काप्रवेशः",
+          "title_iast": "Pañcavānara-madhye Sītayā Vastrālaṅkāra-prakṣepaṇam — Laṅkā-praveśaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 55,
+          "title_dev": "अन्तःपुरदर्शनप्रलोभनम्",
+          "title_iast": "Antaḥpura-darśana-pralobhanam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 56,
+          "title_dev": "सीतायास्तृणमन्तरा कृत्वा रावणभर्त्सनम् — अशोकवनिकास्थापनम्",
+          "title_iast": "Sītāyās Tṛṇam Antarā Kṛtvā Rāvaṇa-bhartsanam — Aśokavanikā-sthāpanam",
+          "verse_count": 36
+        },
+        {
+          "sarga": 57,
+          "title_dev": "रामस्य पर्णशालाप्रत्यागमनम् — लक्ष्मणदर्शनम्",
+          "title_iast": "Rāmasya Parṇaśālā-pratyāgamanam — Lakṣmaṇa-darśanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 58,
+          "title_dev": "सीतापरित्यागनिमित्तं लक्ष्मणोपालम्भः",
+          "title_iast": "Sītā-parityāga-nimittaṃ Lakṣmaṇopālambhaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 59,
+          "title_dev": "सीतापरुषवाक्यकथनम्",
+          "title_iast": "Sītā-paruṣa-vākya-kathanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 60,
+          "title_dev": "शून्याश्रमदर्शनम् — वृक्षमृगादिप्रश्नः",
+          "title_iast": "Śūnyāśrama-darśanam — Vṛkṣa-mṛgādi-praśnaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 61,
+          "title_dev": "रामस्य सीतन्वेषणम् — विलापः",
+          "title_iast": "Rāmasya Sītānveṣaṇam — Vilāpaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 62,
+          "title_dev": "रामस्य दीनविलापः — लक्ष्मणसान्त्वनम्",
+          "title_iast": "Rāmasya Dīna-vilāpaḥ — Lakṣmaṇa-sāntvanam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 63,
+          "title_dev": "उपजातिवृत्तैर्बहुविधरामविलापः",
+          "title_iast": "Upajāti-vṛttair Bahuvidha-Rāma-vilāpaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 64,
+          "title_dev": "गोदावरीप्रश्नः — मृगयूथनिर्दिष्टदक्षिणमार्गगमनम् — रामकोपः",
+          "title_iast": "Godāvarī-praśnaḥ — Mṛgayūtha-nirdiṣṭa-dakṣiṇamārga-gamanam — Rāma-kopaḥ",
+          "verse_count": 77
+        },
+        {
+          "sarga": 65,
+          "title_dev": "त्रैलोक्यसंहारोद्यतस्य रामस्य लक्ष्मणकृतसान्त्वनम्",
+          "title_iast": "Trailokya-saṃhārodyatasya Rāmasya Lakṣmaṇakṛta-sāntvanam",
+          "verse_count": 16
+        },
+        {
+          "sarga": 66,
+          "title_dev": "लक्ष्मणकृतधर्मोपदेशः",
+          "title_iast": "Lakṣmaṇakṛta-dharmopadeśaḥ",
+          "verse_count": 21
+        },
+        {
+          "sarga": 67,
+          "title_dev": "भग्नधन्वादिदर्शनम् — मुमूर्षुजटायुर्दर्शनम्",
+          "title_iast": "Bhagna-dhanvādi-darśanam — Mumūrṣu-Jaṭāyur-darśanam",
+          "verse_count": 29
+        },
+        {
+          "sarga": 68,
+          "title_dev": "जटायुषा रावणवृत्तान्तकथनम् — जटायुःसंस्कारः",
+          "title_iast": "Jaṭāyuṣā Rāvaṇa-vṛttānta-kathanam — Jaṭāyuḥ-saṃskāraḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 69,
+          "title_dev": "अयोमुखीविरूपणम् — कबन्धग्रहणम्",
+          "title_iast": "Ayomukhī-virūpaṇam — Kabandha-grahaṇam",
+          "verse_count": 51
+        },
+        {
+          "sarga": 70,
+          "title_dev": "कबन्धबाहुच्छेदनम्",
+          "title_iast": "Kabandha-bāhu-cchedanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 71,
+          "title_dev": "कबन्धस्य आत्मवृत्तान्तकथनम्",
+          "title_iast": "Kabandhasya Ātma-vṛttānta-kathanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 72,
+          "title_dev": "कबन्धदहनम् — सुग्रीवसख्योपदेशः",
+          "title_iast": "Kabandha-dahanam — Sugrīva-sakhyopadeśaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 73,
+          "title_dev": "कबन्धोक्तपम्पामतङ्गाश्रमवर्णनम्",
+          "title_iast": "Kabandhokta-Pampā-Mataṅgāśrama-varṇanam",
+          "verse_count": 45
+        },
+        {
+          "sarga": 74,
+          "title_dev": "शबर्याश्रमप्रवेशः — शबरीसद्गतिः",
+          "title_iast": "Śabaryāśrama-praveśaḥ — Śabarī-sadgatiḥ",
+          "verse_count": 35
+        },
+        {
+          "sarga": 75,
+          "title_dev": "पम्पासरोदर्शनम्",
+          "title_iast": "Pampā-saro-darśanam",
+          "verse_count": 30
+        }
+      ]
+    },
+    {
+      "kanda": 4,
+      "name": "Kiṣkindhākāṇḍa",
+      "name_sanskrit": "किष्किन्धाकाण्डम्",
+      "total_sargas": 67,
+      "total_verses": 2462,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "पम्पातीरारण्यदर्शनम् — वसन्तर्तुवर्णने रामविलापः",
+          "title_iast": "Pampātīrāraṇya-darśanam — Vasanta-ṛtu-varṇane Rāma-vilāpaḥ",
+          "verse_count": 130
+        },
+        {
+          "sarga": 2,
+          "title_dev": "रामलक्ष्मणौ दृष्ट्वा सुग्रीवशङ्का — मन्त्रिसंमन्त्रणम्",
+          "title_iast": "Rāma-Lakṣmaṇau Dṛṣṭvā Sugrīva-śaṅkā — Mantri-saṃmantraṇam",
+          "verse_count": 29
+        },
+        {
+          "sarga": 3,
+          "title_dev": "भिक्षुरूपधारिणा हनुमता रामलक्ष्मणसमीपगमनम् — रामप्रशंसा",
+          "title_iast": "Bhikṣurūpa-dhāriṇā Hanumatā Rāma-Lakṣmaṇa-samīpa-gamanam — Rāma-praśaṃsā",
+          "verse_count": 39
+        },
+        {
+          "sarga": 4,
+          "title_dev": "लक्ष्मणोक्तरामवृत्तान्तः — सुग्रीवसमीपप्रस्थानम्",
+          "title_iast": "Lakṣmaṇokta-Rāma-vṛttāntaḥ — Sugrīva-samīpa-prasthānam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 5,
+          "title_dev": "ऋष्यमूके रामसुग्रीवसमागमः — अग्निसन्निधौ सख्यविधानम्",
+          "title_iast": "Ṛṣyamūke Rāma-Sugrīva-samāgamaḥ — Agni-sannidhau Sakhya-vidhānam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 6,
+          "title_dev": "सुग्रीवदर्शितसीताोत्तरीयाभरणानि — रामशोकः",
+          "title_iast": "Sugrīva-darśita-Sītottarīyābharaṇāni — Rāma-śokaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 7,
+          "title_dev": "सुग्रीवकृतरामसान्त्वनम् — रसादिभ्यः सीताया आनयनप्रतिज्ञा",
+          "title_iast": "Sugrīvakṛta-Rāma-sāntvanam — Rasādibhyaḥ Sītāyā Ānayana-pratijñā",
+          "verse_count": 25
+        },
+        {
+          "sarga": 8,
+          "title_dev": "रामकृतवालिवधप्रतिज्ञा — सुग्रीवेण स्वव्यसनकथनोपक्रमः",
+          "title_iast": "Rāmakṛta-Vāli-vadha-pratijñā — Sugrīveṇa Sva-vyasana-kathanopakramaḥ",
+          "verse_count": 46
+        },
+        {
+          "sarga": 9,
+          "title_dev": "वालिमायावियुद्धवृत्तान्तः — सुग्रीवनिर्वासनम्",
+          "title_iast": "Vāli-Māyāvi-yuddha-vṛttāntaḥ — Sugrīva-nirvāsanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 10,
+          "title_dev": "सुग्रीवापराधकथनम् — वालिकृतसुग्रीवनिर्वासनम्",
+          "title_iast": "Sugrīvapārādha-kathanam — Vālikṛta-Sugrīva-nirvāsanam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 11,
+          "title_dev": "दुन्दुभिवधोपाख्यानम् — मतङ्गशापः — सप्तसालप्रदर्शनम्",
+          "title_iast": "Dundubhi-vadhopākhyānam — Mataṅga-śāpaḥ — Sapta-sāla-pradarśanam",
+          "verse_count": 93
+        },
+        {
+          "sarga": 12,
+          "title_dev": "दुन्दुभिकायप्रक्षेपणम् — सप्तसालभेदनम् — प्रथमवालिसुग्रीवयुद्धम्",
+          "title_iast": "Dundubhikāya-prakṣepaṇam — Sapta-sāla-bhedanam — Prathama-Vāli-Sugrīva-yuddham",
+          "verse_count": 42
+        },
+        {
+          "sarga": 13,
+          "title_dev": "किष्किन्धाप्रस्थानम् — सप्तजनमुन्याश्रमप्रणामः",
+          "title_iast": "Kiṣkindhā-prasthānam — Saptajana-munyāśrama-praṇāmaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 14,
+          "title_dev": "गजपुष्पीमालया सुग्रीवचिह्नकरणम् — वाल्याह्वानम्",
+          "title_iast": "Gajapuṣpīmālayā Sugrīva-cihna-karaṇam — Vālyāhvānam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 15,
+          "title_dev": "ताराकृतवालिनिवारणम् — रामप्रभाववर्णनम्",
+          "title_iast": "Tārākṛta-Vāli-nivāraṇam — Rāma-prabhāva-varṇanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 16,
+          "title_dev": "तारां प्रत्यादिश्य वालिनो निर्गमनम् — रामबाणेन वालिपातनम्",
+          "title_iast": "Tārāṃ Pratyādiśya Vālino Nirgamanam — Rāma-bāṇena Vāli-pātanam",
+          "verse_count": 39
+        },
+        {
+          "sarga": 17,
+          "title_dev": "शराभिहतस्य वालिनो रामोपालम्भः",
+          "title_iast": "Śarābhihatasya Vālino Rāmopālambhaḥ",
+          "verse_count": 54
+        },
+        {
+          "sarga": 18,
+          "title_dev": "रामकृतधर्मनिर्णयः — वाल्युपालम्भनिरसनम् — वालिप्रसादनम्",
+          "title_iast": "Rāmakṛta-dharma-nirṇayaḥ — Vālyupālambha-nirasanam — Vāli-prasādanam",
+          "verse_count": 66
+        },
+        {
+          "sarga": 19,
+          "title_dev": "तारायाः सभयान्तःपुरनिर्गमनम् — वालिसमीपप्राप्तिः",
+          "title_iast": "Tārāyāḥ Sabhayāntaḥpura-nirgamanam — Vāli-samīpa-prāptiḥ",
+          "verse_count": 28
+        },
+        {
+          "sarga": 20,
+          "title_dev": "पतिं परिष्वज्य तारायाः करुणविलापः",
+          "title_iast": "Patiṃ Pariṣvajya Tārāyāḥ Karuṇa-vilāpaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 21,
+          "title_dev": "हनुमता तारासान्त्वनम् — ताराप्रत्याख्यानम्",
+          "title_iast": "Hanumatā Tārā-sāntvanam — Tārā-pratyākhyānam",
+          "verse_count": 16
+        },
+        {
+          "sarga": 22,
+          "title_dev": "म्रियमाणस्य वालिनः सुग्रीवाङ्गदताराभ्यः सामान्योपदेशः — काञ्चनमालाप्रदानम् — प्राणत्यागः",
+          "title_iast": "Mriyamāṇasya Vālinaḥ Sugrīva-Aṅgada-Tārābhyaḥ Sāmānyopadeśaḥ — Kāñcanamālā-pradānam — Prāṇa-tyāgaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 23,
+          "title_dev": "मृतं वालिनमालिङ्ग्य ताराविलापः",
+          "title_iast": "Mṛtaṃ Vālinam Āliṅgya Tārā-vilāpaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 24,
+          "title_dev": "सुग्रीवस्य पश्चात्तापः — ताराया मरणप्रार्थना — रामकृततारासान्त्वनम्",
+          "title_iast": "Sugrīvasya Paścāttāpaḥ — Tārāyā Maraṇa-prārthanā — Rāmakṛta-Tārā-sāntvanam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 25,
+          "title_dev": "वालिनः प्रेतसंस्कारः — उदकक्रिया",
+          "title_iast": "Vālinaḥ Preta-saṃskāraḥ — Udaka-kriyā",
+          "verse_count": 54
+        },
+        {
+          "sarga": 26,
+          "title_dev": "सुग्रीवस्य वानरराज्याभिषेकः — अङ्गदस्य यौवराज्याभिषेकः",
+          "title_iast": "Sugrīvasya Vānara-rājyābhiṣekaḥ — Aṅgadasya Yauvarājyābhiṣekaḥ",
+          "verse_count": 42
+        },
+        {
+          "sarga": 27,
+          "title_dev": "प्रस्रवणगिरिगुहानिवासः — रामविलापः — लक्ष्मणसान्त्वनम्",
+          "title_iast": "Prasravaṇagiri-guhā-nivāsaḥ — Rāma-vilāpaḥ — Lakṣmaṇa-sāntvanam",
+          "verse_count": 48
+        },
+        {
+          "sarga": 28,
+          "title_dev": "वर्षर्तुवर्णनम् — सुग्रीवकृतसमयोपदेशः",
+          "title_iast": "Varṣartu-varṇanam — Sugrīvakṛta-samayopadeśaḥ",
+          "verse_count": 66
+        },
+        {
+          "sarga": 29,
+          "title_dev": "शरदागमे विस्मृतरामकार्यस्य सुग्रीवस्य हनुमत्कृतप्रबोधनम् — नीलाय सेनासङ्ग्रहाज्ञा",
+          "title_iast": "Śaradāgame Vismṛta-Rāmakāryasya Sugrīvasya Hanumatkṛta-prabodhanam — Nīlāya Senā-saṅgrahājñā",
+          "verse_count": 33
+        },
+        {
+          "sarga": 30,
+          "title_dev": "शरदृतुवर्णनम् — सुग्रीवप्रमादाद् रामकोपः — किष्किन्धां प्रति लक्ष्मणप्रेषणम्",
+          "title_iast": "Śarad-ṛtu-varṇanam — Sugrīva-pramādād Rāma-kopaḥ — Kiṣkindhāṃ Prati Lakṣmaṇa-preṣaṇam",
+          "verse_count": 85
+        },
+        {
+          "sarga": 31,
+          "title_dev": "क्रुद्धस्य लक्ष्मणस्य किष्किन्धाप्रवेशः — अङ्गदद्वारा सुग्रीवनिवेदनम्",
+          "title_iast": "Kruddhasya Lakṣmaṇasya Kiṣkindhā-praveśaḥ — Aṅgada-dvārā Sugrīva-nivedanam",
+          "verse_count": 51
+        },
+        {
+          "sarga": 32,
+          "title_dev": "लक्ष्मणकोपश्रवणेन सुग्रीवमन्त्रणा — हनुमतो नीतिवाक्यम्",
+          "title_iast": "Lakṣmaṇa-kopa-śravaṇena Sugrīva-mantraṇā — Hanumato Nītivākyam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 33,
+          "title_dev": "किष्किन्धाराजमार्गवर्णनम् — लक्ष्मणस्य सुग्रीवान्तःपुरप्रवेशः — तारासान्त्वनम्",
+          "title_iast": "Kiṣkindhā-rājamārga-varṇanam — Lakṣmaṇasya Sugrīvāntaḥpura-praveśaḥ — Tārā-sāntvanam",
+          "verse_count": 66
+        },
+        {
+          "sarga": 34,
+          "title_dev": "लक्ष्मणस्य परुषवाक्यैस्सुग्रीवभर्त्सनम्",
+          "title_iast": "Lakṣmaṇasya Paruṣa-vākyais Sugrīva-bhartsanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 35,
+          "title_dev": "ताराकृतलक्ष्मणसान्त्वनम् — सुग्रीवोद्योगनिवेदनम्",
+          "title_iast": "Tārākṛta-Lakṣmaṇa-sāntvanam — Sugrīva-udyoga-nivedanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 36,
+          "title_dev": "सुग्रीवस्य क्षमायाचना — लक्ष्मणप्रसादः",
+          "title_iast": "Sugrīvasya Kṣamā-yācanā — Lakṣmaṇa-prasādaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 37,
+          "title_dev": "सुग्रीवाज्ञया वानरकोटीनामाह्वानम्",
+          "title_iast": "Sugrīva-ājñayā Vānara-koṭīnām Āhvānam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 38,
+          "title_dev": "शिबिकया सुग्रीवस्य प्रस्रवणगिरिप्रस्थानम् — रामपादमूले निपतनम्",
+          "title_iast": "Śibikayā Sugrīvasya Prasravaṇagiri-prasthānam — Rāma-pādamūle Nipatanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 39,
+          "title_dev": "रामसुग्रीवसंभाषणम् — नानादिग्भ्यः कोटिशो वानरसैन्यागमनम्",
+          "title_iast": "Rāma-Sugrīva-saṃbhāṣaṇam — Nānā-digbhyaḥ Koṭiśo Vānara-sainyāgamanam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 40,
+          "title_dev": "विनताय प्राचीदिग्विचयाज्ञा — पूर्वदिग्वर्णनम्",
+          "title_iast": "Vinatāya Prācī-dig-vicayājñā — Pūrva-dig-varṇanam",
+          "verse_count": 71
+        },
+        {
+          "sarga": 41,
+          "title_dev": "अङ्गदप्रमुखेभ्यो दक्षिणदिग्विचयाज्ञा — दक्षिणदिग्वर्णनम्",
+          "title_iast": "Aṅgada-pramukhebhyo Dakṣiṇa-dig-vicayājñā — Dakṣiṇa-dig-varṇanam",
+          "verse_count": 49
+        },
+        {
+          "sarga": 42,
+          "title_dev": "सुषेणाय प्रतीचीदिग्विचयाज्ञा — पश्चिमदिग्वर्णनम्",
+          "title_iast": "Suṣeṇāya Pratīcī-dig-vicayājñā — Paścima-dig-varṇanam",
+          "verse_count": 58
+        },
+        {
+          "sarga": 43,
+          "title_dev": "शतबलिने उदीचीदिग्विचयाज्ञा — उत्तरदिग्वर्णनम्",
+          "title_iast": "Śatabaline Udīcī-dig-vicayājñā — Uttara-dig-varṇanam",
+          "verse_count": 62
+        },
+        {
+          "sarga": 44,
+          "title_dev": "हनुमते रामस्य नामाङ्कितमङ्गुलीयकप्रदानम्",
+          "title_iast": "Hanumate Rāmasya Nāmāṅkitam Aṅgulīyaka-pradānam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 45,
+          "title_dev": "चतुर्दिक्षु वानरयूथपानां सोत्साहं प्रस्थानम्",
+          "title_iast": "Catur-dikṣu Vānara-yūthapānāṃ Sotsāhaṃ Prasthānam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 46,
+          "title_dev": "सुग्रीवेण स्वातुरभूमण्डलभ्रमणवृत्तान्तकथनम्",
+          "title_iast": "Sugrīveṇa Svātura-bhūmaṇḍala-bhramaṇa-vṛttānta-kathanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 47,
+          "title_dev": "मासावधौ प्राचीप्रतीचीदीचीगतवानराणां प्रत्यागमनम्",
+          "title_iast": "Māsāvadhau Prācī-pratīcī-udīcī-gata-vānarāṇāṃ Pratyāgamanam",
+          "verse_count": 14
+        },
+        {
+          "sarga": 48,
+          "title_dev": "विन्ध्यगिरिगह्वरेषु दक्षिणदिग्गतवानराणां सीतान्वेषणम् — असुरवधः",
+          "title_iast": "Vindhyagiri-gahvareṣu Dakṣiṇa-dig-gata-vānarāṇāṃ Sītānveṣaṇam — Asura-vadhaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 49,
+          "title_dev": "तृषार्तानां वानराणामङ्गदप्रोत्साहनम् — रजतपर्वतगह्वरान्वेषणम्",
+          "title_iast": "Tṛṣārtānāṃ Vānarāṇām Aṅgada-protsāhanam — Rajata-parvata-gahvarānveṣaṇam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 50,
+          "title_dev": "ऋक्षबिलप्रवेशः — दिव्यवनभवनदर्शनम् — स्वयंप्रभादर्शनम्",
+          "title_iast": "Ṛkṣabila-praveśaḥ — Divya-vana-bhavana-darśanam — Svayaṃprabhā-darśanam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 51,
+          "title_dev": "स्वयंप्रभातिथ्यम् — मयदानवबिलवृत्तान्तः — हनुमता स्ववृत्तान्तनिवेदनम्",
+          "title_iast": "Svayaṃprabhātithyam — Maya-dānava-bila-vṛttāntaḥ — Hanumatā Sva-vṛttānta-nivedanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 52,
+          "title_dev": "स्वयंप्रभायास्तपःप्रभावेण ऋक्षबिलाद्वानराणामुत्तारणम् — विन्ध्यसागरप्रदर्शनम्",
+          "title_iast": "Svayaṃprabhāyās Tapaḥ-prabhāveṇa Ṛkṣabilād Vānarāṇām Uttāraṇam — Vindhya-sāgara-pradarśanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 53,
+          "title_dev": "मासातिक्रमेण भयार्तानां वानराणां मन्त्रणा — अङ्गदस्य पुनरृक्षबिलप्रवेशप्रस्तावः",
+          "title_iast": "Māsātikrameṇa Bhayārtānāṃ Vānarāṇāṃ Mantraṇā — Aṅgadasya Punar Ṛkṣabila-praveśa-prastāvaḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 54,
+          "title_dev": "हनुमता भेदनीतिप्रयोगेणाङ्गदनिग्रहणम् — सुग्रीवसौजन्यप्रशंसा",
+          "title_iast": "Hanumatā Bheda-nīti-prayogeṇa Aṅgada-nigrahaṇam — Sugrīva-saujanya-praśaṃsā",
+          "verse_count": 22
+        },
+        {
+          "sarga": 55,
+          "title_dev": "अङ्गदस्य सुग्रीवनिन्दा — प्रायोपवेशननिश्चयः",
+          "title_iast": "Aṅgadasya Sugrīva-nindā — Prāyopaveśana-niścayaḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 56,
+          "title_dev": "प्रायोपविष्टानां वानराणां विलापः — सम्पात्यागमनम् — जटायुर्वधश्रवणम्",
+          "title_iast": "Prāyopaviṣṭānāṃ Vānarāṇāṃ Vilāpaḥ — Sampātyāgamanam — Jaṭāyur-vadha-śravaṇam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 57,
+          "title_dev": "पर्वतादवतारितस्य सम्पातेः पुरतोऽङ्गदेन रामजटायुर्वृत्तान्तकथनम्",
+          "title_iast": "Parvatād Avatāritasya Sampāteḥ Purato 'ṅgadena Rāma-Jaṭāyur-vṛttānta-kathanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 58,
+          "title_dev": "सम्पातिना स्ववृत्तान्तकथनम् — लङ्कायां सीताया अवस्थितिप्रकाशनम्",
+          "title_iast": "Sampātinā Sva-vṛttānta-kathanam — Laṅkāyāṃ Sītāyā Avasthiti-prakāśanam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 59,
+          "title_dev": "रात्रिंदिवगतेन सुपर्णोपाख्यानेन सम्पातिना लङ्कावर्णनम् — गृध्रदृष्टिशक्तिप्रकाशनम्",
+          "title_iast": "Rātriṃdiva-gatena Suparṇopākhyānena Sampātinā Laṅkā-varṇanam — Gṛdhra-dṛṣṭi-śakti-prakāśanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 60,
+          "title_dev": "जटायुषे जलदानम् — सम्पातेः पूर्ववृत्तान्तः — निशामकरमुन्याश्रमगमनम्",
+          "title_iast": "Jaṭāyuṣe Jala-dānam — Sampāteḥ Pūrva-vṛttāntaḥ — Niśākara-munyāśrama-gamanam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 61,
+          "title_dev": "सूर्यमण्डलानुधावनेन सम्पातेः पक्षदाहवृत्तान्तः",
+          "title_iast": "Sūrya-maṇḍalānudhāvanena Sampāteḥ Pakṣa-dāha-vṛttāntaḥ",
+          "verse_count": 17
+        },
+        {
+          "sarga": 62,
+          "title_dev": "निशाकरमुनिवरप्रदानम् — रामकार्यदर्शनार्थं प्राणधारणोपदेशः",
+          "title_iast": "Niśākara-muni-vara-pradānam — Rāmakārya-darśanārthaṃ Prāṇa-dhāraṇopadeśaḥ",
+          "verse_count": 15
+        },
+        {
+          "sarga": 63,
+          "title_dev": "मुनिवचनात् सम्पातेः नूतनपक्षोद्भवः — गगनारोहणम् — दक्षिणसमुद्रतीरप्राप्तिः",
+          "title_iast": "Muni-vacanāt Sampāteḥ Nūtana-pakṣodbhavaḥ — Gaganārohaṇam — Dakṣiṇa-samudra-tīra-prāptiḥ",
+          "verse_count": 15
+        },
+        {
+          "sarga": 64,
+          "title_dev": "महोदधिदर्शनेन वानराणां विषादः — अङ्गदकृताश्वासनम्",
+          "title_iast": "Mahodadhi-darśanena Vānarāṇāṃ Viṣādaḥ — Aṅgadakṛtāśvāsanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 65,
+          "title_dev": "गजादिभिः स्वस्वल्लङ्घनशक्तिप्रकाशनम् — जाम्बवता हनुमत्प्रेरणम्",
+          "title_iast": "Gajādibhiḥ Sva-sva-laṅghana-śakti-prakāśanam — Jāmbavatā Hanumat-preraṇam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 66,
+          "title_dev": "जाम्बवता हनुमदवतारवर्णनम् — समुद्रलङ्घनप्रोत्साहनम् — हनुमतो विश्वरूपधारणम्",
+          "title_iast": "Jāmbavatā Hanumad-avatāra-varṇanam — Samudra-laṅghana-protsāhanam — Hanumato Viśvarūpa-dhāraṇam",
+          "verse_count": 38
+        },
+        {
+          "sarga": 67,
+          "title_dev": "महेन्द्रगिरिशिखरारोहणम् — हनुमत्सिंहनादः — लङ्काभिमुखमुत्पतनोद्योगः",
+          "title_iast": "Mahendragiri-śikharārohaṇam — Hanumat-siṃhanādaḥ — Laṅkābhimukham Utpatanodyogaḥ",
+          "verse_count": 49
+        }
+      ]
+    },
+    {
+      "kanda": 5,
+      "name": "Sundarakāṇḍa",
+      "name_sanskrit": "सुन्दरकाण्डम्",
+      "total_sargas": 68,
+      "total_verses": 2863,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "हनुमत्समुद्रलङ्घनम् — मैनाकसुरसासिंहिकावृत्तान्तः — लङ्कातीरप्राप्तिः",
+          "title_iast": "Hanumat-samudra-laṅghanam — Maināka-Surasā-Siṃhikā-vṛttāntaḥ — Laṅkā-tīra-prāptiḥ",
+          "verse_count": 213
+        },
+        {
+          "sarga": 2,
+          "title_dev": "लङ्कापुरीवर्णनम् — प्रदोषे सूक्ष्मरूपेण लङ्काप्रवेशोद्योगः",
+          "title_iast": "Laṅkāpurī-varṇanam — Pradoṣe Sūkṣmarūpeṇa Laṅkā-praveśodyogaḥ",
+          "verse_count": 58
+        },
+        {
+          "sarga": 3,
+          "title_dev": "लङ्काधिदैवतया लङ्किन्या सह युद्धम् — लङ्किनीपराजयः — लङ्काप्रवेशः",
+          "title_iast": "Laṅkādhidaivatayā Laṅkinyā Saha Yuddham — Laṅkinī-parājayaḥ — Laṅkā-praveśaḥ",
+          "verse_count": 51
+        },
+        {
+          "sarga": 4,
+          "title_dev": "चन्द्रिकायां लङ्कागृहराजमार्गविचयः — रावणान्तःपुरप्रवेशः",
+          "title_iast": "Candrikāyāṃ Laṅkā-gṛha-rājamārga-vicayaḥ — Rāvaṇāntaḥpura-praveśaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 5,
+          "title_dev": "चन्द्रोदयवर्णनम् — रावणान्तःपुरे सीतान्वेषणम्",
+          "title_iast": "Candrodaya-varṇanam — Rāvaṇāntaḥpure Sītānveṣaṇam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 6,
+          "title_dev": "प्रहस्तादिभवनान्वेषणम् — रावणमहाप्रासादप्रवेशः",
+          "title_iast": "Prahastādi-bhavanānveṣaṇam — Rāvaṇa-mahāprāsāda-praveśaḥ",
+          "verse_count": 44
+        },
+        {
+          "sarga": 7,
+          "title_dev": "रावणान्तःपुरवैभववर्णनम् — पुष्पकविमानदर्शनम्",
+          "title_iast": "Rāvaṇāntaḥpura-vaibhava-varṇanam — Puṣpaka-vimāna-darśanam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 8,
+          "title_dev": "विश्वकर्मनिर्मितपुष्पकविमानवर्णनम्",
+          "title_iast": "Viśvakarma-nirmita-Puṣpaka-vimāna-varṇanam",
+          "verse_count": 8
+        },
+        {
+          "sarga": 9,
+          "title_dev": "पुष्पकविमानारोहणम् — सुप्तरावणनारीगणदर्शनम्",
+          "title_iast": "Puṣpaka-vimānārohaṇam — Supta-Rāvaṇa-nārīgaṇa-darśanam",
+          "verse_count": 73
+        },
+        {
+          "sarga": 10,
+          "title_dev": "सुप्तरावणदर्शनम् — मन्दोदरीदर्शनेन सीताभ्रान्तिः — भ्रान्तिनिरसनम्",
+          "title_iast": "Supta-Rāvaṇa-darśanam — Mandodarī-darśanena Sītā-bhrāntiḥ — Bhrānti-nirasanam",
+          "verse_count": 54
+        },
+        {
+          "sarga": 11,
+          "title_dev": "आपानभूमिविचयः — परस्त्रीदर्शनजन्यधर्मशङ्कापरिहारः",
+          "title_iast": "Āpānabhūmi-vicayaḥ — Parastrī-darśana-janya-dharma-śaṅkā-parihāraḥ",
+          "verse_count": 48
+        },
+        {
+          "sarga": 12,
+          "title_dev": "अन्तःपुरे सीतामदृष्ट्वा हनुमद्विषादः — पुनरन्वेषणनिश्चयः",
+          "title_iast": "Antaḥpure Sītām Adṛṣṭvā Hanumad-viṣādaḥ — Punar-anveṣaṇa-niścayaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 13,
+          "title_dev": "अशोकवनिकादर्शनोद्योगः — अनिर्वेदप्रशंसा — देवतानमस्कारः",
+          "title_iast": "Aśokavanikā-darśanodyogaḥ — Anirveda-praśaṃsā — Devatā-namaskāraḥ",
+          "verse_count": 69
+        },
+        {
+          "sarga": 14,
+          "title_dev": "अशोकवनिकाप्रवेशः — चैत्यप्रासाददर्शनम् — शिंशपावृक्षारोहणम्",
+          "title_iast": "Aśokavanikā-praveśaḥ — Caitya-prāsāda-darśanam — Śiṃśapā-vṛkṣārohaṇam",
+          "verse_count": 52
+        },
+        {
+          "sarga": 15,
+          "title_dev": "शिंशपामूले राक्षसीपरिवृतायाः सीताया दर्शनम्",
+          "title_iast": "Śiṃśapāmūle Rākṣasī-parivṛtāyāḥ Sītāyā Darśanam",
+          "verse_count": 54
+        },
+        {
+          "sarga": 16,
+          "title_dev": "सीताशीलादिप्रशंसा — रामदुःखानुस्मरणेन हनुमच्छोकः",
+          "title_iast": "Sītā-śīlādi-praśaṃsā — Rāma-duḥkhānusmaraṇena Hanumac-chokaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 17,
+          "title_dev": "चन्द्रोदयः — विकृताकारराक्षसीमध्यगतायाः सीताया अवलोकनम्",
+          "title_iast": "Candrodayaḥ — Vikṛtākāra-rākṣasī-madhyagatāyāḥ Sītāyā Avalokanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 18,
+          "title_dev": "अपररात्रे सबलपरिवारस्य रावणस्याशोकवनिकागमनम्",
+          "title_iast": "Apararātre Sa-balaparivārasya Rāvaṇasyāśokavanikā-gamanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 19,
+          "title_dev": "रावणदर्शनेन सीताया भयवेपथुः — पतिध्यानम्",
+          "title_iast": "Rāvaṇa-darśanena Sītāyā Bhaya-vepathuḥ — Pati-dhyānam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 20,
+          "title_dev": "रावणकृतसीताप्रलोभनम् — आत्मप्रशंसा",
+          "title_iast": "Rāvaṇakṛta-Sītā-pralobhanam — Ātma-praśaṃsā",
+          "verse_count": 36
+        },
+        {
+          "sarga": 21,
+          "title_dev": "तृणमन्तरतः कृत्वा सीतया रावणप्रत्याख्यानम् — पातिव्रत्यगौरवम्",
+          "title_iast": "Tṛṇam Antarataḥ Kṛtvā Sītayā Rāvaṇa-pratyākhyānam — Pātivratya-gauravam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 22,
+          "title_dev": "सीताकृतरावणोपदेशः — क्रुद्धरावणेन द्विमासावधिदानम्",
+          "title_iast": "Sītākṛta-Rāvaṇopadeśaḥ — Kruddha-Rāvaṇena Dvi-māsāvadhi-dānam",
+          "verse_count": 46
+        },
+        {
+          "sarga": 23,
+          "title_dev": "राक्षसीभिरनेकप्रकारं सीताप्रलोभनम्",
+          "title_iast": "Rākṣasībhir Aneka-prakāraṃ Sītā-pralobhanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 24,
+          "title_dev": "क्रूरराक्षसीभिः सीताभर्त्सनम् — सीताया अश्रुमोचनम्",
+          "title_iast": "Krūra-rākṣasībhiḥ Sītā-bhartsanam — Sītāyā Aśru-mocanam",
+          "verse_count": 47
+        },
+        {
+          "sarga": 25,
+          "title_dev": "राक्षसीतर्जितायाः सीतायाः करुणविलापः",
+          "title_iast": "Rākṣasī-tarjitāyāḥ Sītāyāḥ Karuṇa-vilāpaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 26,
+          "title_dev": "सीताविलापः — प्राणत्यागनिश्चयः",
+          "title_iast": "Sītā-vilāpaḥ — Prāṇa-tyāga-niścayaḥ",
+          "verse_count": 49
+        },
+        {
+          "sarga": 27,
+          "title_dev": "त्रिजटास्वप्नवृत्तान्तः — सीताविजयसूचकशुभनिमित्तानि",
+          "title_iast": "Trijaṭā-svapna-vṛttāntaḥ — Sītā-vijaya-sūcaka-śubha-nimittāni",
+          "verse_count": 53
+        },
+        {
+          "sarga": 28,
+          "title_dev": "दुःखार्तायाः सीताया वेणीपाशेनोग्द्बन्धनव्यवसायः",
+          "title_iast": "Duḥkhārtāyāḥ Sītāyā Veṇī-pāśenodbandhana-vyavasāyaḥ",
+          "verse_count": 19
+        },
+        {
+          "sarga": 29,
+          "title_dev": "वामाक्षिबाहूरुस्पन्दनादिशुभशकुनैस्सीतायाः समाश्वासनम्",
+          "title_iast": "Vāmākṣi-bāhūru-spandanādi-śubha-śakunais Sītāyāḥ Samāśvāsanam",
+          "verse_count": 8
+        },
+        {
+          "sarga": 30,
+          "title_dev": "हनुमता सीतासम्भाषणोपायचिन्तनम् — दूतधर्मविमर्शः",
+          "title_iast": "Hanumatā Sītā-saṃbhāṣaṇopāya-cintanam — Dūta-dharma-vimarśaḥ",
+          "verse_count": 44
+        },
+        {
+          "sarga": 31,
+          "title_dev": "शिंशपावृक्षास्थितेन हनुमता मधुरया वाचा रामकथासङ्कीर्तनम्",
+          "title_iast": "Śiṃśapā-vṛkṣāsthitena Hanumatā Madhurayā Vācā Rāma-kathā-saṅkīrtanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 32,
+          "title_dev": "वृक्षोपरि कपिरूपं दृष्ट्वा सीताया विस्मयः — स्वप्नशङ्का",
+          "title_iast": "Vṛkṣopari Kapirūpaṃ Dṛṣṭvā Sītāyā Vismayaḥ — Svapna-śaṅkā",
+          "verse_count": 14
+        },
+        {
+          "sarga": 33,
+          "title_dev": "हनुमतो वृक्षामवरोहणम् — सीताहनुमत्संवादः",
+          "title_iast": "Hanumato Vṛkṣād Avarohaṇam — Sītā-Hanumat-saṃvādaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 34,
+          "title_dev": "मायारावणशङ्कया सीतयोद्वेगः — हनुमता स्ववृत्तान्तनिवेदनम्",
+          "title_iast": "Māyā-Rāvaṇa-śaṅkayā Sītayodvegaḥ — Hanumatā Sva-vṛttānta-nivedanam",
+          "verse_count": 40
+        },
+        {
+          "sarga": 35,
+          "title_dev": "रामलक्ष्मणसामुद्रिकलक्षणवर्णनम् — रामसुग्रीवसख्यकथनम् — सीताप्रत्ययोत्पादनम्",
+          "title_iast": "Rāma-Lakṣmaṇa-sāmudrika-lakṣaṇa-varṇanam — Rāma-Sugrīva-sakhya-kathanam — Sītā-pratyayotpādanam",
+          "verse_count": 89
+        },
+        {
+          "sarga": 36,
+          "title_dev": "रामाङ्गुलीयकप्रदानम् — सीताहर्षः — रामकुशलप्रश्नः",
+          "title_iast": "Rāmāṅgulīyaka-pradānam — Sītā-harṣaḥ — Rāma-kuśala-praśnaḥ",
+          "verse_count": 47
+        },
+        {
+          "sarga": 37,
+          "title_dev": "हनुमता पष्ठ्यारोहणप्रार्थना — सीतया परपुरुषस्पर्शानौचित्यकथनम्",
+          "title_iast": "Hanumatā Pṛṣṭhārohaṇa-prārthanā — Sītayā Parapuruṣa-sparśānaucitya-kathanam",
+          "verse_count": 68
+        },
+        {
+          "sarga": 38,
+          "title_dev": "सीतया चित्रकूटकाकवृत्तान्तेनाभिज्ञानकथनम् — चूडामणिप्रदानम्",
+          "title_iast": "Sītayā Citrakūṭa-kāka-vṛttāntenābhijñāna-kathanam — Cūḍāmaṇi-pradānam",
+          "verse_count": 70
+        },
+        {
+          "sarga": 39,
+          "title_dev": "चूडामणिं गृहीत्वा प्रस्थितस्य हनुमतः सीतासमाश्वासनम्",
+          "title_iast": "Cūḍāmaṇiṃ Gṛhītvā Prasthitasya Hanumataḥ Sītā-samāśvāsanam",
+          "verse_count": 54
+        },
+        {
+          "sarga": 40,
+          "title_dev": "सीतायाः सन्देशः — हनुमतः प्रस्थानम्",
+          "title_iast": "Sītāyāḥ Sandeśaḥ — Hanumataḥ Prasthānam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 41,
+          "title_dev": "परबलविमर्दनार्थमशोकवनिकाभङ्गः — तोरणारोहणम्",
+          "title_iast": "Parabala-vimardanārtham Aśokavanikā-bhaṅgaḥ — Toraṇārohaṇam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 42,
+          "title_dev": "किङ्कराशीतिसहस्रवधः — हनुमत्सिंहनादः",
+          "title_iast": "Kiṅkarāśīti-sahasra-vadhaḥ — Hanumat-siṃhanādaḥ",
+          "verse_count": 44
+        },
+        {
+          "sarga": 43,
+          "title_dev": "चैत्यप्रासाददहनम् — प्रासादपालवधः",
+          "title_iast": "Caitya-prāsāda-dahanam — Prāsādapāla-vadhaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 44,
+          "title_dev": "जम्बुमालिवधः",
+          "title_iast": "Jambumāli-vadhaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 45,
+          "title_dev": "मन्त्रिपुत्रसप्तकवधः",
+          "title_iast": "Mantriputra-saptaka-vadhaḥ",
+          "verse_count": 17
+        },
+        {
+          "sarga": 46,
+          "title_dev": "विरूपाक्षयूपाक्षादिपञ्चसेनापतिवधः",
+          "title_iast": "Virūpākṣa-Yūpākṣādi-pañca-senāpati-vadhaḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 47,
+          "title_dev": "अक्षकुमारवधः",
+          "title_iast": "Akṣakumāra-vadhaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 48,
+          "title_dev": "इन्द्रजित्समरोद्योगः — ब्रह्मास्त्रेण हनुमद्बन्धनम् — पैतामहवरस्मरणम्",
+          "title_iast": "Indrajit-samarodyogaḥ — Brahmāstreṇa Hanumad-bandhanam — Paitāmaha-vara-smaraṇam",
+          "verse_count": 61
+        },
+        {
+          "sarga": 49,
+          "title_dev": "रावणसभायां हनुमद्दर्शनम् — रावणप्रभाववर्णनम्",
+          "title_iast": "Rāvaṇa-sabhāyāṃ Hanumad-darśanam — Rāvaṇa-prabhāva-varṇanam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 50,
+          "title_dev": "प्रहस्तप्रश्नः — हनुमतो रामदूतत्वख्यापनम्",
+          "title_iast": "Prahasta-praśnaḥ — Hanumato Rāmadūtatva-khyāpanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 51,
+          "title_dev": "हनुमता रावणाय धर्मार्थयुक्तो हितोपदेशः — सीतासमर्पणोपदेशः",
+          "title_iast": "Hanumatā Rāvaṇāya Dharmārtha-yukto Hitopadeśaḥ — Sītā-samarpaṇopadeśaḥ",
+          "verse_count": 45
+        },
+        {
+          "sarga": 52,
+          "title_dev": "क्रुद्धरावणाज्ञप्तदूतवधस्य विभीषणेन निवारणम् — दूतअवध्यत्वनिर्णयः",
+          "title_iast": "Kruddha-Rāvaṇājñapta-dūta-vadhasya Vibhīṣaṇena Nivāraṇam — Dūtāvadhyatva-nirṇayaḥ",
+          "verse_count": 28
+        },
+        {
+          "sarga": 53,
+          "title_dev": "हनुमल्लाङ्गूलदीपनम् — सीताप्रार्थनया शीतलतानूभूतिः — लङ्कादहनोपक्रमः",
+          "title_iast": "Hanumal-lāṅgūla-dīpanam — Sītā-prārthanayā Śītalatānubhūtiḥ — Laṅkā-dahanopakramaḥ",
+          "verse_count": 44
+        },
+        {
+          "sarga": 54,
+          "title_dev": "लङ्कादहनम् — विभीषणभवनवर्जं सर्वलङ्काप्रदाहः",
+          "title_iast": "Laṅkā-dahanam — Vibhīṣaṇa-bhavana-varjaṃ Sarva-Laṅkā-pradāhaḥ",
+          "verse_count": 51
+        },
+        {
+          "sarga": 55,
+          "title_dev": "सीतादाहशङ्कया हनुमत्परितापः — अरिष्टपर्वते चारणवाक्यात्सीताकौशलश्रवणम्",
+          "title_iast": "Sītā-dāha-śaṅkayā Hanumat-paritāpaḥ — Ariṣṭaparvate Cāraṇa-vākyāt Sītā-kauśala-śravaṇam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 56,
+          "title_dev": "पुनः सीतादर्शनम् — अरिष्टगिरिशिखरादुत्पतनम्",
+          "title_iast": "Punaḥ Sītā-darśanam — Ariṣṭagiri-śikharād Utpatanam",
+          "verse_count": 51
+        },
+        {
+          "sarga": 57,
+          "title_dev": "समुद्रलङ्घनम् — महेन्द्रगिरौ वानरसैन्येन हनुमत्स्वागतम्",
+          "title_iast": "Samudra-laṅghanam — Mahendragirau Vānara-sainyena Hanumat-svāgatam",
+          "verse_count": 53
+        },
+        {
+          "sarga": 58,
+          "title_dev": "जाम्बवदादिभ्यः समुद्रलङ्घनादिलङ्कादहनान्तवृत्तान्तकथनम्",
+          "title_iast": "Jāmbavad-ādibhyaḥ Samudra-laṅghanādi-Laṅkā-dahanānta-vṛttānta-kathanam",
+          "verse_count": 169
+        },
+        {
+          "sarga": 59,
+          "title_dev": "सीताशीलप्रशंसा — रामप्रतापवर्णनम्",
+          "title_iast": "Sītā-śīla-praśaṃsā — Rāma-pratāpa-varṇanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 60,
+          "title_dev": "अङ्गदस्य लङ्काविजयप्रस्तावः — जाम्बवता तन्निवारणम्",
+          "title_iast": "Aṅgadasya Laṅkā-vijaya-prastāvaḥ — Jāmbavatā Tan-nivāraṇam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 61,
+          "title_dev": "मधुवनप्रवेशः — वानरैर्मधुपानम् — दधिमुखविरोधः",
+          "title_iast": "Madhuvana-praveśaḥ — Vānarair Madhupānam — Dadhimukha-virodhaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 62,
+          "title_dev": "दधिमुखवानरकलहः — अङ्गदेन दधिमुखनिग्रहः",
+          "title_iast": "Dadhimukha-vānara-kalahaḥ — Aṅgadena Dadhimukha-nigrahaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 63,
+          "title_dev": "दधिमुखेन सुग्रीवाय मधुवनध्वंसनिवेदनम् — सुग्रीवस्य कार्यसिद्धिहर्षः",
+          "title_iast": "Dadhimukhena Sugrīvāya Madhuvana-dhvaṃsa-nivedanam — Sugrīvasya Kāryasiddhi-harṣaḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 64,
+          "title_dev": "दधिमुखवाक्याद्वानराणां प्रस्रवणगिरिप्रस्थानम् — रामसुग्रीवसमीपप्राप्तिः",
+          "title_iast": "Dadhimukha-vākyād Vānarāṇāṃ Prasravaṇagiri-prasthānam — Rāma-Sugrīva-samīpa-prāptiḥ",
+          "verse_count": 45
+        },
+        {
+          "sarga": 65,
+          "title_dev": "दृष्टा सीतेति रामाय निवेदनम् — चूडामणिप्रदानम्",
+          "title_iast": "Dṛṣṭā Sīteti Rāmāya Nivedanam — Cūḍāmaṇi-pradānam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 66,
+          "title_dev": "चूडामणिदर्शनेन रामविलापः — सीतासन्देशप्रश्नः",
+          "title_iast": "Cūḍāmaṇi-darśanena Rāma-vilāpaḥ — Sītā-sandeśa-praśnaḥ",
+          "verse_count": 15
+        },
+        {
+          "sarga": 67,
+          "title_dev": "हनुमता चित्रकूटकाकवृत्तान्तादिसीतासन्देशनिवेदनम्",
+          "title_iast": "Hanumatā Citrakūṭa-kāka-vṛttāntādi-Sītā-sandeśa-nivedanam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 68,
+          "title_dev": "मनःशिलातिलकवृत्तान्तः — सीताया आश्वासनप्रकारकथनम्",
+          "title_iast": "Manaḥśilā-tilaka-vṛttāntaḥ — Sītāyā Āśvāsana-prakāra-kathanam",
+          "verse_count": 29
+        }
+      ]
+    },
+    {
+      "kanda": 6,
+      "name": "Yuddhakāṇḍa",
+      "name_sanskrit": "युद्धकाण्डम्",
+      "total_sargas": 131,
+      "total_verses": 5779,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "रामेण हनुमत्प्रशंसा — हनुमदालिङ्गनम्",
+          "title_iast": "Rāmeṇa Hanumat-praśaṃsā — Hanumad-āliṅganam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 2,
+          "title_dev": "सुग्रीवेण रामाय लङ्काप्रयाणोत्साहनम्",
+          "title_iast": "Sugrīveṇa Rāmāya Laṅkā-prayāṇotsāhanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 3,
+          "title_dev": "हनुमता लङ्कादुर्गसैन्यपरिमाणकथनम्",
+          "title_iast": "Hanumatā Laṅkā-durga-sainya-parimāṇa-kathanam",
+          "verse_count": 33
+        },
+        {
+          "sarga": 4,
+          "title_dev": "दक्षिणसमुद्रतीरं प्रति वानरसैन्यप्रस्थानम् — लङ्कातीरप्राप्तिः",
+          "title_iast": "Dakṣiṇa-samudra-tīraṃ Prati Vānara-sainya-prasthānam — Laṅkā-tīra-prāptiḥ",
+          "verse_count": 121
+        },
+        {
+          "sarga": 5,
+          "title_dev": "समुद्रतीरे सीतामनुस्मृत्य रामस्य शोकविलापः",
+          "title_iast": "Samudra-tīre Sītām Anusmṛtya Rāmasya Śoka-vilāpaḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 6,
+          "title_dev": "रावणस्य मन्त्रिभिस्सह मन्त्रणम्",
+          "title_iast": "Rāvaṇasya Mantribhis Saha Mantraṇam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 7,
+          "title_dev": "राक्षसै रावणस्य प्रोत्साहनम्",
+          "title_iast": "Rākṣasai Rāvaṇasya Protsāhanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 8,
+          "title_dev": "प्रहस्तद्विविदप्रमुखैरात्मबलप्रकाशनम्",
+          "title_iast": "Prahasta-Dvivida-pramukhair Ātma-bala-prakāśanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 9,
+          "title_dev": "विभीषणेन रामपराक्रमकथनपूर्वकं सीताप्रदानोपदेशः",
+          "title_iast": "Vibhīṣaṇena Rāma-parākrama-kathana-pūrvakaṃ Sītā-pradānopadeśaḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 10,
+          "title_dev": "विभीषणेन उत्पातदर्शनपूर्वकं सीतासमर्पणप्रार्थना",
+          "title_iast": "Vibhīṣaṇena Utpāta-darśana-pūrvakaṃ Sītā-samarpaṇa-prārthanā",
+          "verse_count": 29
+        },
+        {
+          "sarga": 11,
+          "title_dev": "रावणस्य मन्त्रणशालयागमनम् — मन्त्रिसन्निपातः",
+          "title_iast": "Rāvaṇasya Mantraṇa-śālā-gamanam — Mantri-sannipātaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 12,
+          "title_dev": "कुम्भकर्णवाक्यम् — रावणाय युद्धप्रतिज्ञा",
+          "title_iast": "Kumbhakarṇa-vākyam — Rāvaṇāya Yuddha-pratijñā",
+          "verse_count": 40
+        },
+        {
+          "sarga": 13,
+          "title_dev": "महापार्श्वेन बलात् सीताोपभोगोपदेशः — रावणेन वेदवतीशापस्मरणम्",
+          "title_iast": "Mahāpārśvena Balāt Sītopabhogopadeśaḥ — Rāvaṇena Vedavatī-śāpa-smaraṇam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 14,
+          "title_dev": "विभीषणेन पुनः सीतासमर्पणोपदेशः",
+          "title_iast": "Vibhīṣaṇena Punaḥ Sītā-samarpaṇopadeśaḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 15,
+          "title_dev": "इन्द्रजिता विभीषणवचःप्रत्याख्यानम् — विभीषणस्य प्रतिवचनम्",
+          "title_iast": "Indrajitā Vibhīṣaṇa-vacaḥ-pratyākhyānam — Vibhīṣaṇasya Prativacanam",
+          "verse_count": 14
+        },
+        {
+          "sarga": 16,
+          "title_dev": "क्रुद्धरावणेन विभीषणभर्त्सनम् — विभीषणस्य गगनेऽवस्थानम्",
+          "title_iast": "Kruddha-Rāvaṇena Vibhīṣaṇa-bhartsanam — Vibhīṣaṇasya Gagane 'vasthānam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 17,
+          "title_dev": "चतुर्भिर्मन्त्रिभिः सह विभीषणस्य रामसमीपागमनम् — वानरमन्त्रणम् — हनुमद्वचः",
+          "title_iast": "Caturbhir Mantribhiḥ Saha Vibhīṣaṇasya Rāma-samīpāgamanam — Vānara-mantraṇam — Hanumad-vacaḥ",
+          "verse_count": 68
+        },
+        {
+          "sarga": 18,
+          "title_dev": "रामेण शरणागतविभीषणस्वीकारप्रतिज्ञा — अभयप्रदानव्रतम्",
+          "title_iast": "Rāmeṇa Śaraṇāgata-Vibhīṣaṇa-svīkāra-pratijñā — Abhaya-pradāna-vratam",
+          "verse_count": 39
+        },
+        {
+          "sarga": 19,
+          "title_dev": "विभीषणस्य रामपादाभिवादनम् — लङ्काराज्ये विभीषणाभिषेकः",
+          "title_iast": "Vibhīṣaṇasya Rāma-pādābhivādanam — Laṅkā-rājye Vibhīṣaṇābhiṣekaḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 20,
+          "title_dev": "रावणप्रहितस्य शार्दूलचारस्य वानरसैन्यदर्शनम् — रावणाय निवेदनम्",
+          "title_iast": "Rāvaṇa-prahitasya Śārdūla-cārasya Vānara-sainya-darśanam — Rāvaṇāya Nivedanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 21,
+          "title_dev": "समुद्रतरणोपायचिन्तनम् — रामेण सागरमुद्दिश्य दर्भशयनाश्रयणम्",
+          "title_iast": "Samudra-taraṇopāya-cintanam — Rāmeṇa Sāgaram Uddiśya Darbha-śayanāśrayaṇam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 22,
+          "title_dev": "समुद्रकोपः — ब्रह्मास्त्रसन्धानम् — सागरस्य प्रत्यक्षीभावः — नलसेतुविधानोपदेशः",
+          "title_iast": "Samudra-kopaḥ — Brahmāstra-sandhānam — Sāgarasya Pratyakṣībhāvaḥ — Nala-setu-vidhānopadeśaḥ",
+          "verse_count": 87
+        },
+        {
+          "sarga": 23,
+          "title_dev": "रामेण महाघोरौत्पातिकनिमित्तदर्शनम्",
+          "title_iast": "Rāmeṇa Mahā-ghorautpātika-nimitta-darśanam",
+          "verse_count": 16
+        },
+        {
+          "sarga": 24,
+          "title_dev": "वानरैर्निगृहीतस्य शुकस्य मोचनम् — शुकस्य रावणसमीपगमनम्",
+          "title_iast": "Vānarair Nigṛhītasya Śukasya Mocanam — Śukasya Rāvaṇa-samīpa-gamanam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 25,
+          "title_dev": "शुकसारणयोर्वानरसैन्यप्रवेशः — विभीषणेन ग्रहणं रामेण मोचनं च",
+          "title_iast": "Śuka-Sāraṇayor Vānara-sainya-praveśaḥ — Vibhīṣaṇena Grahaṇaṃ Rāmeṇa Mocanaṃ Ca",
+          "verse_count": 33
+        },
+        {
+          "sarga": 26,
+          "title_dev": "शुकसारणाभ्यां रावणाय वानरयूथपपरिचयकथनम् (प्रथमः भागः)",
+          "title_iast": "Śuka-Sāraṇābhyāṃ Rāvaṇāya Vānara-yūthapa-paricaya-kathanam (Prathamaḥ Bhāgaḥ)",
+          "verse_count": 47
+        },
+        {
+          "sarga": 27,
+          "title_dev": "शुकसारणाभ्यां वानरयूथपपरिचयकथनम् (द्वितीयः भागः)",
+          "title_iast": "Śuka-Sāraṇābhyāṃ Vānara-yūthapa-paricaya-kathanam (Dvitīyaḥ Bhāgaḥ)",
+          "verse_count": 48
+        },
+        {
+          "sarga": 28,
+          "title_dev": "शुकसारणाभ्यां रामलक्ष्मणसुग्रीवादिवर्णनम्",
+          "title_iast": "Śuka-Sāraṇābhyāṃ Rāma-Lakṣmaṇa-Sugrīvādi-varṇanam",
+          "verse_count": 42
+        },
+        {
+          "sarga": 29,
+          "title_dev": "शार्दूलादिचारप्रैषणम् — विभीषणेन ग्रहणम् — रावणाय निवेदनम्",
+          "title_iast": "Śārdūlādi-cāra-praiṣaṇam — Vibhīṣaṇena Grahaṇam — Rāvaṇāya Nivedanam",
+          "verse_count": 29
+        },
+        {
+          "sarga": 30,
+          "title_dev": "शार्दूलेन रावणाय सुग्रीववानरयूथपबलवर्णनम्",
+          "title_iast": "Śārdūlena Rāvaṇāya Sugrīva-vānara-yūthapa-bala-varṇanam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 31,
+          "title_dev": "मायारामशिरोराधनुषोर्निर्माणार्थं विद्युज्जिह्वस्य नियोजनम् — अशोकवनिकायां रावणागमनम्",
+          "title_iast": "Māyā-Rāma-śiro-dhanuṣor Nirmāṇārthaṃ Vidyujjihvasya Niyojanam — Aśokavanikāyāṃ Rāvaṇāgamanam",
+          "verse_count": 45
+        },
+        {
+          "sarga": 32,
+          "title_dev": "मायारामशिरोदर्शननेन सीताया दारुणो विलापः — रावणस्य निर्गमनम्",
+          "title_iast": "Māyā-Rāma-śiro-darśanena Sītāyā Dāruṇo Vilāpaḥ — Rāvaṇasya Nirgamanam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 33,
+          "title_dev": "सरमया मायास्वरूपप्रकाशनपूर्वकं सीतासमाश्वासनम्",
+          "title_iast": "Saramayā Māyā-svarūpa-prakāśana-pūrvakaṃ Sītā-samāśvāsanam",
+          "verse_count": 38
+        },
+        {
+          "sarga": 34,
+          "title_dev": "सरमया रावणस्य मन्त्रणवृत्तान्तकथनम्",
+          "title_iast": "Saramayā Rāvaṇasya Mantraṇa-vṛttānta-kathanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 35,
+          "title_dev": "माल्यवता रावणाय राममाहात्म्यकथनपूर्वकं सन्ध्युपदेशः",
+          "title_iast": "Mālyavatā Rāvaṇāya Rāma-māhātmya-kathana-pūrvakaṃ Sandhy-upadeśaḥ",
+          "verse_count": 37
+        },
+        {
+          "sarga": 36,
+          "title_dev": "माल्यवद्वचनतिरस्कारः — रावणेन लङ्काद्वाररक्षाविधानम्",
+          "title_iast": "Mālyavad-vacana-tiraskāraḥ — Rāvaṇena Laṅkā-dvāra-rakṣā-vidhānam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 37,
+          "title_dev": "रामेण वानरव्यूहरचना — विभीषणवाक्याल्लङ्काद्वाररक्षकज्ञानम्",
+          "title_iast": "Rāmeṇa Vānara-vyūha-racanā — Vibhīṣaṇa-vākyāl Laṅkā-dvāra-rakṣaka-jñānam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 38,
+          "title_dev": "सुवेलपर्वतारोहणम् — सुवेलशिखरे रात्रिवासः",
+          "title_iast": "Suvela-parvatārohaṇam — Suvela-śikhare Rātri-vāsaḥ",
+          "verse_count": 19
+        },
+        {
+          "sarga": 39,
+          "title_dev": "सुवेलशिखरात् त्रिकूटलङ्कापुरीदर्शनम्",
+          "title_iast": "Suvela-śikharāt Trikūṭa-Laṅkāpurī-darśanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 40,
+          "title_dev": "सुवेलशिखरात्प्लुत्य सुग्रीवस्य रावणेन सह बाहुयुद्धम्",
+          "title_iast": "Suvela-śikharāt Plutya Sugrīvasya Rāvaṇena Saha Bāhu-yuddham",
+          "verse_count": 30
+        },
+        {
+          "sarga": 41,
+          "title_dev": "रामेण सुग्रीवाय साहसकार्यान्निवारणम् — लङ्काद्वारसंरोधः — अङ्गददूतप्रैषणम्",
+          "title_iast": "Rāmeṇa Sugrīvāya Sāhasa-kāryān Nivāraṇam — Laṅkā-dvāra-saṃrodhaḥ — Aṅgada-dūta-praiṣaṇam",
+          "verse_count": 99
+        },
+        {
+          "sarga": 42,
+          "title_dev": "लङ्कावेष्टनम् — वानरराक्षससङ्ग्रामारम्भः",
+          "title_iast": "Laṅkā-veṣṭanam — Vānara-rākṣasa-saṅgrāmārambhaḥ",
+          "verse_count": 47
+        },
+        {
+          "sarga": 43,
+          "title_dev": "वानरराक्षसयोर्द्वन्द्वयुद्धम् — अङ्गदादिभिः प्रहस्तादिपराजयः",
+          "title_iast": "Vānara-rākṣasayor Dvandva-yuddham — Aṅgadādibhiḥ Prahastādi-parājayaḥ",
+          "verse_count": 46
+        },
+        {
+          "sarga": 44,
+          "title_dev": "घोरं रात्रियुद्धम् — अङ्गदेनन्द्रजितो रथसारथिवधः",
+          "title_iast": "Ghoraṃ Rātri-yuddham — Aṅgadenendrajito Ratha-sārathi-vadhaḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 45,
+          "title_dev": "अन्तर्हितेनेन्द्रजिता नागपाशै रामलक्ष्मणयोर्बन्धनम्",
+          "title_iast": " Antarhitenendrajitā Nāgapāśai Rāma-Lakṣmaṇayor Bandhanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 46,
+          "title_dev": "विभीषणेन सुग्रीवादिसमाश्वासनम् — इन्द्रजिता रावणाय निवेदनम्",
+          "title_iast": "Vibhīṣaṇena Sugrīvādi-samāśvāsanam — Indrajitā Rāvaṇāya Nivedanam",
+          "verse_count": 49
+        },
+        {
+          "sarga": 47,
+          "title_dev": "पुष्पकमारोप्य सीतया बद्धयो रामलक्ष्मणयोर्दर्शनम् — सीताविलापः",
+          "title_iast": "Puṣpakam Āropya Sītayā Baddhayo Rāma-Lakṣmaṇayor Darśanam — Sītā-vilāpaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 48,
+          "title_dev": "त्रिजटया रामलक्ष्मणयोर्जीवनलिङ्गप्रदर्शनेन सीतासमाश्वासनम्",
+          "title_iast": "Trijaṭayā Rāma-Lakṣmaṇayor Jīvana-liṅga-pradarśanena Sītā-samāśvāsanam",
+          "verse_count": 37
+        },
+        {
+          "sarga": 49,
+          "title_dev": "संज्ञालब्धेन रामेण लक्ष्मणं दृष्ट्वा शोकविलापः",
+          "title_iast": "Saṃjñā-labdhena Rāmeṇa Lakṣmaṇaṃ Dṛṣṭvā Śoka-vilāpaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 50,
+          "title_dev": "सुषेणवाक्याद्धनुमदोउद्यमः — गरुडागमनेन नागपाशविमोचनम्",
+          "title_iast": "Suṣeṇa-vākyād Hanumad-udyamaḥ — Garuḍāgamanena Nāgapāśa-vimocanam",
+          "verse_count": 65
+        },
+        {
+          "sarga": 51,
+          "title_dev": "वानरसिंहनादं श्रुत्वा रावणोद्वेगः — धूम्राक्षप्रैषणम्",
+          "title_iast": "Vānara-siṃhanādaṃ Śrutvā Rāvaṇodvegaḥ — Dhūmrākṣa-praiṣaṇam",
+          "verse_count": 36
+        },
+        {
+          "sarga": 52,
+          "title_dev": "धूम्राक्षनिर्याणम् — हनुमता धूम्राक्षवधः",
+          "title_iast": "Dhūmrākṣa-niryāṇam — Hanumatā Dhūmrākṣa-vadhaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 53,
+          "title_dev": "वज्रदंष्ट्रस्य युद्धार्थं निर्याणम्",
+          "title_iast": "Vajradaṃṣṭrasya Yuddhārthaṃ Niryāṇam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 54,
+          "title_dev": "अङ्गदेन वज्रदंष्ट्रवधः",
+          "title_iast": "Aṅgadena Vajradaṃṣṭra-vadhaḥ",
+          "verse_count": 37
+        },
+        {
+          "sarga": 55,
+          "title_dev": "अकम्पनस्य युद्धाय निर्याणम् — वानरैस्सह युद्धम्",
+          "title_iast": "Akampanasya Yuddhāya Niryāṇam — Vānarais Saha Yuddham",
+          "verse_count": 32
+        },
+        {
+          "sarga": 56,
+          "title_dev": "हनुमताकम्पनवधः",
+          "title_iast": "Hanumatākampana-vadhaḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 57,
+          "title_dev": "सेनापतेः प्रहस्तस्य युद्धार्थं निर्याणम्",
+          "title_iast": "Senāpateḥ Prahastasya Yuddhārthaṃ Niryāṇam",
+          "verse_count": 44
+        },
+        {
+          "sarga": 58,
+          "title_dev": "नीलेन प्रहस्तवधः",
+          "title_iast": "Nīlena Prahasta-vadhaḥ",
+          "verse_count": 60
+        },
+        {
+          "sarga": 59,
+          "title_dev": "रावणस्य स्वयं युद्धाय निर्याणम् — सुग्रीवलक्ष्मणहनूमदादिभिर्युद्धम् — रावणेन पराजितस्य प्रतिगमनम्",
+          "title_iast": "Rāvaṇasya Svayaṃ Yuddhāya Niryāṇam — Sugrīva-Lakṣmaṇa-Hanūmad-ādibhir Yuddham — Rāvaṇena Parājitasya Pratigamanam",
+          "verse_count": 146
+        },
+        {
+          "sarga": 60,
+          "title_dev": "रावणाज्ञया कुम्भकर्णप्रबोधनम्",
+          "title_iast": "Rāvaṇājñayā Kumbhakarṇa-prabodhanam",
+          "verse_count": 98
+        },
+        {
+          "sarga": 61,
+          "title_dev": "कुम्भकर्णदर्शननेन वानराणां त्रासः — विभीषणेन कुम्भकर्णवृत्तान्तकथनम्",
+          "title_iast": "Kumbhakarṇa-darśanena Vānarāṇāṃ Trāsaḥ — Vibhīṣaṇena Kumbhakarṇa-vṛttānta-kathanam",
+          "verse_count": 40
+        },
+        {
+          "sarga": 62,
+          "title_dev": "कुम्भकर्णस्य रावणभवनप्रवेशः — रावणस्य परिदेवितम्",
+          "title_iast": "Kumbhakarṇasya Rāvaṇa-bhavana-praveśaḥ — Rāvaṇasya Paridevitam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 63,
+          "title_dev": "कुम्भकर्णेन रावणाय नीतिवचनम् — महोदरवाक्यम् — कुम्भकर्णस्य युद्धप्रतिज्ञा",
+          "title_iast": "Kumbhakarṇena Rāvaṇāya Nīti-vacanam — Mahodara-vākyam — Kumbhakarṇasya Yuddha-pratijñā",
+          "verse_count": 58
+        },
+        {
+          "sarga": 64,
+          "title_dev": "रावणेन कुम्भकर्णायालंकारप्रदानम् — कुम्भकर्णेन सह महापार्श्वमहोदरसंवादः",
+          "title_iast": "Rāvaṇena Kumbhakarṇāyālaṅkāra-pradānam — Kumbhakarṇena Saha Mahāpārśva-Mahodara-saṃvādaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 65,
+          "title_dev": "कुम्भकर्णस्य रणनिर्याणम् — विभीषणकुम्भकर्णसंवादः",
+          "title_iast": "Kumbhakarṇasya Raṇa-niryāṇam — Vibhīṣaṇa-Kumbhakarṇa-saṃvādaḥ",
+          "verse_count": 57
+        },
+        {
+          "sarga": 66,
+          "title_dev": "कुम्भकर्णवानरयुद्धम् — अङ्गदेन वानराणां समाश्वासनम्",
+          "title_iast": "Kumbhakarṇa-vānara-yuddham — Aṅgadena Vānarāṇāṃ Samāśvāsanam",
+          "verse_count": 33
+        },
+        {
+          "sarga": 67,
+          "title_dev": "कुम्भकर्णेन सुग्रीवस्य ग्रहणम् — सुग्रीवेण कर्णनासाच्छेदनम् — रामेण कुम्भकर्णवधः",
+          "title_iast": "Kumbhakarṇena Sugrīvasya Grahaṇam — Sugrīveṇa Karṇa-nāsā-cchedanam — Rāmeṇa Kumbhakarṇa-vadhaḥ",
+          "verse_count": 177
+        },
+        {
+          "sarga": 68,
+          "title_dev": "कुम्भकर्णवधं श्रुत्वा रावणस्य शोकविलापः",
+          "title_iast": "Kumbhakarṇa-vadhaṃ Śrutvā Rāvaṇasya Śoka-vilāpaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 69,
+          "title_dev": "त्रिशिरोदेवान्तकनरान्तकातिकायमहोदरममहापार्श्वानां निर्याणम् — अङ्गदेन नरान्तकवधः",
+          "title_iast": "Triśiro-Devāntaka-Narāntakātikāya-Mahodara-Mahāpārśvānāṃ Niryāṇam — Aṅgadena Narāntaka-vadhaḥ",
+          "verse_count": 96
+        },
+        {
+          "sarga": 70,
+          "title_dev": "हनुमता देवान्तकत्रिशिरसोर्वधः — नीलेन महोदरवधः — ऋषभेण महापार्श्ववधः",
+          "title_iast": "Hanumatā Devāntaka-Triśirasor Vadhaḥ — Nīlena Mahodara-vadhaḥ — Ṛṣabheṇa Mahāpārśva-vadhaḥ",
+          "verse_count": 67
+        },
+        {
+          "sarga": 71,
+          "title_dev": "अतिकायस्य रणप्रवेशः — लक्ष्मणेन ब्रह्मास्त्रेणातिकायवधः",
+          "title_iast": "Atikāyasya Raṇa-praveśaḥ — Lakṣmaṇena Brahmāstreṇātikāya-vadhaḥ",
+          "verse_count": 115
+        },
+        {
+          "sarga": 72,
+          "title_dev": "अतिकायादिवधं श्रुत्वा रावणस्य विषादः — लङ्कारक्षाविधानम्",
+          "title_iast": "Atikāyādi-vadhaṃ Śrutvā Rāvaṇasya Viṣādaḥ — Laṅkā-rakṣā-vidhānam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 73,
+          "title_dev": "इन्द्रजितो निकुम्भिलायां होमः — ब्रह्मास्त्रेण वानरसैन्यरामलक्ष्मणसम्मोहनम्",
+          "title_iast": "Indrajito Nikumbhilāyāṃ Homaḥ — Brahmāstreṇa Vānara-sainya-Rāma-Lakṣmaṇa-sammohanam",
+          "verse_count": 74
+        },
+        {
+          "sarga": 74,
+          "title_dev": "विभीषणहनुमद्भ्यां जाम्बवद्दर्शनम् — हनुमता महौषधिपर्वतानयनम् — वानररामलक्ष्मणसंजीवनम्",
+          "title_iast": "Vibhīṣaṇa-Hanumadbhyāṃ Jāmbavad-darśanam — Hanumatā Mahauṣadhi-parvatānayanam — Vānara-Rāma-Lakṣmaṇa-saṃjīvanam",
+          "verse_count": 77
+        },
+        {
+          "sarga": 75,
+          "title_dev": "सुग्रीवाज्ञया वानरैरुल्काहस्तै रात्रौ लङ्कादाहः — तुमुलं रात्रियुद्धम्",
+          "title_iast": "Sugrīvājñayā Vānarair Ulkā-hastai Rātrau Laṅkā-dāhaḥ — Tumulaṃ Rātri-yuddham",
+          "verse_count": 69
+        },
+        {
+          "sarga": 76,
+          "title_dev": "कुम्भनिकुम्भयोर्युद्धम् — सुग्रीवेण कुम्भवधः",
+          "title_iast": "Kumbha-Nikumbhayor Yuddham — Sugrīveṇa Kumbha-vadhaḥ",
+          "verse_count": 94
+        },
+        {
+          "sarga": 77,
+          "title_dev": "हनुमता निकुम्भवधः",
+          "title_iast": "Hanumatā Nikumbha-vadhaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 78,
+          "title_dev": "खरपुत्रस्य मकराक्षस्य युद्धाय निर्याणम्",
+          "title_iast": "Khara-putrasya Makarākṣasya Yuddhāya Niryāṇam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 79,
+          "title_dev": "रामेण मकराक्षवधः",
+          "title_iast": "Rāmeṇa Makarākṣa-vadhaḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 80,
+          "title_dev": "इन्द्रजितो युद्धाय निर्याणम् — अभिचारहोमः — अन्तर्हितयुद्धम्",
+          "title_iast": "Indrajito Yuddhāya Niryāṇam — Abhicāra-homaḥ — Antarhita-yuddham",
+          "verse_count": 43
+        },
+        {
+          "sarga": 81,
+          "title_dev": "इन्द्रजिता रथे मायासीताया वधः — हनुमता तद्दर्शनम्",
+          "title_iast": "Indrajitā Rathe Māyā-Sītāyā Vadhaḥ — Hanumatā Tad-darśanam",
+          "verse_count": 34
+        },
+        {
+          "sarga": 82,
+          "title_dev": "इन्द्रजितो निकुम्भिलागमनम् — हनुमता रामाय मायासीतावधनिवेदनम्",
+          "title_iast": "Indrajito Nikumbhilā-gamanam — Hanumatā Rāmāya Māyā-Sītā-vadha-nivedanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 83,
+          "title_dev": "मायासीतावधं श्रुत्वा रामस्य मोहः — लक्ष्मणस्य शोकविलापः",
+          "title_iast": "Māyā-Sītā-vadhaṃ Śrutvā Rāmasya Mohaḥ — Lakṣmaṇasya Śoka-vilāpaḥ",
+          "verse_count": 44
+        },
+        {
+          "sarga": 84,
+          "title_dev": "विभीषणेन मायासीतारहस्यकथनम् — निकुम्भिलायां लक्ष्मणप्रेषणोपदेशः",
+          "title_iast": "Vibhīṣaṇena Māyā-Sītā-rahasya-kathanam — Nikumbhilāyāṃ Lakṣmaṇa-preṣaṇopadeśaḥ",
+          "verse_count": 23
+        },
+        {
+          "sarga": 85,
+          "title_dev": "रामेण निकुम्भिलां प्रति सविभीषणलक्ष्मणप्रेषणम् — इन्द्रजितो होमविघ्नः",
+          "title_iast": "Rāmeṇa Nikumbhilāṃ Prati Sa-Vibhīṣaṇa-Lakṣmaṇa-preṣaṇam — Indrajito Homa-vighnaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 86,
+          "title_dev": "निकुम्भिलायां हनुमदिन्द्रजितोर्युद्धम् — लक्ष्मणस्याह्वानम्",
+          "title_iast": "Nikumbhilāyāṃ Hanumad-Indrajitor Yuddham — Lakṣmaṇasyāhvānam",
+          "verse_count": 35
+        },
+        {
+          "sarga": 87,
+          "title_dev": "इन्द्रजिता विभीषणं प्रति परुषवचनम् — विभीषणस्य प्रत्युत्तरम्",
+          "title_iast": "Indrajitā Vibhīṣaṇaṃ Prati Paruṣa-vacanam — Vibhīṣaṇasya Pratyuttaram",
+          "verse_count": 30
+        },
+        {
+          "sarga": 88,
+          "title_dev": "लक्ष्मणेन्द्रजितोस्तुमुलं युद्धम् (प्रथमः भागः)",
+          "title_iast": "Lakṣmaṇendrajitos Tumulaṃ Yuddham (Prathamaḥ Bhāgaḥ)",
+          "verse_count": 36
+        },
+        {
+          "sarga": 89,
+          "title_dev": "लक्ष्मणेन्द्रजितोर्युद्धम् (द्वितीयः भागः) — विभीषणेन वानरोत्साहनम्",
+          "title_iast": "Lakṣmaṇendrajitor Yuddham (Dvitīyaḥ Bhāgaḥ) — Vibhīṣaṇena Vānarotsāhanam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 90,
+          "title_dev": "लक्ष्मणेन सारथिवधः — वानरैरिन्द्रजिदश्ववधः — इन्द्रजितः पुनरभिगमनम्",
+          "title_iast": "Lakṣmaṇena Sārathi-vadhaḥ — Vānarair Indrajid-aśva-vadhaḥ — Indrajitaḥ Punar-abhigamanam",
+          "verse_count": 53
+        },
+        {
+          "sarga": 91,
+          "title_dev": "लक्ष्मणेन ऐन्द्रास्त्रेणेन्द्रजिच्छिरश्छेदनम् — इन्द्रजिद्वधः",
+          "title_iast": "Lakṣmaṇena Aindrāstreṇendrajic-chiraś-chedanam — Indrajid-vadhaḥ",
+          "verse_count": 94
+        },
+        {
+          "sarga": 92,
+          "title_dev": "लक्ष्मणेन रामायेन्द्रजिद्वधनिवेदनम् — सुषेणेन लक्ष्मणादिचिकित्सा",
+          "title_iast": "Lakṣmaṇena Rāmāyendrajid-vadha-nivedanam — Suṣeṇena Lakṣmaṇādi-cikitsā",
+          "verse_count": 29
+        },
+        {
+          "sarga": 93,
+          "title_dev": "इन्द्रजिद्वधं श्रुत्वा रावणस्य विलापः — सीतां हन्तुं प्रवृत्तस्य सुपार्श्वेन निवारणम्",
+          "title_iast": "Indrajid-vadhaṃ Śrutvā Rāvaṇasya Vilāpaḥ — Sītāṃ Hantuṃ Pravṛttasya Supārśvena Nivāraṇam",
+          "verse_count": 68
+        },
+        {
+          "sarga": 94,
+          "title_dev": "रामेण गन्धर्वास्त्रेण राक्षसमूलबलसंहारः",
+          "title_iast": "Rāmeṇa Gandharvāstreṇa Rākṣasa-mūlabala-saṃhāraḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 95,
+          "title_dev": "राक्षसीनां विलापः",
+          "title_iast": "Rākṣasīnāṃ Vilāpaḥ",
+          "verse_count": 41
+        },
+        {
+          "sarga": 96,
+          "title_dev": "महोदरविरूपाक्षमहापार्श्वैस्सह रावणस्य निर्याणम् — रामेण मूलबलक्षयः",
+          "title_iast": "Mahodara-Virūpākṣa-Mahāpārśvais Saha Rāvaṇasya Niryāṇam — Rāmeṇa Mūlabala-kṣayaḥ",
+          "verse_count": 54
+        },
+        {
+          "sarga": 97,
+          "title_dev": "सुग्रीवेण विरूपाक्षवधः",
+          "title_iast": "Sugrīveṇa Virūpākṣa-vadhaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 98,
+          "title_dev": "सुग्रीवेण महोदरवधः",
+          "title_iast": "Sugrīveṇa Mahodara-vadhaḥ",
+          "verse_count": 38
+        },
+        {
+          "sarga": 99,
+          "title_dev": "अङ्गदेन महापार्श्ववधः",
+          "title_iast": "Aṅgadena Mahāpārśva-vadhaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 100,
+          "title_dev": "रामरावणयोरस्त्रयुद्धम्",
+          "title_iast": "Rāma-Rāvaṇayor Astra-yuddham",
+          "verse_count": 51
+        },
+        {
+          "sarga": 101,
+          "title_dev": "रावणविसृष्टया महाशक्त्या लक्ष्मणस्य पतनम्",
+          "title_iast": "Rāvaṇa-visṛṣṭayā Mahā-śaktyā Lakṣmaṇasya Patanam",
+          "verse_count": 62
+        },
+        {
+          "sarga": 102,
+          "title_dev": "रामेण रावणद्रावणम् — लक्ष्मणमुद्दिश्य रामविलापः — हनुमत ओषधिपर्वतानयनं लक्ष्मणोत्थानं च",
+          "title_iast": "Rāmeṇa Rāvaṇa-drāvaṇam — Lakṣmaṇam Uddiśya Rāma-vilāpaḥ — Hanumata Oṣadhi-parvatānayanaṃ Lakṣmaṇotthānaṃ Ca",
+          "verse_count": 56
+        },
+        {
+          "sarga": 103,
+          "title_dev": "इन्द्रेण प्रहितस्य मातलिसारथियुक्तदिव्यरथस्य रामेणारोहणम् — रामरावणयुद्धम्",
+          "title_iast": "Indreṇa Prahitasya Mātali-sārathi-yukta-divya-rathasya Rāmeṇārohaṇam — Rāma-Rāvaṇa-yuddham",
+          "verse_count": 38
+        },
+        {
+          "sarga": 104,
+          "title_dev": "रामस्य रौद्रः क्रोधः — रामबाणैर्विद्धस्य रावणस्य वैक्लव्यम्",
+          "title_iast": "Rāmasya Raudraḥ Krodhaḥ — Rāma-bāṇair Viddhasya Rāvaṇasya Vaiklavyam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 105,
+          "title_dev": "सारथिना रथापवाहनम् — क्रुद्धरावणेन सारथेर्भर्त्सनम् — रथस्य पुनर्निवर्तनम्",
+          "title_iast": "Sārathinā Rathāpavāhanam — Kruddha-Rāvaṇena Sārather Bhartsanam — Rathasya Punar-nivartanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 106,
+          "title_dev": "रावणस्य पुनरागमनम् — उभयपक्षे शुभेटेतरनिमित्तानि",
+          "title_iast": "Rāvaṇasya Punar-āgamanam — Ubhaya-pakṣe Śubhetara-nimittāni",
+          "verse_count": 27
+        },
+        {
+          "sarga": 107,
+          "title_dev": "अगस्त्यप्रोक्तमादित्यहृदयस्तोत्रम्",
+          "title_iast": "Agastya-proktam Ādityahṛdaya-stotram",
+          "verse_count": 31
+        },
+        {
+          "sarga": 108,
+          "title_dev": "रामेण रावणस्य धजच्छेदनम् — घोरास्त्रसङ्ग्रामः",
+          "title_iast": "Rāmeṇa Rāvaṇasya Dhvaja-cchedanam — Ghorāstra-saṅgrāmaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 109,
+          "title_dev": "रामरावणयोर्द्वैरथं महायुद्धम् (प्रथमः भागः)",
+          "title_iast": "Rāma-Rāvaṇayor Dvairathaṃ Mahā-yuddham (Prathamaḥ Bhāgaḥ)",
+          "verse_count": 28
+        },
+        {
+          "sarga": 110,
+          "title_dev": "रामरावणयोर्महायुद्धम् (द्वितीयः भागः) — रामेण रावणशिरश्छेदनं पुनःशिरउत्पत्तिश्च",
+          "title_iast": "Rāma-Rāvaṇayor Mahā-yuddham (Dvitīyaḥ Bhāgaḥ) — Rāmeṇa Rāvaṇa-śiraś-chedanaṃ Punaḥ-śira-utpattiś Ca",
+          "verse_count": 39
+        },
+        {
+          "sarga": 111,
+          "title_dev": "मातलिस्मारितेन रामेण पैतामहब्रह्मास्त्रेण रावणवधः",
+          "title_iast": "Mātali-smāritena Rāmeṇa Paitāmaha-Brahmāstreṇa Rāvaṇa-vadhaḥ",
+          "verse_count": 34
+        },
+        {
+          "sarga": 112,
+          "title_dev": "हते रावणे विभीषणस्य विलापः — रामेण सान्त्वनम्",
+          "title_iast": "Hate Rāvaṇe Vibhīṣaṇasya Vilāpaḥ — Rāmeṇa Sāntvanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 113,
+          "title_dev": "राक्षसस्त्रीणां विलापः",
+          "title_iast": "Rākṣasa-strīṇāṃ Vilāpaḥ",
+          "verse_count": 26
+        },
+        {
+          "sarga": 114,
+          "title_dev": "मन्दोदर्याः करुणो विलापः — रामेण विभीषणद्वारा रावणसंस्काराज्ञा (मरणान्तानि वैराणि)",
+          "title_iast": "Mandodaryāḥ Karuṇo Vilāpaḥ — Rāmeṇa Vibhīṣaṇa-dvārā Rāvaṇa-saṃskārājñā (Maraṇāntāni Vairāṇi)",
+          "verse_count": 124
+        },
+        {
+          "sarga": 115,
+          "title_dev": "लक्ष्मणेन लङ्काराज्ये विभीषणस्याभिषेचनम्",
+          "title_iast": "Lakṣmaṇena Laṅkā-rājye Vibhīṣaṇasyābhiṣecanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 116,
+          "title_dev": "हनुमता सीतायै रावणवधप्रियसन्देशनिवेदनम् — राक्षसीवधप्रस्तावः सीतया करुणया निवारणम् (न कश्चिन्नापराध्यति)",
+          "title_iast": "Hanumatā Sītāyai Rāvaṇa-vadha-priya-sandeśa-nivedanam — Rākṣasī-vadha-prastāvaḥ Sītayā Karuṇayā Nivāraṇam (Na Kaścin Nāparādhyati)",
+          "verse_count": 53
+        },
+        {
+          "sarga": 117,
+          "title_dev": "हनुमता रामाय सीतासन्देशनिवेदनम् — सीतादर्शनोद्योगः",
+          "title_iast": "Hanumatā Rāmāya Sītā-sandeśa-nivedanam — Sītā-darśanodyogaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 118,
+          "title_dev": "विभीषणेन सीताया आनयनम् — रामेण पादचारिण्याः सीताया अवलोकनम्",
+          "title_iast": "Vibhīṣaṇena Sītāyā Ānayanam — Rāmeṇa Pādacāriṇyāḥ Sītāyā Avalokanam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 119,
+          "title_dev": "रामेण लोकापवादभीत्या सीतां प्रति परुषवचनम्",
+          "title_iast": "Rāmeṇa Lokāpavāda-bhītyā Sītāṃ Prati Paruṣa-vacanam",
+          "verse_count": 36
+        },
+        {
+          "sarga": 120,
+          "title_dev": "सीतायाः सकरुणमुत्तरम् — चिताप्रवेशः (अग्निप्रवेशः)",
+          "title_iast": "Sītāyāḥ Sa-karuṇam Uttaram — Citā-praveśaḥ (Agni-praveśaḥ)",
+          "verse_count": 33
+        },
+        {
+          "sarga": 121,
+          "title_dev": "ब्रह्मादिदेवानां समागमः — ब्रह्मणा रामं प्रति परब्रह्मस्तुतिः",
+          "title_iast": "Brahmādi-devānāṃ Samāgamaḥ — Brahmaṇā Rāmaṃ Prati Parabrahma-stutiḥ",
+          "verse_count": 22
+        },
+        {
+          "sarga": 122,
+          "title_dev": "अग्निदेवेन सीताशुद्धिप्रकाशनम् — रामेण सीतास्वीकारः",
+          "title_iast": "Agnidevena Sītā-śuddhi-prakāśanam — Rāmeṇa Sītā-svīkāraḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 123,
+          "title_dev": "महेश्वरवाक्यम् — दिव्यदशरथस्य समागमः सीतारामलक्ष्मणाभिनन्दनं च",
+          "title_iast": "Maheśvara-vākyam — Divya-Daśarathasya Samāgamaḥ Sītā-Rāma-Lakṣmaṇābhinandanaṃ Ca",
+          "verse_count": 24
+        },
+        {
+          "sarga": 124,
+          "title_dev": "इन्द्रेण मृतवानरसंजीवनवरप्रदानम्",
+          "title_iast": "Indreṇa Mṛta-vānara-saṃjīvana-vara-pradānam",
+          "verse_count": 30
+        },
+        {
+          "sarga": 125,
+          "title_dev": "विभीषणेनातिथ्यप्रार्थना — पुष्पकविमानोपस्थापनम्",
+          "title_iast": "Vibhīṣaṇenātithya-prārthanā — Puṣpaka-vimānopasthāpanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 126,
+          "title_dev": "ससीतलक्ष्मणसुग्रीवविभीषणवानरस्य रामस्य पुष्पकविमानाधिरोहणम् — अयोध्याभिमुखं प्रस्थानम्",
+          "title_iast": "Sa-Sīta-Lakṣmaṇa-Sugrīva-Vibhīṣaṇa-vānarasya Rāmasya Puṣpaka-vimānādhirohaṇam — Ayodhyābhimukhaṃ Prasthānam",
+          "verse_count": 57
+        },
+        {
+          "sarga": 127,
+          "title_dev": "पुष्पकात् सीतयै लङ्कारणाङ्गणसेतुकिष्किन्धादिदर्शनम् — भरद्वाजाश्रमावतरणम्",
+          "title_iast": "Puṣpakāt Sītāyai Laṅkā-raṇāṅgaṇa-setu-Kiṣkindhādi-darśanam — Bharadvājāśramāvataraṇam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 128,
+          "title_dev": "भरद्वाजवरप्रदानम् — गुहभरतसमीपे हनुमत्प्रेषणम्",
+          "title_iast": "Bharadvāja-vara-pradānam — Guha-Bharata-samīpe Hanumat-preṣaṇam",
+          "verse_count": 46
+        },
+        {
+          "sarga": 129,
+          "title_dev": "शृङ्गवेरपुरे गुहेन सह हनुमत्समागमः — नन्दिग्रामे भरताय रामागमनप्रियाख्यानम्",
+          "title_iast": "Śṛṅgaverapure Guhena Saha Hanumat-samāgamaḥ — Nandigrāme Bharatāya Rāmāgamana-priyākhyānam",
+          "verse_count": 55
+        },
+        {
+          "sarga": 130,
+          "title_dev": "हनुमतः सविस्तरं रामवृत्तान्तकथनम्",
+          "title_iast": "Hanumataḥ Sa-vistaraṃ Rāma-vṛttānta-kathanam",
+          "verse_count": 63
+        },
+        {
+          "sarga": 131,
+          "title_dev": "भरतसमागमः — श्रीरामपट्टाभिषेकः — रामराज्यवर्णनम् — रामायणफलश्रुतिः",
+          "title_iast": "Bharata-samāgamaḥ — Śrī-Rāma-paṭṭābhiṣekaḥ — Rāma-rājya-varṇanam — Rāmāyaṇa-phalaśrutiḥ",
+          "verse_count": 125
+        }
+      ]
+    },
+    {
+      "kanda": 7,
+      "name": "Uttarakāṇḍa",
+      "name_sanskrit": "उत्तरकाण्डम्",
+      "total_sargas": 111,
+      "total_verses": 3381,
+      "sargas": [
+        {
+          "sarga": 1,
+          "title_dev": "रामसभायां महर्षिसमागमः — इन्द्रजिच्चरितजिज्ञासा",
+          "title_iast": "Rāma-sabhāyāṃ Maharṣi-samāgamaḥ — Indrajic-carita-jijñāsā",
+          "verse_count": 38
+        },
+        {
+          "sarga": 2,
+          "title_dev": "अगस्त्येन पुलस्त्यतपोनिरूपणम् — तृणबिन्दुकन्याविवाहः — विश्रवस उत्पत्तिः",
+          "title_iast": "Agastyena Pulastya-tapo-nirūpaṇam — Tṛṇabindu-kanyā-vivāhaḥ — Viśravasa Utpattiḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 3,
+          "title_dev": "वैश्रवणोत्पत्तिः — ब्रह्मवरप्रदानम् — लङ्कानिवासः",
+          "title_iast": "Vaiśravaṇotpattiḥ — Brahma-vara-pradānam — Laṅkā-nivāsaḥ",
+          "verse_count": 33
+        },
+        {
+          "sarga": 4,
+          "title_dev": "राक्षसकुलोत्पत्तिः — हेतिप्रहेतिसर्गः — सुकेशाय शिववरप्रदानम्",
+          "title_iast": "Rākṣasa-kulotpattiḥ — Heti-Praheti-sargaḥ — Sukeśāya Śiva-vara-pradānam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 5,
+          "title_dev": "माल्यवत्सुमालिमालिनामौत्पत्तिः — विश्वकर्मनिर्मितलङ्काप्रवेशः",
+          "title_iast": "Mālyavat-Sumāli-Mālinām Utpattiḥ — Viśvakarma-nirmita-Laṅkā-praveśaḥ",
+          "verse_count": 43
+        },
+        {
+          "sarga": 6,
+          "title_dev": "राक्षसबाधया देवानां शिवशरणागतिः — विष्णोर्माल्यवदादिवधप्रतिज्ञा",
+          "title_iast": "Rākṣasa-bādhayā Devānāṃ Śiva-śaraṇāgatiḥ — Viṣṇor Mālyavad-ādi-vadha-pratijñā",
+          "verse_count": 68
+        },
+        {
+          "sarga": 7,
+          "title_dev": "देवासुरराक्षससङ्ग्रामः — विष्णुना मालिवधः",
+          "title_iast": "Devāsura-rākṣasa-saṅgrāmaḥ — Viṣṇunā Māli-vadhaḥ",
+          "verse_count": 54
+        },
+        {
+          "sarga": 8,
+          "title_dev": "माल्यवतो युद्धपुनरावर्तनम् — सुमाल्यादीनां रसातलप्रवेशः",
+          "title_iast": "Mālyavato Yuddha-punar-āvartanam — Sumāly-ādīnāṃ Rasātala-praveśaḥ",
+          "verse_count": 29
+        },
+        {
+          "sarga": 9,
+          "title_dev": "सुमालिना कैकसीं प्रति विश्रवस उपसर्पणोपदेशः — रावणकुम्भकर्णशूर्पणखाविभीषणोत्पत्तिः",
+          "title_iast": "Sumālinā Kaikasīṃ Prati Viśravasa Upasarpaṇopadeśaḥ — Rāvaṇa-Kumbhakarṇa-Śūrpaṇakhā-Vibhīṣaṇotpattiḥ",
+          "verse_count": 47
+        },
+        {
+          "sarga": 10,
+          "title_dev": "गोकर्णे रावणभ्रातॄणां तपः — ब्रह्मणा वरप्रदानम्",
+          "title_iast": "Gokarṇe Rāvaṇa-bhrātṝṇāṃ Tapaḥ — Brahmaṇā Vara-pradānam",
+          "verse_count": 49
+        },
+        {
+          "sarga": 11,
+          "title_dev": "प्रहस्तदौत्यम् — विश्रवस आज्ञया वैश्रवणस्य कैलासगमनम् — लङ्कायां रावणाभिषेकः",
+          "title_iast": "Prahasta-dautyam — Viśravasa Ājñayā Vaiśravaṇasya Kailāsa-gamanam — Laṅkāyāṃ Rāvaṇābhiṣekaḥ",
+          "verse_count": 49
+        },
+        {
+          "sarga": 12,
+          "title_dev": "राक्षसराजकन्याविवाहः — मन्दोदरीपरिणयः — मेघनादजन्म",
+          "title_iast": "Rākṣasa-rāja-kanyā-vivāhaḥ — Mandodarī-pariṇayaḥ — Meghanāda-janma",
+          "verse_count": 30
+        },
+        {
+          "sarga": 13,
+          "title_dev": "कुम्भकर्णनिद्रा — रावणेन लोकहिंसनम् — वैश्रवणदूतवधः",
+          "title_iast": "Kumbhakarṇa-nidrā — Rāvaṇena Loka-hiṃsanam — Vaiśravaṇa-dūta-vadhaḥ",
+          "verse_count": 40
+        },
+        {
+          "sarga": 14,
+          "title_dev": "रावणस्य कैलासाभियानम् — यक्षराक्षससङ्ग्रामः",
+          "title_iast": "Rāvaṇasya Kailāsābhiyānam — Yakṣa-rākṣasa-saṅgrāmaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 15,
+          "title_dev": "रावणेन वैश्रवणपराजयः — पुष्पकविमानहरणम्",
+          "title_iast": "Rāvaṇena Vaiśravaṇa-parājayaḥ — Puṣpaka-vimāna-haraṇam",
+          "verse_count": 43
+        },
+        {
+          "sarga": 16,
+          "title_dev": "नन्दिकेश्वरशापः — कैलासोद्धरणे महादेवेन रावणनिग्रहः — चन्द्रहासप्राप्तिः",
+          "title_iast": "Nandikeśvara-śāpaḥ — Kailāsoddharaṇe Mahādevena Rāvaṇa-nigrahaḥ — Candrahāsa-prāptiḥ",
+          "verse_count": 50
+        },
+        {
+          "sarga": 17,
+          "title_dev": "वेदवतीतपोभङ्गः — वेदवतीशापः — अग्नौ प्रवेशः",
+          "title_iast": "Vedavatī-tapo-bhaṅgaḥ — Vedavatī-śāpaḥ — Agnau Praveśaḥ",
+          "verse_count": 42
+        },
+        {
+          "sarga": 18,
+          "title_dev": "मरुत्तयज्ञे रावणस्य आगमनम् — इन्द्रादिदेवानां तिर्यग्रूपधारणं वरप्रदानं च",
+          "title_iast": "Marutta-yajñe Rāvaṇasya Āgamanam — Indrādi-devānāṃ Tiryag-rūpa-dhāraṇaṃ Vara-pradānaṃ Ca",
+          "verse_count": 35
+        },
+        {
+          "sarga": 19,
+          "title_dev": "रावणेन अनरण्यवधः — अनरण्येन रावणाय रामहस्ते वधशापः",
+          "title_iast": "Rāvaṇena Anaraṇya-vadhaḥ — Anaraṇyena Rāvaṇāya Rāma-haste Vadha-śāpaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 20,
+          "title_dev": "नारदरावणसंवादः — नारदेन यमलोकजयोपदेशः",
+          "title_iast": "Nārada-Rāvaṇa-saṃvādaḥ — Nāradena Yamaloka-jayopadeśaḥ",
+          "verse_count": 32
+        },
+        {
+          "sarga": 21,
+          "title_dev": "रावणस्य संयमनीप्रवेशः — यमकिङ्करैस्सह युद्धम्",
+          "title_iast": "Rāvaṇasya Saṃyamanī-praveśaḥ — Yama-kiṅkarais Saha Yuddham",
+          "verse_count": 44
+        },
+        {
+          "sarga": 22,
+          "title_dev": "यमरावणयोर्युद्धम् — कालदण्डोद्यमः — ब्रह्मवाक्याद्यमस्य निवृत्तिः",
+          "title_iast": "Yama-Rāvaṇayor Yuddham — Kāladaṇḍodyamaḥ — Brahma-vākyād Yamasya Nivṛttiḥ",
+          "verse_count": 49
+        },
+        {
+          "sarga": 23,
+          "title_dev": "रावणस्य रसातलप्रवेशः — निवातकवचसख्यादिः — वरुणपुत्रपराजयः",
+          "title_iast": "Rāvaṇasya Rasātala-praveśaḥ — Nivātakavaca-sakhyādiḥ — Varuṇa-putra-parājayaḥ",
+          "verse_count": 53
+        },
+        {
+          "sarga": 24,
+          "title_dev": "रावणेन देवकन्याहरणम् — शूर्पणखाविलापः — कालकेयवधेन विद्युज्जिह्ववधः",
+          "title_iast": "Rāvaṇena Deva-kanyā-haraṇam — Śūrpaṇakhā-vilāpaḥ — Kālakeya-vadhena Vidyujjihva-vadhaḥ",
+          "verse_count": 40
+        },
+        {
+          "sarga": 25,
+          "title_dev": "मेघनादस्य निकुम्भिलायां सप्तयज्ञानुष्ठानम् — रावणस्य मधुपुरगमनम् — कुम्भीनसीवृत्तान्तः",
+          "title_iast": "Meghanādasya Nikumbhilāyāṃ Sapta-yajñānuṣṭhānam — Rāvaṇasya Madhupura-gamanam — Kumbhīnasī-vṛttāntaḥ",
+          "verse_count": 50
+        },
+        {
+          "sarga": 26,
+          "title_dev": "कैलासे रावणेन रम्भाधर्षणम् — नलकूबरशापः",
+          "title_iast": "Kailāse Rāvaṇena Rambhā-dharṣaṇam — Nalakūbara-śāpaḥ",
+          "verse_count": 58
+        },
+        {
+          "sarga": 27,
+          "title_dev": "रावणस्य इन्द्रलोकगमनम् — देवराक्षससङ्ग्रामः — सुमालिवधः",
+          "title_iast": "Rāvaṇasya Indraloka-gamanam — Deva-rākṣasa-saṅgrāmaḥ — Sumāli-vadhaḥ",
+          "verse_count": 49
+        },
+        {
+          "sarga": 28,
+          "title_dev": "सावित्रवसुना सुमालिवधः — मेघनादजयन्तयोर्युद्धम् — पुलोमजाया जयन्तरक्षणम्",
+          "title_iast": "Sāvitra-Vasunā Sumāli-vadhaḥ — Meghanāda-Jayantayor Yuddham — Pulomajāyā Jayanta-rakṣaṇam",
+          "verse_count": 49
+        },
+        {
+          "sarga": 29,
+          "title_dev": "मायायुद्धे मेघनादेन इन्द्रग्रहणम् — लङ्कागमनम्",
+          "title_iast": "Māyā-yuddhe Meghanādena Indra-grahaṇam — Laṅkā-gamanam",
+          "verse_count": 42
+        },
+        {
+          "sarga": 30,
+          "title_dev": "ब्रह्मणा इन्द्रजिते वरप्रदानम् — इन्द्रमोचनम् — अहल्याशापवृत्तान्तः",
+          "title_iast": "Brahmaṇā Indrajite Vara-pradānam — Indra-mocanam — Ahalyā-śāpa-vṛttāntaḥ",
+          "verse_count": 54
+        },
+        {
+          "sarga": 31,
+          "title_dev": "माहिष्मत्यां रावणस्य गमनम् — नर्मदातीरे शिवपूजनम्",
+          "title_iast": "Māhiṣmatyāṃ Rāvaṇasya Gamanam — Narmadā-tīre Śiva-pūjanam",
+          "verse_count": 41
+        },
+        {
+          "sarga": 32,
+          "title_dev": "कार्तवीर्यार्जुनेन सह रावणस्य युद्धम् — अर्जुनेन रावणग्रहणं बन्धनं च",
+          "title_iast": "Kārtavīryārjunena Saha Rāvaṇasya Yuddham — Arjunena Rāvaṇa-grahaṇaṃ Bandhanaṃ Ca",
+          "verse_count": 72
+        },
+        {
+          "sarga": 33,
+          "title_dev": "पुलस्त्यागमनेन कार्तवीर्यार्जुनेन रावणस्य मोचनम् — सख्यकरणम्",
+          "title_iast": "Pulastyāgamanena Kārtavīryārjunena Rāvaṇasya Mocanam — Sakhya-karaṇam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 34,
+          "title_dev": "वालिसमीपे रावणस्य गमनम् — वालिना कक्षे बद्ध्वा चतुःसमुद्रसन्ध्योपासनम् — वालिरावणसख्यम्",
+          "title_iast": "Vāli-samīpe Rāvaṇasya Gamanam — Vālinā Kakṣe Baddhvā Catuḥ-samudra-sandhyopāsanam — Vāli-Rāvaṇa-sakhyam",
+          "verse_count": 46
+        },
+        {
+          "sarga": 35,
+          "title_dev": "हनुमच्चरितारम्भः — अञ्जनायां वायोः संयोगः — बालहनुमता सूर्यग्रहणोद्यमः — इन्द्रवज्रप्रहारः",
+          "title_iast": "Hanumac-caritārambhaḥ — Añjanāyāṃ Vāyoḥ Saṃyogaḥ — Bāla-Hanumatā Sūrya-grahaṇodyamaḥ — Indra-vajra-prahāraḥ",
+          "verse_count": 65
+        },
+        {
+          "sarga": 36,
+          "title_dev": "वायुकोपशमनम् — ब्रह्मादिदेवैर्हनुमते वरप्रदानम् — मतङ्गाश्रमशापः",
+          "title_iast": "Vāyu-kopa-śamanam — Brahmādi-devair Hanumate Vara-pradānam — Mataṅgāśrama-śāpaḥ",
+          "verse_count": 59
+        },
+        {
+          "sarga": 37,
+          "title_dev": "अभिषिक्ते रामे महर्षिपार्थिववानरराक्षसानां समागमः",
+          "title_iast": "Abhiṣikte Rāme Maharṣi-pārthiva-vānara-rākṣasānāṃ Samāgamaḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 38,
+          "title_dev": "रामेण काशिराजादिपार्थिवानां विसर्जनम्",
+          "title_iast": "Rāmeṇa Kāśirājādi-pārthivānāṃ Visarjanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 39,
+          "title_dev": "पार्थिवानां स्वस्वराष्ट्रगमनम् — वानरराक्षसानामयोध्यायां सुखवासः",
+          "title_iast": "Pārthivānāṃ Sva-sva-rāṣṭra-gamanam — Vānara-rākṣasānām Ayodhyāyāṃ Sukha-vāsaḥ",
+          "verse_count": 30
+        },
+        {
+          "sarga": 40,
+          "title_dev": "रामेण सुग्रीवविभीषणहनूमदादिभ्य आभरणादिप्रदानपूर्वकं विसर्जनम्",
+          "title_iast": "Rāmeṇa Sugrīva-Vibhīṣaṇa-Hanūmad-ādibhya Ābharaṇādi-pradāna-pūrvakaṃ Visarjanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 41,
+          "title_dev": "पुष्पकविमानस्य वैश्रवणाय प्रेषणम् — भरतेन रामराज्यमहिमवर्णनम्",
+          "title_iast": "Puṣpaka-vimānasya Vaiśravaṇāya Preṣaṇam — Bharatena Rāma-rājya-mahima-varṇanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 42,
+          "title_dev": "अशोकवनिकासदृशे प्रमदवने सीतया सह रामस्य विहारः — सीतागर्भचिह्नदर्शनं दोहदप्रश्नश्च",
+          "title_iast": "Aśokavanikā-sadṛśe Pramadane Sītayā Saha Rāmasya Vihāraḥ — Sītā-garbha-cihna-darśanaṃ Dohada-praśnaś Ca",
+          "verse_count": 35
+        },
+        {
+          "sarga": 43,
+          "title_dev": "मन्त्रिसखिसभायां भद्रेण पौरजानपदापवादकथनम्",
+          "title_iast": "Mantri-sakhi-sabhāyāṃ Bhadreṇa Paura-jānapadāpavāda-kathanam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 44,
+          "title_dev": "सुहृद्विसर्जनम् — रामेण लक्ष्मणभरतशत्रुघ्नानामाह्वानम्",
+          "title_iast": "Suhṛd-visarjanam — Rāmeṇa Lakṣmaṇa-Bharata-Śatrughnānām Āhvānam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 45,
+          "title_dev": "रामेण भ्रातॄन्प्रति लोकापवादनिवेदनम् — वाल्मीक्याश्रमसमीपे सीतापरित्यागाज्ञा",
+          "title_iast": "Rāmeṇa Bhrātṝn Prati Lokāpavāda-nivedanam — Vālmīky-āśrama-samīpe Sītā-parityāgājñā",
+          "verse_count": 24
+        },
+        {
+          "sarga": 46,
+          "title_dev": "लक्ष्मणेन रथे सीतामारोप्य गङ्गातटगमनम् — दुर्निमित्तदर्शनम्",
+          "title_iast": "Lakṣmaṇena Rathe Sītām Āropya Gaṅgā-taṭa-gamanam — Durnimitta-darśanam",
+          "verse_count": 32
+        },
+        {
+          "sarga": 47,
+          "title_dev": "नावा गङ्गातरणम् — भागीरथीतीरे लक्ष्मणेन सीतायै परित्यागवृत्तान्तनिवेदनम्",
+          "title_iast": "Nāvā Gaṅgā-taraṇam — Bhāgīrathī-tīre Lakṣmaṇena Sītāyai Parityāga-vṛttānta-nivedanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 48,
+          "title_dev": "सीतायाः करुणो विलापः — लक्ष्मणद्वारा रामाय धर्मसन्देशप्रेषणम्",
+          "title_iast": "Sītāyāḥ Karuṇo Vilāpaḥ — Lakṣmaṇa-dvārā Rāmāya Dharma-sandeśa-preṣaṇam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 49,
+          "title_dev": "महर्षिवाल्मीकिना सीतायाः समाश्वासनम् — तापसीषु समर्पणम्",
+          "title_iast": "Maharṣi-Vālmīkinā Sītāyāḥ Samāśvāsanam — Tāpasīṣu Samarpaṇam",
+          "verse_count": 23
+        },
+        {
+          "sarga": 50,
+          "title_dev": "प्रत्यागच्छन्तं लक्ष्मणं प्रति सुमन्त्रस्य सान्त्वनवचनम्",
+          "title_iast": "Pratyāgacchantaṃ Lakṣmaṇaṃ Prati Sumantrasya Sāntvana-vacanam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 51,
+          "title_dev": "सुमन्त्रेण लक्ष्मणाय भृगुशापस्य दुर्वासोभविष्यकथनस्य च वर्णनम्",
+          "title_iast": "Sumantreṇa Lakṣmaṇāya Bhṛgu-śāpasya Durvāso-bhaviṣya-kathanasya Ca Varṇanam",
+          "verse_count": 28
+        },
+        {
+          "sarga": 52,
+          "title_dev": "लक्ष्मणस्य अयोध्याप्रत्यागमनम् — शोकसन्तप्तस्य रामस्य लक्ष्मणेन प्रबोधनम्",
+          "title_iast": "Lakṣmaṇasya Ayodhyā-pratyāgamanam — Śoka-santaptasya Rāmasya Lakṣmaṇena Prabodhanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 53,
+          "title_dev": "रामेण लक्ष्मणाय नृगशापोपाख्यानकथनम् (प्रथमः भागः)",
+          "title_iast": "Rāmeṇa Lakṣmaṇāya Nṛga-śāpopākhyāna-kathanam (Prathamaḥ Bhāgaḥ)",
+          "verse_count": 25
+        },
+        {
+          "sarga": 54,
+          "title_dev": "राजा नृगस्य कृकलासभावप्राप्तिः — नृगशापोपाख्यानम् (द्वितीयः भागः)",
+          "title_iast": "Rājā Nṛgasya Kṛkalāsa-bhāva-prāptiḥ — Nṛga-śāpopākhyānam (Dvitīyaḥ Bhāgaḥ)",
+          "verse_count": 18
+        },
+        {
+          "sarga": 55,
+          "title_dev": "निमिवसिष्ठयोः परस्परशापाद्विदेहत्वप्राप्तिः",
+          "title_iast": "Nimi-Vasiṣṭhayoḥ Paraspara-śāpād Videhatva-prāptiḥ",
+          "verse_count": 21
+        },
+        {
+          "sarga": 56,
+          "title_dev": "उर्वशीमित्रावरुणवृत्तान्तः — वसिष्ठकुम्भयोन्योरुत्पत्तिः",
+          "title_iast": "Urvaśī-Mitrāvaruṇa-vṛttāntaḥ — Vasiṣṭha-Kumbhayonyor Utpattiḥ",
+          "verse_count": 29
+        },
+        {
+          "sarga": 57,
+          "title_dev": "वसिष्ठस्य पुनर्जन्म — निमिशरीरमथनान्मिथेरुत्पत्तिः",
+          "title_iast": "Vasiṣṭhasya Punar-janma — Nimi-śarīra-mathanān Mither Utpattiḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 58,
+          "title_dev": "ययातिदेवयानीशर्मिष्ठावृत्तान्तः — शुक्राचार्येण ययातेर्जराशापः",
+          "title_iast": "Yayāti-Devayānī-Śarmiṣṭhā-vṛttāntaḥ — Śukrācāryeṇa Yayāter Jarā-śāpaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 59,
+          "title_dev": "यदुना जराप्रत्याख्यानम् — पूरुणा जरास्वीकारो राज्याभिषेकश्च",
+          "title_iast": "Yadunā Jarā-pratyākhyānam — Pūruṇā Jarā-svīkāro Rājyābhiṣekaś Ca",
+          "verse_count": 23
+        },
+        {
+          "sarga": 60,
+          "title_dev": "च्यवनप्रमुखयमुनातीरवासिमुनीनामागमनम्",
+          "title_iast": "Cyavana-pramukha-Yamunātīra-vāsi-munīnām Āgamanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 61,
+          "title_dev": "च्यवनेन मधुराक्षसस्य लवणस्य च वृत्तान्तकथनम् — अभयप्रार्थना",
+          "title_iast": "Cyavanena Madhu-rākṣasasya Lavaṇasya Ca Vṛttānta-kathanam — Abhaya-prārthanā",
+          "verse_count": 25
+        },
+        {
+          "sarga": 62,
+          "title_dev": "रामेण मुनिभ्यो ऽभयप्रदानम् — लवणवधार्थं शत्रुघ्नस्य वरणम्",
+          "title_iast": "Rāmeṇa Munibhyo 'bhaya-pradānam — Lavaṇa-vadhārthaṃ Śatrughnasya Varaṇam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 63,
+          "title_dev": "मधुरायां शत्रुघ्नस्याभिषेकः — रामेण दिव्यामोघशरप्रदानं लवणवधोपायकथनं च",
+          "title_iast": "Madhurāyāṃ Śatrughnasyābhiṣekaḥ — Rāmeṇa Divyāmogha-śara-pradānaṃ Lavaṇa-vadhopāya-kathanaṃ Ca",
+          "verse_count": 30
+        },
+        {
+          "sarga": 64,
+          "title_dev": "शत्रुघ्नस्य सैन्यप्रेषणम् — रामादिभिरनुज्ञापनम्",
+          "title_iast": "Śatrughnasya Sainya-preṣaṇam — Rāmādibhir Anujñāpanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 65,
+          "title_dev": "शत्रुघ्नस्य वाल्मीक्याश्रमे रात्रिवासः — वाल्मीकिना सौदासकल्माषपादकथाकथनम्",
+          "title_iast": "Śatrughnasya Vālmīky-āśrame Rātri-vāsaḥ — Vālmīkinā Saudāsa-Kalmāṣapāda-kathā-kathanam",
+          "verse_count": 39
+        },
+        {
+          "sarga": 66,
+          "title_dev": "वाल्मीक्याश्रमे सीतायाः कुशलवयोर्जन्म — शत्रुघ्नेन श्रवणं मङ्गलकरणं च",
+          "title_iast": "Vālmīky-āśrame Sītāyāḥ Kuśa-Lavayor Janma — Śatrughnena Śravaṇaṃ Maṅgala-karaṇaṃ Ca",
+          "verse_count": 17
+        },
+        {
+          "sarga": 67,
+          "title_dev": "च्यवनाश्रमे शत्रुघ्नागमनम् — च्यवनेन मान्धातृलवणयुद्धकथनम्",
+          "title_iast": "Cyavanāśrame Śatrughnāgamanam — Cyavanena Māndhātṛ-Lavaṇa-yuddha-kathanam",
+          "verse_count": 26
+        },
+        {
+          "sarga": 68,
+          "title_dev": "शत्रुघ्नस्य मधुपुरीद्वारि अवस्थानम् — लवणशत्रुघ्नसंवादः",
+          "title_iast": "Śatrughnasya Madhupurī-dvāri Avasthānam — Lavaṇa-Śatrughna-saṃvādaḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 69,
+          "title_dev": "शत्रुघ्नलवणयोर्युद्धम् — दिव्यशरेण लवणवधः",
+          "title_iast": "Śatrughna-Lavaṇayor Yuddham — Divya-śareṇa Lavaṇa-vadhaḥ",
+          "verse_count": 39
+        },
+        {
+          "sarga": 70,
+          "title_dev": "देवैः शत्रुघ्नअभिनन्दनम् — वरप्रदानम् — मधुपुरीप्रवेशो निवेशनं च",
+          "title_iast": "Devaiḥ Śatrughnābhinandanam — Vara-pradānam — Madhupurī-praveśo Niveśanaṃ Ca",
+          "verse_count": 17
+        },
+        {
+          "sarga": 71,
+          "title_dev": "द्वादशवर्षे शत्रुघ्नस्य अयोध्याप्रस्थानम् — वाल्मीक्याश्रमे रामगीतश्रवणम्",
+          "title_iast": "Dvādaśa-varṣe Śatrughnasya Ayodhyā-prasthānam — Vālmīky-āśrame Rāma-gīta-śravaṇam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 72,
+          "title_dev": "शत्रुघ्नस्य अयोध्याप्रवेशः — रामदर्शनम् — सप्तरात्रमुष्य मधुपुरीं प्रति निवर्तनम्",
+          "title_iast": "Śatrughnasya Ayodhyā-praveśaḥ — Rāma-darśanam — Sapta-rātram Uṣya Madhupurīṃ Prati Nivartanam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 73,
+          "title_dev": "मृतं बालमादाय ब्राह्मणस्य राजद्वारि विलापः",
+          "title_iast": "Mṛtaṃ Bālam Ādāya Brāhmaṇasya Rāja-dvāri Vilāpaḥ",
+          "verse_count": 19
+        },
+        {
+          "sarga": 74,
+          "title_dev": "नारदागमनेन युगधर्मनिरूपणम् — अकालमृत्युकारणकथनम्",
+          "title_iast": "Nāradāgamanena Yuga-dharma-nirūpaṇam — Akāla-mṛtyu-kāraṇa-kathanam",
+          "verse_count": 31
+        },
+        {
+          "sarga": 75,
+          "title_dev": "पुष्पकारूढस्य रामस्य दिगवलोकनम् — शैवले शम्बूकदर्शनम्",
+          "title_iast": "Puṣpakārūḍhasya Rāmasya Dig-avalokanam — Śaivale Śambūka-darśanam",
+          "verse_count": 19
+        },
+        {
+          "sarga": 76,
+          "title_dev": "रामेण शम्बूकवधः — ब्राह्मणबालकसंजीवनम् — अगस्त्याश्रमगमनं दिव्याभरणप्राप्तिश्च",
+          "title_iast": "Rāmeṇa Śambūka-vadhaḥ — Brāhmaṇa-bālaka-saṃjīvanam — Agastyāśrama-gamanaṃ Divyābharaṇa-prāptiś Ca",
+          "verse_count": 51
+        },
+        {
+          "sarga": 77,
+          "title_dev": "अगस्त्येन दिव्याभरणवृत्तान्तारम्भः — सरसि शवं भक्षयतो दिव्यपुरुषस्य दर्शनम्",
+          "title_iast": "Agastyena Divyābharaṇa-vṛttāntārambhaḥ — Sarasi Śavaṃ Bhakṣayato Divya-puruṣasya Darśanam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 78,
+          "title_dev": "श्वेतराजेन स्ववृत्तान्तकथनम् — अगस्त्याय दिव्याभरणसमर्पणं मोक्षप्राप्तिश्च",
+          "title_iast": "Śveta-rājena Sva-vṛttānta-kathanam — Agastyāya Divyābharaṇa-samarpaṇaṃ Mokṣa-prāptiś Ca",
+          "verse_count": 29
+        },
+        {
+          "sarga": 79,
+          "title_dev": "रामेण दण्डकारण्यवृत्तान्तप्रश्नः — अगस्त्येन दण्डोत्पत्तिकथनम्",
+          "title_iast": "Rāmeṇa Daṇḍakāraṇya-vṛttānta-praśnaḥ — Agastyena Daṇḍotpatti-kathanam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 80,
+          "title_dev": "राजा दण्डेन शुक्राचार्यकन्याया अरजाया धर्षणम्",
+          "title_iast": "Rājā Daṇḍena Śukrācārya-kanyāyā Arajāyā Dharṣaṇam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 81,
+          "title_dev": "शुक्राचार्यशापात् पांसुवृष्ट्या दण्डराष्ट्रविनाशः — दण्डकारण्यसंज्ञा",
+          "title_iast": "Śukrācārya-śāpāt Pāṃsu-vṛṣṭyā Daṇḍa-rāṣṭra-vināśaḥ — Daṇḍakāraṇya-saṃjñā",
+          "verse_count": 22
+        },
+        {
+          "sarga": 82,
+          "title_dev": "रामस्य अयोध्याप्रत्यागमनम् — सायंसन्ध्योपासनम्",
+          "title_iast": "Rāmasya Ayodhyā-pratyāgamanam — Sāyaṃ-sandhyopāsanam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 83,
+          "title_dev": "रामेण भ्रातॄन्प्रति राजसूययज्ञप्रस्तावः — भरतेन निवारणम्",
+          "title_iast": "Rāmeṇa Bhrātṝn Prati Rājasūya-yajña-prastāvaḥ — Bharatena Nivāraṇam",
+          "verse_count": 20
+        },
+        {
+          "sarga": 84,
+          "title_dev": "लक्ष्मणेन अश्वमेधयज्ञप्रशंसा — वृत्रोपाख्यानारम्भः",
+          "title_iast": "Lakṣmaṇena Aśvamedha-yajña-praśaṃsā — Vṛtropākhyānārambhaḥ",
+          "verse_count": 18
+        },
+        {
+          "sarga": 85,
+          "title_dev": "इन्द्रेण वृत्रवधः — ब्रह्महत्याभिभवः — देवानां विष्णूपसर्पणम्",
+          "title_iast": "Indreṇa Vṛtra-vadhaḥ — Brahmahatyābhibhavaḥ — Devānāṃ Viṣṇūpasarpaṇam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 86,
+          "title_dev": "अश्वमेधयज्ञेन इन्द्रस्य ब्रह्महत्याविमोचनम् — चतुर्धा ब्रह्महत्याविभागः",
+          "title_iast": "Aśvamedha-yajñena Indrasya Brahmahatyā-vimocanam — Caturdhā Brahmahatyā-vibhāgaḥ",
+          "verse_count": 21
+        },
+        {
+          "sarga": 87,
+          "title_dev": "रामेण इलोपाख्यानकथनम् — उमावने प्रविष्टस्य इलस्य स्त्रीभावप्राप्तिः",
+          "title_iast": "Rāmeṇa Ilopākhyāna-kathanam — Umā-vane Praviṣṭasya Ilasya Strī-bhāva-prāptiḥ",
+          "verse_count": 29
+        },
+        {
+          "sarga": 88,
+          "title_dev": "इलाया बुधेन समागमः — किम्पुरुषाणां किम्पुरुषीत्वम्",
+          "title_iast": "Ilāyā Budhena Samāgamaḥ — Kimpuruṣāṇāṃ Kimpuruṣītvam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 89,
+          "title_dev": "इलायाः पुरूरवस उत्पत्तिः — प्रतिमासं स्त्रीपुरुषभावप्राप्तिः",
+          "title_iast": "Ilāyāḥ Purūravasa Utpattiḥ — Pratimāsaṃ Strī-puruṣa-bhāva-prāptiḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 90,
+          "title_dev": "मरुत्तयाजनेन संवर्तप्रसादाच्च अश्वमेधेन इलस्य पुरुषत्वप्राप्तिः",
+          "title_iast": "Marutta-yājanena Saṃvarta-prasādāc Ca Aśvamedhena Ilasya Puruṣatva-prāptiḥ",
+          "verse_count": 24
+        },
+        {
+          "sarga": 91,
+          "title_dev": "रामेण अश्वमेधसम्भाराज्ञा — गोमत्यां नैमिषारण्येडश्वमेधवाटनिर्माणम्",
+          "title_iast": "Rāmeṇa Aśvamedha-sambhārājñā — Gomatyāṃ Naimiṣāraṇye 'śvamedha-vāṭa-nirmāṇam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 92,
+          "title_dev": "लक्ष्मणाभिगुप्तस्य यज्ञियहयस्य उत्सर्जनम् — सुग्रीवविभीषणपार्थिवैर्यज्ञसेवा — काञ्चनी सीताप्रतिकृतिः",
+          "title_iast": "Lakṣmaṇābhiguptasya Yajñiya-hayasya Utsarjanam — Sugrīva-Vibhīṣaṇa-pārthivair Yajña-sevā — Kāñcanī Sītā-pratikṛtiḥ",
+          "verse_count": 19
+        },
+        {
+          "sarga": 93,
+          "title_dev": "सशिष्यस्य वाल्मीकेर्यज्ञवाटागमनम् — कुशलवाभ्यां रामायणगानाज्ञा",
+          "title_iast": "Sa-śiṣyasya Vālmīker Yajña-vāṭāgamanam — Kuśa-Lavābhyāṃ Rāmāyaṇa-gānājñā",
+          "verse_count": 19
+        },
+        {
+          "sarga": 94,
+          "title_dev": "राजसभायां कुशलवाभ्यां रामायणगानम् — रामेण काव्यकर्तृप्रश्नः",
+          "title_iast": "Rāja-sabhāyāṃ Kuśa-Lavābhyāṃ Rāmāyaṇa-gānam — Rāmeṇa Kāvya-kartṛ-praśnaḥ",
+          "verse_count": 31
+        },
+        {
+          "sarga": 95,
+          "title_dev": "कुशलवौ सीतापुत्रौ विज्ञाय रामेण वाल्मीकिसमीपे दूतप्रेषणम्",
+          "title_iast": "Kuśa-Lavau Sītā-putrau Vijñāya Rāmeṇa Vālmīki-samīpe Dūta-preṣaṇam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 96,
+          "title_dev": "यज्ञवाटे सीतया सह वाल्मीकेरागमनम् — वाल्मीकिना सीताशुद्धिप्रमाणवचनम्",
+          "title_iast": "Yajña-vāṭe Sītayā Saha Vālmīker Āgamanam — Vālmīkinā Sītā-śuddhi-pramāṇa-vacanam",
+          "verse_count": 24
+        },
+        {
+          "sarga": 97,
+          "title_dev": "सीतायाः सत्यशपथः — माधवीदेव्या दिव्यसिंहासनेन सीताया रसातलप्रवेशः",
+          "title_iast": "Sītāyāḥ Satya-śapathaḥ — Mādhavī-devyā Divya-siṃhāsanena Sītāyā Rasātala-praveśaḥ",
+          "verse_count": 25
+        },
+        {
+          "sarga": 98,
+          "title_dev": "सीतान्तर्धानेन रामस्य शोकः क्रोधश्च — ब्रह्मणा सान्त्वनम्",
+          "title_iast": "Sītāntardhānena Rāmasya Śokaḥ Krodhaś Ca — Brahmaṇā Sāntvanam",
+          "verse_count": 27
+        },
+        {
+          "sarga": 99,
+          "title_dev": "कुशलवाभ्यामुत्तरकाण्डगानम् — अश्वमेधसमाप्तिः — कौसल्यादिमातॄणां स्वर्गप्राप्तिः",
+          "title_iast": "Kuśa-Lavābhyām Uttarakāṇḍa-gānam — Aśvamedha-samāptiḥ — Kausalyādi-mātṝṇāṃ Svarga-prāptiḥ",
+          "verse_count": 20
+        },
+        {
+          "sarga": 100,
+          "title_dev": "युधाजिता गार्ग्यमुनिप्रेषणम् — गन्धर्वदेशजयार्थं भरतस्य सहसैन्यं प्रस्थानम्",
+          "title_iast": "Yudhājitā Gārgya-muni-preṣaṇam — Gandharva-deśa-jayārthaṃ Bharatasya Saha-sainyaṃ Prasthānam",
+          "verse_count": 25
+        },
+        {
+          "sarga": 101,
+          "title_dev": "भरतेन शैलूषप्रमुखगन्धर्वसंहारः — तक्षशिलापुष्कलावत्योस्तक्षपुष्कलस्थापनम्",
+          "title_iast": "Bharatena Śailūṣa-pramukha-gandharva-saṃhāraḥ — Takṣaśilā-Puṣkalāvatyos Takṣa-Puṣkala-sthāpanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 102,
+          "title_dev": "अङ्गदचन्द्रकेत्वोः कारुपथमल्लभूम्योः स्थापनम्",
+          "title_iast": "Aṅgada-Candraketvoḥ Kārupatha-Malla-bhūmyoḥ Sthāpanam",
+          "verse_count": 17
+        },
+        {
+          "sarga": 103,
+          "title_dev": "तापसरूपेण कालस्य आगमनम् — एकान्ते समयपूर्वकं रामकालसंवादः",
+          "title_iast": "Tāpasa-rūpeṇa Kālasya Āgamanam — Ekānte Samaya-pūrvakaṃ Rāma-Kāla-saṃvādaḥ",
+          "verse_count": 17
+        },
+        {
+          "sarga": 104,
+          "title_dev": "कालेन ब्रह्मसन्देशनिवेदनम् — रामस्य स्वर्गारोहणसमयः",
+          "title_iast": "Kālena Brahma-sandeśa-nivedanam — Rāmasya Svargārohaṇa-samayaḥ",
+          "verse_count": 19
+        },
+        {
+          "sarga": 105,
+          "title_dev": "दुर्वासस आगमनम् — शापभयाल्लक्ष्मणेन समयभङ्गः — दुर्वाससो भोजनम्",
+          "title_iast": "Durvāsasa Āgamanam — Śāpa-bhayāl Lakṣmaṇena Samaya-bhaṅgaḥ — Durvāsaso Bhojanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 106,
+          "title_dev": "कालसमयरक्षणाय रामेण लक्ष्मणस्य परित्यागः — लक्ष्मणस्य सरयूतीरे सशरीरं स्वर्गगमनम्",
+          "title_iast": "Kāla-samaya-rakṣaṇāya Rāmeṇa Lakṣmaṇasya Parityāgaḥ — Lakṣmaṇasya Sarayū-tīre Sa-śarīraṃ Svarga-gamanam",
+          "verse_count": 18
+        },
+        {
+          "sarga": 107,
+          "title_dev": "कोशलेषु कुशस्योत्तरकोशलेषु लवस्य चाभिषेकः — कुशावतीश्रावस्त्योः प्रस्थापनम्",
+          "title_iast": "Kośaleṣu Kuśasyottara-Kośaleṣu Lavasya Cābhiṣekaḥ — Kuśāvatī-Śrāvastyoh Prasthāpanam",
+          "verse_count": 21
+        },
+        {
+          "sarga": 108,
+          "title_dev": "शत्रुघ्नागमनम् — सुग्रीवविभीषणहनुमदादीनामागमनम् — विभीषणहनुमज्जाम्बवदादिभ्यश्चिरञ्जीवित्वोपदेशः",
+          "title_iast": "Śatrughnāgamanam — Sugrīva-Vibhīṣaṇa-Hanumad-ādīnām Āgamanam — Vibhīṣaṇa-Hanumaj-Jāmbavad-ādibhyaś Cirañjīvitvopadeśaḥ",
+          "verse_count": 36
+        },
+        {
+          "sarga": 109,
+          "title_dev": "महाप्रस्थानयात्रा — साग्निहोत्रद्विजपौरवानररक्षसां सजीवजन्तूनां च रघुपत्यनुगमनम्",
+          "title_iast": "Mahāprasthāna-yātrā — Sāgnihotra-dvija-paura-vānara-rakṣasāṃ Sa-jīva-jantūnāṃ Ca Raghupaty-anugamanam",
+          "verse_count": 22
+        },
+        {
+          "sarga": 110,
+          "title_dev": "गोप्रतारे सरयूजलावगाहनम् — ब्रह्मणा प्रार्थना — सानुजस्य श्रीरामस्य वैष्णवतेजःप्रवेशः — भक्तानां सान्तानिकलोकप्राप्तिः",
+          "title_iast": "Gopratāre Sarayū-jalāvagāhanam — Brahmaṇā Prārthanā — Sānujasya Śrī-Rāmasya Vaiṣṇava-tejaḥ-praveśaḥ — Bhaktānāṃ Sāntānika-loka-prāptiḥ",
+          "verse_count": 27
+        },
+        {
+          "sarga": 111,
+          "title_dev": "श्रीमद्रामायणमाहात्म्यम् — फलश्रुतिः — आदिकाव्यसमाप्तिः",
+          "title_iast": "Śrīmad-Rāmāyaṇa-māhātmyam — Phalaśrutiḥ — Ādikāvya-samāptiḥ",
+          "verse_count": 24
+        }
+      ]
+    }
+  ]
+}

@@ -177,6 +177,84 @@
     ]
   },
   {
+    "id": "valmiki-ramayana",
+    "name": "Vālmīki Rāmāyaṇa",
+    "name_sanskrit": "श्रीमद्वाल्मीकिरामायणम्",
+    "category": "Canonical Sanskrit Epics (Ādikāvya)",
+    "tradition": "itihasa",
+    "traditionLabel": "Itihāsa",
+    "subcategory": "Canonical Itihāsa (Mūla-Kāvya)",
+    "author": "Maharṣi Vālmīki (महर्षि वाल्मीकिः)",
+    "chapters_count": 648,
+    "total_verses": 23504,
+    "description": "The foundational epic (Ādikāvya) of classical Sanskrit literature composed by Maharṣi Vālmīki in 24,000 verses across 7 Kāṇḍas and 648 Sargas. Complete with Baroda Critical Edition collation, metrical scansion (Chando-vimarśaḥ), textual variants (Pāṭhabhedaḥ), Pāṇinian grammar (Vyākaraṇam), exegesis from the Three Classical Commentaries (Tilaka, Bhūṣaṇa, Śiromaṇi), and metered Sanskrit chant audio.",
+    "chapters": [
+      {
+        "chapter_number": 1,
+        "name": "Bālakāṇḍa",
+        "name_sanskrit": "बालकाण्डम्",
+        "name_transliterated": "Bālakāṇḍa",
+        "verses_count": 2270,
+        "summary": "The descent of the Supreme Lord as Sri Rama, Sage Visvamitra yajna protection, bow of Shiva, and divine wedding in Mithila (77 Sargas).",
+        "summary_hindi": "भगवान् श्रीराम का अवतार, विश्वामित्र यज्ञ-रक्षा, ताटका वध, धनुर्भंग और सीता-विवाह (७७ सर्ग)।"
+      },
+      {
+        "chapter_number": 2,
+        "name": "Ayodhyākāṇḍa",
+        "name_sanskrit": "अयोध्याकाण्डम्",
+        "name_transliterated": "Ayodhyākāṇḍa",
+        "verses_count": 4302,
+        "summary": "The preparation for coronation, Kaikeyi boons, Rama departure to forest, Dasharatha grief, and Bharata devotion with Padukas (119 Sargas).",
+        "summary_hindi": "श्रीराम-राज्याभिषेक प्रस्ताव, कैकेयी वरदान, वनगमन, दशरथ-वियोग और भरत की पादुका-भक्ति (११९ सर्ग)।"
+      },
+      {
+        "chapter_number": 3,
+        "name": "Araṇyakāṇḍa",
+        "name_sanskrit": "अरण्यकाण्डम्",
+        "name_transliterated": "Araṇyakāṇḍa",
+        "verses_count": 2447,
+        "summary": "Forest wanderings in Dandakaranya and Panchavati, destruction of Khara-Dushana, golden deer, and abduction of Sita by Ravana (75 Sargas).",
+        "summary_hindi": "दण्डकारण्य व पञ्चवटी वास, शूर्पणखा प्रसंग, खर-दूषण वध, मारीच प्रसंग और सीता-हरण (७५ सर्ग)।"
+      },
+      {
+        "chapter_number": 4,
+        "name": "Kiṣkindhākāṇḍa",
+        "name_sanskrit": "किष्किन्धाकाण्डम्",
+        "name_transliterated": "Kiṣkindhākāṇḍa",
+        "verses_count": 2462,
+        "summary": "Meeting with Hanuman and Sugriva, alliance at Rishyamukha, slaying of Vali, and dispatch of monkey search parties across four directions (67 Sargas).",
+        "summary_hindi": "हनुमान् व सुग्रीव मिलन, बालि वध, सुग्रीव राज्याभिषेक और चारों दिशाओं में सीता-खोज (६७ सर्ग)।"
+      },
+      {
+        "chapter_number": 5,
+        "name": "Sundarakāṇḍa",
+        "name_sanskrit": "सुन्दरकाण्डम्",
+        "name_transliterated": "Sundarakāṇḍa",
+        "verses_count": 2863,
+        "summary": "Hanuman ocean leap, discovery of Sita in Ashoka Vatika, delivery of Churamani, burning of Lanka, and report to Sri Rama (68 Sargas).",
+        "summary_hindi": "हनुमान् जी की समुद्र-लंघन यात्रा, अशोक वाटिका में सीता-दर्शन, लंका-दहन और चूड़ामणि प्रदान (६८ सर्ग)।"
+      },
+      {
+        "chapter_number": 6,
+        "name": "Yuddhakāṇḍa",
+        "name_sanskrit": "युद्धकाण्डम्",
+        "name_transliterated": "Yuddhakāṇḍa",
+        "verses_count": 5779,
+        "summary": "Building of Setu over the ocean, Vibhishana surrender (Saranagati), battle of Lanka, fall of Kumbhakarna & Ravana, Agni-pariksha, and coronation in Ayodhya (131 Sargas).",
+        "summary_hindi": "सेतु-निर्माण, विभीषण शरणागति, लंका महायुद्ध, कुम्भकर्ण व रावण वध और अयोध्या में भव्य राज्याभिषेक (१३१ सर्ग)।"
+      },
+      {
+        "chapter_number": 7,
+        "name": "Uttarakāṇḍa",
+        "name_sanskrit": "उत्तरकाण्डम्",
+        "name_transliterated": "Uttarakāṇḍa",
+        "verses_count": 3381,
+        "summary": "Antecedents of Ravana, lineage of Rakshasas and Vanaras, reigns of righteousness (Ramrajya), and the final ascension to supreme abode (111 Sargas).",
+        "summary_hindi": "रावण व वानरों की उत्पत्ति कथा, रामराज्य का दिव्य धर्म-शासन और परमधाम गमन (१११ सर्ग)।"
+      }
+    ]
+  },
+  {
     "id": "brahmasutra",
     "name": "Brahma Sutras",
     "name_sanskrit": "ब्रह्मसूत्राणि",

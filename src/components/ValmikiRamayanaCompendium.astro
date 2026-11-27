@@ -1,0 +1,2413 @@
+---
+interface Props {
+  initialKanda?: number;
+  initialSarga?: number;
+  audioCdnBase?: string;
+}
+
+const { 
+  initialKanda = 1, 
+  initialSarga = 1,
+  audioCdnBase = import.meta.env.PUBLIC_VALMIKI_AUDIO_CDN || 'https://huggingface.co/datasets/anurag-chand/valmiki-ramayana-audio/resolve/main'
+} = Astro.props;
+---
+
+<div class="valmiki-compendium-root valmiki-day-theme" id="valmikiApp" data-initial-kanda={initialKanda} data-initial-sarga={initialSarga} data-audio-cdn-base={audioCdnBase}>
+  <!-- Sticky Reader Top Bar -->
+  <header class="valmiki-topbar">
+    <div class="topbar-left">
+      <a href="/itihasas" class="topbar-back-btn" title="Back to Itihāsas Portal">
+        <span>←</span>
+      </a>
+      <div class="topbar-branding">
+        <h1 class="compendium-title font-devanagari">श्रीमद्वाल्मीकिरामायणम्</h1>
+        <span class="compendium-sub font-cinzel">Vālmīki Rāmāyaṇa • 24,000 Verses & 3 Commentaries</span>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <!-- Kāṇḍa, Sarga & Quick Verse Dropdown Selectors -->
+      <div class="selector-capsule">
+        <select id="kandaSelect" class="nav-select font-sans" aria-label="Select Kāṇḍa">
+          <option value="1">1. Bālakāṇḍa (बालकाण्डम् • 77 Sargas)</option>
+          <option value="2">2. Ayodhyākāṇḍa (अयोध्याकाण्डम् • 119 Sargas)</option>
+          <option value="3">3. Araṇyakāṇḍa (अरण्यकाण्डम् • 75 Sargas)</option>
+          <option value="4">4. Kiṣkindhākāṇḍa (किष्किन्धाकाण्डम् • 67 Sargas)</option>
+          <option value="5">5. Sundarakāṇḍa (सुन्दरकाण्डम् • 68 Sargas)</option>
+          <option value="6">6. Yuddhakāṇḍa (युद्धकाण्डम् • 131 Sargas)</option>
+          <option value="7">7. Uttarakāṇḍa (उत्तरकाण्डम् • 111 Sargas)</option>
+        </select>
+        <span class="select-sep">/</span>
+        <select id="sargaSelect" class="nav-select font-sans" aria-label="Select Sarga">
+          <option value="1">Sarga 1</option>
+        </select>
+        <span class="select-sep hidden-mobile">/</span>
+        <select id="topbarVerseJump" class="nav-select font-sans hidden-mobile" aria-label="Jump to Verse">
+          <option value="">Verse ▾</option>
+        </select>
+      </div>
+
+      <!-- Quick Prev/Next Sarga Buttons -->
+      <div class="sarga-quick-nav">
+        <button id="prevSargaBtn" class="sarga-nav-btn" title="Previous Sarga" aria-label="Previous Sarga">◀</button>
+        <button id="nextSargaBtn" class="sarga-nav-btn" title="Next Sarga" aria-label="Next Sarga">▶</button>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <!-- Pārāyaṇa Continuous Audio Toggle -->
+      <button id="globalAudioToggleBtn" class="audio-master-btn font-cinzel" title="Play Continuous Sarga Chants">
+        <span id="globalAudioIcon">▶</span>
+        <span id="globalAudioLabel" class="hidden-mobile">Pārāyaṇa Audio</span>
+      </button>
+
+      <!-- Apparatus View Toggles Modal Trigger -->
+      <div class="view-toggles-group">
+        <button id="toggleCommentaryBtn" class="toggle-tool-btn active" title="Toggle Commentaries (Tilaka, Bhūṣaṇa, Śiromaṇi)">
+          <span>📜</span>
+          <span class="hidden-mobile">Commentaries</span>
+        </button>
+        <button id="toggleGrammarBtn" class="toggle-tool-btn active" title="Toggle Grammar & Padaccheda">
+          <span>🔍</span>
+          <span class="hidden-mobile">Grammar</span>
+        </button>
+        <button id="toggleMeterBtn" class="toggle-tool-btn active" title="Toggle Metre & Scansion">
+          <span>🎼</span>
+          <span class="hidden-mobile">Metre</span>
+        </button>
+        <button id="toggleVariantsBtn" class="toggle-tool-btn" title="Toggle Critical Edition Variants">
+          <span>⚖️</span>
+          <span class="hidden-mobile">Variants</span>
+        </button>
+      </div>
+
+      <!-- Font Size Resizer -->
+      <div class="font-controls">
+        <button id="decFontBtn" class="font-ctrl-btn" title="Decrease font size">A−</button>
+        <button id="incFontBtn" class="font-ctrl-btn" title="Increase font size">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sarga Banner with Dedicated Day-Themed Verse Jump Hub -->
+  <section class="sarga-header-banner">
+    <div class="container">
+      <div class="sarga-banner-inner">
+        <div class="banner-badge font-cinzel" id="bannerKandaTag">
+          BOOK I: BĀLAKĀṆḌA
+        </div>
+        <h2 class="sarga-main-title font-devanagari" id="bannerSargaTitleDev">
+          श्रीसङ्क्षेपरामायणम्
+        </h2>
+        <div class="sarga-sub-title font-lora" id="bannerSargaTitleIast">
+          Sarga 1: Saṅkṣepa-Rāmāyaṇam
+        </div>
+        <div class="sarga-meta-strip">
+          <span class="meta-pill" id="bannerVerseCount">100 Canonical Verses</span>
+          <span class="meta-pill-accent">Southern Recension • Baroda CE Collation</span>
+          <span class="meta-pill-audio">Vāgdhenu Metered Chants</span>
+        </div>
+
+        <!-- Structured Intuitive Jump-to-Verse Hub -->
+        <div class="sarga-jump-hub">
+          <div class="jump-hub-main">
+            <div class="jump-hub-label font-cinzel">
+              <span class="jump-bolt-icon">⚡</span>
+              <span>Jump to Verse:</span>
+            </div>
+
+            <!-- Dropdown Select with Preview -->
+            <div class="jump-select-wrap">
+              <select id="bannerVerseSelect" class="verse-jump-select font-sans" aria-label="Jump directly to a verse">
+                <option value="">Choose Verse (1–100)...</option>
+              </select>
+            </div>
+
+            <!-- Direct Number Input + Go Button -->
+            <div class="verse-direct-input-wrap">
+              <input type="number" id="directVerseInput" min="1" placeholder="№" class="verse-num-input font-sans" title="Type verse number and press Enter" />
+              <button id="directJumpBtn" class="verse-go-btn font-cinzel">Go</button>
+            </div>
+
+            <!-- Quick 25-Verse Range Chips -->
+            <div class="verse-range-chips" id="verseRangeChips">
+              <!-- Dynamically populated [1–25], [26–50], etc. -->
+            </div>
+
+            <!-- Full Grid Matrix Toggle Button -->
+            <button id="toggleMatrixBtn" class="matrix-toggle-btn font-cinzel" title="Show or hide complete verse grid">
+              <span id="matrixIcon">⊞</span>
+              <span id="matrixText">All Verses Grid</span>
+            </button>
+          </div>
+
+          <!-- Expandable Complete Verse Matrix Grid -->
+          <div id="verseMatrixGrid" class="verse-matrix-grid" style="display: none;">
+            <!-- Dynamically populated 10-column matrix -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Verses Content Container -->
+  <main class="valmiki-main-content">
+    <div class="container">
+      <!-- Loading State -->
+      <div id="sargaLoadingState" class="sarga-loading-state">
+        <div class="loading-lotus-spinner">🕉️</div>
+        <div class="loading-text font-cinzel">Loading Sacred Sarga...</div>
+      </div>
+
+      <!-- Verses Container -->
+      <div id="versesContainer" class="verses-feed-container" style="display: none;">
+        <!-- Verse Cards Rendered by JS -->
+      </div>
+
+      <!-- Sarga Bottom Navigation Bar -->
+      <div class="sarga-footer-nav" id="sargaFooterNav" style="display: none;">
+        <button id="footerPrevBtn" class="footer-nav-btn font-cinzel">
+          <span>← Previous Sarga</span>
+        </button>
+        <button id="backToTopBtn" class="footer-top-btn font-cinzel">
+          <span>↑ Back to Top</span>
+        </button>
+        <button id="footerNextBtn" class="footer-nav-btn font-cinzel">
+          <span>Next Sarga →</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Global Audio Player Floating Widget -->
+  <div class="floating-audio-dock" id="floatingAudioDock" style="display: none;">
+    <div class="dock-left">
+      <button id="dockPlayPauseBtn" class="dock-play-btn" aria-label="Play or Pause Chant">⏸</button>
+      <div class="dock-info">
+        <span class="dock-verse font-cinzel" id="dockVerseLabel">Verse 1.1.1</span>
+        <span class="dock-status" id="dockAudioStatus">Playing chant...</span>
+      </div>
+    </div>
+    <div class="dock-center">
+      <audio id="globalAudioPlayer" preload="none"></audio>
+      <div class="dock-progress-wrap">
+        <div class="dock-progress-bar" id="dockProgressBar" style="width: 0%;"></div>
+      </div>
+    </div>
+    <div class="dock-right">
+      <label class="auto-advance-label font-sans">
+        <input type="checkbox" id="autoAdvanceCheckbox" checked />
+        <span>Continuous Pārāyaṇa</span>
+      </label>
+      <button id="closeDockBtn" class="dock-close-btn" title="Close Audio Dock">✕</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="valmikiToast" class="valmiki-toast" style="display: none;"></div>
+</div>
+
+<script>
+  // Client-Side Logic for Valmiki Ramayana Reader
+  document.addEventListener('DOMContentLoaded', () => {
+    const rootEl = document.getElementById('valmikiApp');
+    if (!rootEl) return;
+
+    let initialKanda = parseInt(rootEl.dataset.initialKanda || '1', 10);
+    let initialSarga = parseInt(rootEl.dataset.initialSarga || '1', 10);
+    const audioCdnBase = (rootEl.dataset.audioCdnBase || '').trim();
+
+    let summaryData = null;
+    let currentSargaData = null;
+    let activeKanda = initialKanda;
+    let activeSarga = initialSarga;
+    let sargaCache = {};
+
+    let showCommentary = true;
+    let showGrammar = true;
+    let showMeter = true;
+    let showVariants = false;
+    let currentFontSizeRem = 1.05;
+    let isMatrixOpen = false;
+
+    // Audio State
+    let currentPlayingVerseNum = null;
+    let isPlaying = false;
+    const audioElement = document.getElementById('globalAudioPlayer');
+    const floatingDock = document.getElementById('floatingAudioDock');
+    const dockPlayPauseBtn = document.getElementById('dockPlayPauseBtn');
+    const dockVerseLabel = document.getElementById('dockVerseLabel');
+    const dockAudioStatus = document.getElementById('dockAudioStatus');
+    const dockProgressBar = document.getElementById('dockProgressBar');
+    const autoAdvanceCheckbox = document.getElementById('autoAdvanceCheckbox');
+
+    // DOM Elements
+    const kandaSelect = document.getElementById('kandaSelect');
+    const sargaSelect = document.getElementById('sargaSelect');
+    const topbarVerseJump = document.getElementById('topbarVerseJump');
+    const prevSargaBtn = document.getElementById('prevSargaBtn');
+    const nextSargaBtn = document.getElementById('nextSargaBtn');
+    const footerPrevBtn = document.getElementById('footerPrevBtn');
+    const footerNextBtn = document.getElementById('footerNextBtn');
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    const versesContainer = document.getElementById('versesContainer');
+    const sargaLoadingState = document.getElementById('sargaLoadingState');
+    const sargaFooterNav = document.getElementById('sargaFooterNav');
+    const bannerKandaTag = document.getElementById('bannerKandaTag');
+    const bannerSargaTitleDev = document.getElementById('bannerSargaTitleDev');
+    const bannerSargaTitleIast = document.getElementById('bannerSargaTitleIast');
+    const bannerVerseCount = document.getElementById('bannerVerseCount');
+    
+    // Jump Hub Elements
+    const bannerVerseSelect = document.getElementById('bannerVerseSelect');
+    const directVerseInput = document.getElementById('directVerseInput');
+    const directJumpBtn = document.getElementById('directJumpBtn');
+    const verseRangeChips = document.getElementById('verseRangeChips');
+    const toggleMatrixBtn = document.getElementById('toggleMatrixBtn');
+    const verseMatrixGrid = document.getElementById('verseMatrixGrid');
+    const matrixIcon = document.getElementById('matrixIcon');
+
+    // Toggle Buttons
+    const toggleCommentaryBtn = document.getElementById('toggleCommentaryBtn');
+    const toggleGrammarBtn = document.getElementById('toggleGrammarBtn');
+    const toggleMeterBtn = document.getElementById('toggleMeterBtn');
+    const toggleVariantsBtn = document.getElementById('toggleVariantsBtn');
+    const decFontBtn = document.getElementById('decFontBtn');
+    const incFontBtn = document.getElementById('incFontBtn');
+    const globalAudioToggleBtn = document.getElementById('globalAudioToggleBtn');
+
+    // Smooth Scroll Helper
+    function scrollToVerse(verseNum) {
+      const target = document.getElementById(`verse-${verseNum}`);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.add('verse-highlight');
+        setTimeout(() => target.classList.remove('verse-highlight'), 2200);
+
+        // Update active class on matrix buttons
+        document.querySelectorAll('.matrix-cell-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.verse === String(verseNum));
+        });
+      }
+    }
+
+    // Initialize
+    async function init() {
+      setupEventListeners();
+      try {
+        const sumRes = await fetch('/data/valmiki-ramayana/summary.json');
+        if (!sumRes.ok) throw new Error('Could not fetch summary.json');
+        summaryData = await sumRes.json();
+        
+        populateSargaDropdown(activeKanda);
+        kandaSelect.value = String(activeKanda);
+        sargaSelect.value = String(activeSarga);
+
+        await loadSarga(activeKanda, activeSarga);
+      } catch (err) {
+        console.error('Failed to initialize Valmiki Ramayana Reader:', err);
+        showToast('Error loading epic data.');
+      }
+    }
+
+    function populateSargaDropdown(kNum) {
+      if (!summaryData) return;
+      const kanda = summaryData.kandas.find(k => k.kanda === kNum);
+      if (!kanda) return;
+
+      sargaSelect.innerHTML = '';
+      kanda.sargas.forEach(s => {
+        const opt = document.createElement('option');
+        opt.value = String(s.sarga);
+        opt.textContent = `Sarga ${s.sarga} • ${s.title_dev} (${s.verse_count} v.)`;
+        sargaSelect.appendChild(opt);
+      });
+    }
+
+    async function loadSarga(kNum, sNum) {
+      activeKanda = kNum;
+      activeSarga = sNum;
+
+      // Update URL query parameters
+      const newUrl = `/valmiki-ramayana?k=${kNum}&s=${sNum}`;
+      window.history.replaceState({ kanda: kNum, sarga: sNum }, '', newUrl);
+
+      // Loading state
+      sargaLoadingState.style.display = 'flex';
+      versesContainer.style.display = 'none';
+      sargaFooterNav.style.display = 'none';
+
+      const cacheKey = `${kNum}_${sNum}`;
+      if (sargaCache[cacheKey]) {
+        currentSargaData = sargaCache[cacheKey];
+        renderSarga();
+        return;
+      }
+
+      try {
+        const res = await fetch(`/data/valmiki-ramayana/sargas/sarga_${kNum}_${sNum}.json`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        sargaCache[cacheKey] = data;
+        currentSargaData = data;
+        renderSarga();
+      } catch (err) {
+        console.error(`Failed to load Sarga ${kNum}.${sNum}:`, err);
+        sargaLoadingState.innerHTML = '<div class="error-msg font-cinzel">Failed to load Sarga content. Please try again.</div>';
+      }
+    }
+
+    function renderSarga() {
+      if (!currentSargaData) return;
+      const s = currentSargaData;
+
+      // Update Header Banner
+      bannerKandaTag.textContent = `BOOK ${s.kanda}: ${s.kanda_name.toUpperCase()} (${s.kanda_sanskrit})`;
+      bannerSargaTitleDev.textContent = s.title_dev || `सर्गः ${s.sarga}`;
+      bannerSargaTitleIast.textContent = `Sarga ${s.sarga}: ${s.title_iast || ''}`;
+      bannerVerseCount.textContent = `${s.verse_count} Canonical Verses`;
+
+      // 1. Populate Jump Selectors
+      bannerVerseSelect.innerHTML = `<option value="">Jump to Verse (1–${s.verse_count})...</option>`;
+      topbarVerseJump.innerHTML = `<option value="">Verse ▾</option>`;
+      
+      s.verses.forEach(v => {
+        const preview = v.padas && v.padas[0] ? v.padas[0].substring(0, 22) + '...' : '';
+        
+        const bOpt = document.createElement('option');
+        bOpt.value = String(v.num);
+        bOpt.textContent = `Verse ${v.num}: ${preview}`;
+        bannerVerseSelect.appendChild(bOpt);
+
+        const tOpt = document.createElement('option');
+        tOpt.value = String(v.num);
+        tOpt.textContent = `v.${v.num}`;
+        topbarVerseJump.appendChild(tOpt);
+      });
+
+      // 2. Direct Input setup
+      directVerseInput.max = String(s.verse_count);
+      directVerseInput.placeholder = `1–${s.verse_count}`;
+      directVerseInput.value = '';
+
+      // 3. Render Quick Range Chips (e.g. 1-25, 26-50...)
+      verseRangeChips.innerHTML = '';
+      const chunkSize = 25;
+      const totalVerses = s.verse_count;
+      for (let start = 1; start <= totalVerses; start += chunkSize) {
+        const end = Math.min(start + chunkSize - 1, totalVerses);
+        const chip = document.createElement('button');
+        chip.className = 'range-chip font-cinzel';
+        chip.textContent = `${start}–${end}`;
+        chip.title = `Jump to Verses ${start}–${end}`;
+        chip.addEventListener('click', () => scrollToVerse(start));
+        verseRangeChips.appendChild(chip);
+      }
+
+      // 4. Render Expandable Verse Grid Matrix
+      verseMatrixGrid.innerHTML = '';
+      s.verses.forEach(v => {
+        const cell = document.createElement('button');
+        cell.className = 'matrix-cell-btn font-cinzel';
+        cell.dataset.verse = String(v.num);
+        cell.textContent = String(v.num);
+        cell.title = `Verse ${v.num} (${v.ce_status || ''})`;
+        cell.addEventListener('click', () => {
+          scrollToVerse(v.num);
+        });
+        verseMatrixGrid.appendChild(cell);
+      });
+
+      // 5. Render Verses Stream
+      versesContainer.innerHTML = '';
+      s.verses.forEach(v => {
+        const card = createVerseCard(v, s.kanda, s.sarga);
+        versesContainer.appendChild(card);
+      });
+
+      // Show container
+      sargaLoadingState.style.display = 'none';
+      versesContainer.style.display = 'flex';
+      sargaFooterNav.style.display = 'flex';
+
+      // Update Select values
+      kandaSelect.value = String(s.kanda);
+      sargaSelect.value = String(s.sarga);
+
+      applyApparatusVisibility();
+      applyFontSize();
+    }
+
+    function createVerseCard(v, kNum, sNum) {
+      const card = document.createElement('article');
+      card.className = 'valmiki-verse-card';
+      card.id = `verse-${v.num}`;
+      card.dataset.verseNum = String(v.num);
+
+      // 1. Top Bar
+      const topBar = document.createElement('div');
+      topBar.className = 'verse-card-topbar';
+
+      const refGroup = document.createElement('div');
+      refGroup.className = 'verse-ref-group';
+      refGroup.innerHTML = `
+        <span class="verse-id-badge font-cinzel">[${kNum}.${sNum}.${v.num}]</span>
+        ${v.ce_status ? `<span class="ce-ref-badge font-cinzel">[${v.ce_status}]</span>` : ''}
+      `;
+
+      const actionsGroup = document.createElement('div');
+      actionsGroup.className = 'verse-actions-group';
+
+      // Audio Play Button
+      const audioBtn = document.createElement('button');
+      audioBtn.className = 'verse-audio-btn';
+      audioBtn.title = `Listen to Verse ${v.num} Chant`;
+      audioBtn.innerHTML = `<span>🔊</span> <span class="audio-btn-text">Listen</span>`;
+      audioBtn.addEventListener('click', () => {
+        playVerseAudio(kNum, sNum, v.num);
+      });
+
+      // Copy Button
+      const copyBtn = document.createElement('button');
+      copyBtn.className = 'verse-action-btn';
+      copyBtn.title = 'Copy Verse Text & Translation';
+      copyBtn.innerHTML = '📋';
+      copyBtn.addEventListener('click', () => {
+        const padasText = v.padas.join('\n');
+        const iastText = v.padas_iast.join('\n');
+        const textToCopy = `॥ श्रीमद्वाल्मीकिरामायणम् [${kNum}.${sNum}.${v.num}] ॥\n\n${padasText}\n\n${iastText}\n\nTranslation:\n${v.translation}`;
+        navigator.clipboard.writeText(textToCopy);
+        showToast(`Copied Verse ${kNum}.${sNum}.${v.num} to clipboard!`);
+      });
+
+      actionsGroup.appendChild(audioBtn);
+      actionsGroup.appendChild(copyBtn);
+      topBar.appendChild(refGroup);
+      topBar.appendChild(actionsGroup);
+      card.appendChild(topBar);
+
+      // 2. Sanskrit Mūla Śloka
+      const devBox = document.createElement('div');
+      devBox.className = 'verse-shloka-box font-devanagari';
+      v.padas.forEach(p => {
+        const line = document.createElement('div');
+        line.className = 'shloka-line';
+        line.textContent = p;
+        devBox.appendChild(line);
+      });
+      card.appendChild(devBox);
+
+      // 3. Roman Transliteration (IAST)
+      if (v.padas_iast && v.padas_iast.length > 0) {
+        const iastBox = document.createElement('div');
+        iastBox.className = 'verse-iast-box font-lora';
+        v.padas_iast.forEach(pi => {
+          const line = document.createElement('div');
+          line.className = 'iast-line';
+          line.textContent = pi;
+          iastBox.appendChild(line);
+        });
+        card.appendChild(iastBox);
+      }
+
+      // 4. English Translation
+      if (v.translation) {
+        const transBox = document.createElement('div');
+        transBox.className = 'verse-translation-box font-serif-body';
+        transBox.innerHTML = `
+          <div class="trans-header">
+            <span class="translation-lead font-cinzel">English Exposition</span>
+          </div>
+          <div class="trans-body">${v.translation}</div>
+        `;
+        card.appendChild(transBox);
+      }
+
+      // 5. Apparatus Container (Commentaries, Grammar, Metre, Variants)
+      const apparatusWrap = document.createElement('div');
+      apparatusWrap.className = 'verse-apparatus-wrap';
+
+      // 5a. Commentaries Section (Tilaka, Bhūṣaṇa, Śiromaṇi)
+      if (v.commentaries && v.commentaries.length > 0) {
+        const commSec = document.createElement('div');
+        commSec.className = 'apparatus-section commentary-block';
+        commSec.innerHTML = `
+          <div class="apparatus-title font-cinzel">
+            <span class="apparatus-icon">📜</span>
+            <span class="apparatus-heading-text">Classical Commentaries (शास्त्रीयटीकाः)</span>
+            <span class="apparatus-badge font-sans">Tilaka · Bhūṣaṇa · Śiromaṇi</span>
+          </div>
+          <div class="commentary-cards-container">
+            ${v.commentaries.map(c => `
+              <div class="comm-card">
+                <div class="comm-header font-cinzel">
+                  <span class="comm-author-badge">${c.heading}</span>
+                </div>
+                <div class="comm-content font-serif-body">${c.body_html}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        apparatusWrap.appendChild(commSec);
+      }
+
+      // 5b. Grammar & Padaccheda Section
+      if (v.grammar && v.grammar.length > 0) {
+        const gramSec = document.createElement('div');
+        gramSec.className = 'apparatus-section grammar-block';
+        gramSec.innerHTML = `
+          <div class="apparatus-title font-cinzel">
+            <span class="apparatus-icon">🔍</span>
+            <span class="apparatus-heading-text">Sanskrit Grammar & Word Breakdown (व्याकरणम् व पदच्छेदः)</span>
+          </div>
+          <div class="grammar-items-grid">
+            ${v.grammar.map(g => `
+              <div class="grammar-card">
+                ${g.label ? `<div class="grammar-label font-devanagari">${g.label}</div>` : ''}
+                <div class="grammar-content font-sans">${g.html || ''}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+        apparatusWrap.appendChild(gramSec);
+      }
+
+      // 5c. Metre & Scansion Section
+      if (v.meter) {
+        const meterSec = document.createElement('div');
+        meterSec.className = 'apparatus-section meter-block';
+        meterSec.innerHTML = `
+          <div class="apparatus-title font-cinzel">
+            <span class="apparatus-icon">🎼</span>
+            <span class="apparatus-heading-text">Metrical Scansion & Syllable Analysis (छन्दोविमर्शः)</span>
+          </div>
+          <div class="meter-card font-sans">
+            <div class="meter-content">${v.meter}</div>
+          </div>
+        `;
+        apparatusWrap.appendChild(meterSec);
+      }
+
+      // 5d. Textual Variants & Baroda CE Section
+      if ((v.variants && v.variants.length > 0) || v.concordance) {
+        const varSec = document.createElement('div');
+        varSec.className = 'apparatus-section variants-block';
+        varSec.innerHTML = `
+          <div class="apparatus-title font-cinzel">
+            <span class="apparatus-icon">⚖️</span>
+            <span class="apparatus-heading-text">Textual Variants & Baroda CE Collation (पाठभेदाः)</span>
+          </div>
+          <div class="variants-card-wrap font-sans">
+            ${v.concordance ? `<div class="concordance-card font-lora"><strong>Concordance: </strong>${v.concordance}</div>` : ''}
+            ${v.variants ? v.variants.map(varItem => `
+              <div class="variant-card">
+                <div class="variant-label font-devanagari">${varItem.label || ''}</div>
+                <div class="variant-content">${varItem.html || ''}</div>
+              </div>
+            `).join('') : ''}
+          </div>
+        `;
+        apparatusWrap.appendChild(varSec);
+      }
+
+      card.appendChild(apparatusWrap);
+      return card;
+    }
+
+    // Audio Playback Handler with Hugging Face CDN & Local Fallback
+    function playVerseAudio(kNum, sNum, vNum) {
+      const fileName = `${kNum}.${sNum}.${vNum}.m4a`;
+      const relPath = `kanda_${kNum}/${fileName}`;
+      const localAudioUrl = `/data/valmiki-ramayana/audio/${relPath}`;
+      const cdnUrl = audioCdnBase ? `${audioCdnBase.replace(/\/$/, '')}/${relPath}` : null;
+      const initialAudioUrl = cdnUrl || localAudioUrl;
+
+      currentPlayingVerseNum = vNum;
+
+      // Update UI active card state
+      document.querySelectorAll('.valmiki-verse-card').forEach(c => c.classList.remove('verse-playing'));
+      const activeCard = document.getElementById(`verse-${vNum}`);
+      if (activeCard) {
+        activeCard.classList.add('verse-playing');
+      }
+
+      audioElement.src = initialAudioUrl;
+      audioElement.playbackRate = 1.0;
+      audioElement.play().then(() => {
+        isPlaying = true;
+        floatingDock.style.display = 'flex';
+        dockPlayPauseBtn.textContent = '⏸';
+        dockVerseLabel.textContent = `Chant [${kNum}.${sNum}.${vNum}]`;
+        dockAudioStatus.textContent = 'Playing chant...';
+      }).catch(err => {
+        // If CDN was attempted and failed, fallback to local
+        if (cdnUrl && audioElement.src !== localAudioUrl) {
+          console.warn(`CDN audio failed for ${fileName}, falling back to local:`, err);
+          audioElement.src = localAudioUrl;
+          audioElement.play().then(() => {
+            isPlaying = true;
+            floatingDock.style.display = 'flex';
+            dockPlayPauseBtn.textContent = '⏸';
+            dockVerseLabel.textContent = `Chant [${kNum}.${sNum}.${vNum}]`;
+            dockAudioStatus.textContent = 'Playing chant...';
+          }).catch(localErr => {
+            console.warn('Local fallback also failed:', localErr);
+            showToast(`Could not load audio chant for Verse ${vNum}`);
+          });
+        } else {
+          console.warn('Audio play failed:', err);
+          showToast(`Could not load audio chant for Verse ${vNum}`);
+        }
+      });
+    }
+
+    // Audio Events
+    audioElement.addEventListener('timeupdate', () => {
+      if (audioElement.duration) {
+        const pct = (audioElement.currentTime / audioElement.duration) * 100;
+        dockProgressBar.style.width = `${pct}%`;
+      }
+    });
+
+    audioElement.addEventListener('ended', () => {
+      dockProgressBar.style.width = '0%';
+      if (autoAdvanceCheckbox.checked && currentSargaData) {
+        // Continuous Pārāyaṇa auto-advance to next verse!
+        const nextVerse = currentPlayingVerseNum + 1;
+        const exists = currentSargaData.verses.find(v => v.num === nextVerse);
+        if (exists) {
+          playVerseAudio(activeKanda, activeSarga, nextVerse);
+          scrollToVerse(nextVerse);
+        } else {
+          dockAudioStatus.textContent = 'Sarga complete.';
+          dockPlayPauseBtn.textContent = '▶';
+          isPlaying = false;
+        }
+      } else {
+        dockPlayPauseBtn.textContent = '▶';
+        isPlaying = false;
+      }
+    });
+
+    dockPlayPauseBtn.addEventListener('click', () => {
+      if (isPlaying) {
+        audioElement.pause();
+        isPlaying = false;
+        dockPlayPauseBtn.textContent = '▶';
+        dockAudioStatus.textContent = 'Paused';
+      } else {
+        audioElement.play();
+        isPlaying = true;
+        dockPlayPauseBtn.textContent = '⏸';
+        dockAudioStatus.textContent = 'Playing...';
+      }
+    });
+
+    document.getElementById('closeDockBtn').addEventListener('click', () => {
+      audioElement.pause();
+      floatingDock.style.display = 'none';
+      isPlaying = false;
+    });
+
+    globalAudioToggleBtn.addEventListener('click', () => {
+      if (currentSargaData && currentSargaData.verses.length > 0) {
+        playVerseAudio(activeKanda, activeSarga, 1);
+        scrollToVerse(1);
+      }
+    });
+
+    // Apparatus Visibility
+    function applyApparatusVisibility() {
+      document.querySelectorAll('.commentary-block').forEach(el => el.style.display = showCommentary ? 'block' : 'none');
+      document.querySelectorAll('.grammar-block').forEach(el => el.style.display = showGrammar ? 'block' : 'none');
+      document.querySelectorAll('.meter-block').forEach(el => el.style.display = showMeter ? 'block' : 'none');
+      document.querySelectorAll('.variants-block').forEach(el => el.style.display = showVariants ? 'block' : 'none');
+
+      toggleCommentaryBtn.classList.toggle('active', showCommentary);
+      toggleGrammarBtn.classList.toggle('active', showGrammar);
+      toggleMeterBtn.classList.toggle('active', showMeter);
+      toggleVariantsBtn.classList.toggle('active', showVariants);
+    }
+
+    // Font Sizing
+    function applyFontSize() {
+      document.querySelectorAll('.shloka-line').forEach(el => el.style.fontSize = `${currentFontSizeRem * 1.5}rem`);
+      document.querySelectorAll('.trans-body').forEach(el => el.style.fontSize = `${currentFontSizeRem * 1.08}rem`);
+      document.querySelectorAll('.comm-content').forEach(el => el.style.fontSize = `${currentFontSizeRem * 1.04}rem`);
+      document.querySelectorAll('.grammar-content').forEach(el => el.style.fontSize = `${currentFontSizeRem * 1.02}rem`);
+    }
+
+    // Toast Notification Helper
+    function showToast(msg) {
+      const toast = document.getElementById('valmikiToast');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.style.display = 'block';
+      setTimeout(() => { toast.style.display = 'none'; }, 2600);
+    }
+
+    // Setup Event Listeners
+    function setupEventListeners() {
+      kandaSelect.addEventListener('change', (e) => {
+        const k = parseInt(e.target.value, 10);
+        populateSargaDropdown(k);
+        loadSarga(k, 1);
+      });
+
+      sargaSelect.addEventListener('change', (e) => {
+        const s = parseInt(e.target.value, 10);
+        loadSarga(activeKanda, s);
+      });
+
+      // Jump Dropdown Events
+      bannerVerseSelect.addEventListener('change', (e) => {
+        const v = parseInt(e.target.value, 10);
+        if (v) scrollToVerse(v);
+      });
+
+      topbarVerseJump.addEventListener('change', (e) => {
+        const v = parseInt(e.target.value, 10);
+        if (v) scrollToVerse(v);
+      });
+
+      // Direct Input Jump
+      function triggerDirectJump() {
+        const num = parseInt(directVerseInput.value, 10);
+        if (num && currentSargaData && num >= 1 && num <= currentSargaData.verse_count) {
+          scrollToVerse(num);
+        } else {
+          showToast(`Please enter a valid verse number (1 to ${currentSargaData ? currentSargaData.verse_count : '...'})`);
+        }
+      }
+
+      directJumpBtn.addEventListener('click', triggerDirectJump);
+      directVerseInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') triggerDirectJump();
+      });
+
+      // Toggle Matrix Grid
+      toggleMatrixBtn.addEventListener('click', () => {
+        isMatrixOpen = !isMatrixOpen;
+        verseMatrixGrid.style.display = isMatrixOpen ? 'grid' : 'none';
+        toggleMatrixBtn.classList.toggle('active', isMatrixOpen);
+        matrixIcon.textContent = isMatrixOpen ? '✕' : '⊞';
+      });
+
+      function navigateSarga(delta) {
+        if (!summaryData) return;
+        const kanda = summaryData.kandas.find(k => k.kanda === activeKanda);
+        if (!kanda) return;
+        let newSarga = activeSarga + delta;
+        if (newSarga >= 1 && newSarga <= kanda.total_sargas) {
+          sargaSelect.value = String(newSarga);
+          loadSarga(activeKanda, newSarga);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else if (newSarga > kanda.total_sargas && activeKanda < 7) {
+          // Go to next Kanda Sarga 1
+          activeKanda++;
+          kandaSelect.value = String(activeKanda);
+          populateSargaDropdown(activeKanda);
+          loadSarga(activeKanda, 1);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else if (newSarga < 1 && activeKanda > 1) {
+          // Go to prev Kanda last Sarga
+          activeKanda--;
+          kandaSelect.value = String(activeKanda);
+          populateSargaDropdown(activeKanda);
+          const prevKanda = summaryData.kandas.find(k => k.kanda === activeKanda);
+          loadSarga(activeKanda, prevKanda.total_sargas);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      prevSargaBtn.addEventListener('click', () => navigateSarga(-1));
+      nextSargaBtn.addEventListener('click', () => navigateSarga(1));
+      footerPrevBtn.addEventListener('click', () => navigateSarga(-1));
+      footerNextBtn.addEventListener('click', () => navigateSarga(1));
+      backToTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      // Toggles
+      toggleCommentaryBtn.addEventListener('click', () => { showCommentary = !showCommentary; applyApparatusVisibility(); });
+      toggleGrammarBtn.addEventListener('click', () => { showGrammar = !showGrammar; applyApparatusVisibility(); });
+      toggleMeterBtn.addEventListener('click', () => { showMeter = !showMeter; applyApparatusVisibility(); });
+      toggleVariantsBtn.addEventListener('click', () => { showVariants = !showVariants; applyApparatusVisibility(); });
+
+      // Font Resizing
+      incFontBtn.addEventListener('click', () => {
+        if (currentFontSizeRem < 1.6) { currentFontSizeRem += 0.08; applyFontSize(); }
+      });
+      decFontBtn.addEventListener('click', () => {
+        if (currentFontSizeRem > 0.85) { currentFontSizeRem -= 0.08; applyFontSize(); }
+      });
+    }
+
+    init();
+  });
+</script>
+
+<style is:global>
+  /* Global Page Background & Header overrides for Valmiki Ramayana Day Theme */
+  body:has(.valmiki-compendium-root) {
+    background-color: #f8f6f1 !important;
+    color: #1a1e24 !important;
+  }
+  body:has(.valmiki-compendium-root) .sacred-glow-aura {
+    display: none !important;
+  }
+  body:has(.valmiki-compendium-root) .app-header {
+    background: rgba(255, 255, 255, 0.96) !important;
+    border-bottom: 1.5px solid #e3d9cb !important;
+    box-shadow: 0 2px 12px rgba(120, 100, 75, 0.06) !important;
+  }
+  body:has(.valmiki-compendium-root) .app-header .header-brand-title {
+    color: #8c5807 !important;
+  }
+  body:has(.valmiki-compendium-root) .app-header .nav-link {
+    color: #475569 !important;
+  }
+  body:has(.valmiki-compendium-root) .app-header .nav-link:hover,
+  body:has(.valmiki-compendium-root) .app-header .nav-link.active {
+    color: #c85a17 !important;
+  }
+</style>
+
+<style is:global>
+  /* ==========================================================================
+     Vālmīki Rāmāyaṇa Compendium — Refined DAY THEME (Global for dynamic JS DOM)
+     Manuscript-style readability with generous breathing room
+     ========================================================================== */
+  .valmiki-compendium-root {
+    min-height: 100vh;
+    background: #f8f6f1;
+    color: #1a1e24;
+    padding-bottom: 7rem;
+    font-family: var(--font-sans);
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     STICKY READER TOP BAR
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .valmiki-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(12px);
+    border-bottom: 1.5px solid #e3d9cb;
+    padding: 0.65rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    box-shadow: 0 4px 16px rgba(120, 100, 75, 0.06);
+  }
+
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .topbar-back-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.35rem;
+    height: 2.35rem;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1.5px solid #dcd3c4;
+    color: #2d3748;
+    text-decoration: none;
+    font-size: 1.15rem;
+    transition: all var(--transition-fast);
+  }
+
+  .topbar-back-btn:hover {
+    background: #c85a17;
+    color: #ffffff;
+    border-color: #c85a17;
+    box-shadow: 0 0 12px rgba(200, 90, 23, 0.3);
+  }
+
+  .topbar-branding {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .compendium-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #8c5807;
+    line-height: 1.2;
+    margin: 0;
+    letter-spacing: 0.02em;
+  }
+
+  .compendium-sub {
+    font-size: 0.74rem;
+    color: #64748b;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  /* Topbar Center Selectors */
+  .topbar-center {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .selector-capsule {
+    display: flex;
+    align-items: center;
+    background: #f3eee6;
+    border: 1.5px solid #dcd3c4;
+    border-radius: var(--radius-pill);
+    padding: 0.3rem 0.85rem;
+    gap: 0.45rem;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.04);
+  }
+
+  .nav-select {
+    background: transparent;
+    border: none;
+    color: #1a202c;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    outline: none;
+    max-width: 200px;
+  }
+
+  .nav-select option {
+    background: #ffffff;
+    color: #1a202c;
+    padding: 0.4rem;
+  }
+
+  .select-sep {
+    color: #b38b1f;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .sarga-quick-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .sarga-nav-btn {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    background: #ffffff;
+    border: 1.5px solid #dcd3c4;
+    color: #4a5568;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .sarga-nav-btn:hover {
+    background: #c85a17;
+    color: #ffffff;
+    border-color: #c85a17;
+  }
+
+  /* Topbar Right Controls */
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .audio-master-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.95rem;
+    border-radius: var(--radius-pill);
+    background: #fdf6e8;
+    border: 1.5px solid #b38b1f;
+    color: #8c5807;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .audio-master-btn:hover {
+    background: #b38b1f;
+    color: #ffffff;
+    box-shadow: 0 0 14px rgba(179, 139, 31, 0.35);
+  }
+
+  .view-toggles-group {
+    display: flex;
+    align-items: center;
+    background: #f1ebd7;
+    border: 1.5px solid #ded5c7;
+    border-radius: var(--radius-pill);
+    padding: 0.25rem;
+    gap: 0.25rem;
+  }
+
+  .toggle-tool-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    border: 1px solid transparent;
+    color: #475569;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .toggle-tool-btn:hover {
+    color: #0f172a;
+  }
+
+  .toggle-tool-btn.active {
+    background: #ffffff;
+    color: #c85a17;
+    border-color: #ea580c;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  }
+
+  .font-controls {
+    display: flex;
+    align-items: center;
+    border: 1.5px solid #dcd3c4;
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+  }
+
+  .font-ctrl-btn {
+    padding: 0.38rem 0.75rem;
+    background: #ffffff;
+    border: none;
+    color: #2d3748;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+  }
+
+  .font-ctrl-btn:hover {
+    background: #c85a17;
+    color: #ffffff;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     SARGA HEADER BANNER
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .sarga-header-banner {
+    padding: 3rem 0 2.5rem 0;
+    background: linear-gradient(180deg, #f1eae0 0%, #fbf9f5 100%);
+    border-bottom: 1.5px solid #e3d9cb;
+    text-align: center;
+  }
+
+  .sarga-banner-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  .banner-badge {
+    display: inline-block;
+    padding: 0.4rem 1.25rem;
+    border-radius: var(--radius-pill);
+    background: #fef7ee;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.15rem;
+  }
+
+  .sarga-main-title {
+    font-size: 2.6rem;
+    color: #111827;
+    margin: 0 0 0.6rem 0;
+    font-weight: 700;
+  }
+
+  .sarga-sub-title {
+    font-size: 1.25rem;
+    color: #8c5807;
+    font-style: italic;
+    font-weight: 600;
+    margin-bottom: 1.35rem;
+  }
+
+  .sarga-meta-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .meta-pill {
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background: #ffffff;
+    border: 1.5px solid #dcd3c4;
+    color: #334155;
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .meta-pill-accent {
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background: #fff3ed;
+    border: 1.5px solid #ea580c;
+    color: #9a3412;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  .meta-pill-audio {
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background: #fdf6e7;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     VERSE JUMP HUB
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .sarga-jump-hub {
+    background: #ffffff;
+    border: 1.5px solid #ded5c7;
+    border-radius: 14px;
+    padding: 1.35rem 1.75rem;
+    box-shadow: 0 6px 20px rgba(120, 100, 75, 0.07);
+    margin-top: 1.25rem;
+  }
+
+  .jump-hub-main {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+  }
+
+  .jump-hub-label {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: #855d08;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .jump-bolt-icon {
+    font-size: 1rem;
+    color: #b38b1f;
+  }
+
+  .jump-select-wrap {
+    flex: 1;
+    min-width: 220px;
+    max-width: 320px;
+  }
+
+  .verse-jump-select {
+    width: 100%;
+    padding: 0.48rem 0.85rem;
+    border-radius: var(--radius-md);
+    background: #faf7f2;
+    border: 1.5px solid #cbd5e1;
+    color: #0f172a;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: border-color var(--transition-fast);
+  }
+
+  .verse-jump-select:focus {
+    border-color: #b38b1f;
+  }
+
+  .verse-jump-select option {
+    background: #ffffff;
+    color: #0f172a;
+  }
+
+  .verse-direct-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .verse-num-input {
+    width: 4.5rem;
+    padding: 0.48rem 0.65rem;
+    border-radius: var(--radius-md);
+    background: #faf7f2;
+    border: 1.5px solid #cbd5e1;
+    color: #0f172a;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-align: center;
+    outline: none;
+    transition: border-color var(--transition-fast);
+  }
+
+  .verse-num-input:focus {
+    border-color: #c85a17;
+  }
+
+  .verse-go-btn {
+    padding: 0.48rem 0.95rem;
+    border-radius: var(--radius-md);
+    background: #c85a17;
+    border: 1px solid #c85a17;
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .verse-go-btn:hover {
+    background: #b0480b;
+    box-shadow: 0 0 10px rgba(200, 90, 23, 0.35);
+  }
+
+  .verse-range-chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .range-chip {
+    padding: 0.38rem 0.65rem;
+    border-radius: var(--radius-sm);
+    background: #f3efe6;
+    border: 1.5px solid #ded5c7;
+    color: #334155;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .range-chip:hover {
+    background: #b38b1f;
+    color: #ffffff;
+    border-color: #b38b1f;
+  }
+
+  .matrix-toggle-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.48rem 0.85rem;
+    border-radius: var(--radius-md);
+    background: #fdf6e7;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .matrix-toggle-btn:hover,
+  .matrix-toggle-btn.active {
+    background: #b38b1f;
+    color: #ffffff;
+    box-shadow: 0 0 12px rgba(179, 139, 31, 0.25);
+  }
+
+  .verse-matrix-grid {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed #ded5c7;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+    gap: 0.5rem;
+    max-height: 260px;
+    overflow-y: auto;
+  }
+
+  .matrix-cell-btn {
+    height: 2.4rem;
+    border-radius: var(--radius-sm);
+    background: #f8f6f0;
+    border: 1.5px solid #dcd3c4;
+    color: #1e293b;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .matrix-cell-btn:hover {
+    background: #c85a17;
+    color: #ffffff;
+    border-color: #c85a17;
+    transform: translateY(-2px);
+  }
+
+  .matrix-cell-btn.active {
+    background: #b38b1f;
+    color: #ffffff;
+    border-color: #b38b1f;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     LOADING STATE
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .sarga-loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 0;
+    gap: 1.25rem;
+  }
+
+  .loading-lotus-spinner {
+    font-size: 3rem;
+    animation: pulseGlow 1.8s infinite ease-in-out;
+  }
+
+  .loading-text {
+    font-size: 1.25rem;
+    color: #8c5807;
+    letter-spacing: 0.08em;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.15); opacity: 1; }
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     VERSES STREAM — Generous spacing & ornamental dividers between cards
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .verses-feed-container {
+    max-width: 960px;
+    margin: 3.5rem auto;
+    padding: 0 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0; /* We use a pseudo-element divider between cards instead */
+  }
+
+  /* Ornamental flower divider between verse cards */
+  .valmiki-verse-card + .valmiki-verse-card {
+    margin-top: 3rem;
+  }
+
+  .valmiki-verse-card + .valmiki-verse-card::before {
+    content: '❧ ✦ ❧';
+    display: block;
+    text-align: center;
+    color: #c8a96e;
+    font-size: 0.95rem;
+    letter-spacing: 0.5em;
+    margin-bottom: 3rem;
+    margin-top: -1.5rem;
+    position: relative;
+    top: -1.5rem;
+    opacity: 0.6;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     INDIVIDUAL VERSE CARD — Illuminated manuscript style
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .valmiki-verse-card {
+    background: #ffffff;
+    border: 1.5px solid #e4dacb;
+    border-radius: 18px;
+    padding: 2.75rem 3rem;
+    box-shadow: 0 10px 30px rgba(120, 100, 75, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
+    position: relative;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .valmiki-verse-card:hover {
+    border-color: #c8a96e;
+    box-shadow: 0 16px 44px rgba(120, 100, 75, 0.14);
+  }
+
+  .valmiki-verse-card.verse-playing {
+    border-color: #d97706;
+    box-shadow: 0 0 25px rgba(217, 119, 6, 0.3), 0 14px 40px rgba(0, 0, 0, 0.08);
+  }
+
+  .valmiki-verse-card.verse-highlight {
+    animation: highlightPulse 2.2s ease-out;
+  }
+
+  @keyframes highlightPulse {
+    0% { border-color: #ea580c; box-shadow: 0 0 35px rgba(234, 88, 12, 0.35); }
+    100% { border-color: #e4dacb; box-shadow: 0 10px 30px rgba(120, 100, 75, 0.08); }
+  }
+
+  /* ── Verse Card Header ───────────────────────────────────────────────── */
+  .verse-card-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    padding-bottom: 1.15rem;
+    border-bottom: 2px solid #ede6d9;
+  }
+
+  .verse-ref-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .verse-id-badge {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #8c5807;
+    letter-spacing: 0.06em;
+    background: #fef9ee;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-md);
+    border: 1.5px solid #e4d5b4;
+  }
+
+  .ce-ref-badge {
+    font-size: 0.78rem;
+    padding: 0.22rem 0.7rem;
+    border-radius: var(--radius-pill);
+    background: #fff4ed;
+    border: 1px solid #ea580c;
+    color: #9a3412;
+    font-weight: 700;
+  }
+
+  .verse-actions-group {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .verse-audio-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.95rem;
+    border-radius: var(--radius-pill);
+    background: #fdf6e7;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .verse-audio-btn:hover {
+    background: #b38b1f;
+    color: #ffffff;
+  }
+
+  .verse-action-btn {
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: #f8f6f0;
+    border: 1.5px solid #dcd3c4;
+    color: #475569;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .verse-action-btn:hover {
+    background: #1e293b;
+    color: #ffffff;
+    border-color: #1e293b;
+  }
+
+  /* ── Sanskrit Mūla Śloka ─────────────────────────────────────────────── */
+  .verse-shloka-box {
+    text-align: center;
+    margin: 2rem 0 2rem 0;
+    padding: 1.5rem 1rem;
+    line-height: 2.5;
+    color: #111827;
+    font-weight: 600;
+    background: linear-gradient(180deg, #fdfbf6 0%, #fff9f0 100%);
+    border-radius: 12px;
+    border: 1px solid #ede6d9;
+    position: relative;
+  }
+
+  /* Decorative top/bottom ornamental rules */
+  .verse-shloka-box::before,
+  .verse-shloka-box::after {
+    content: '';
+    display: block;
+    width: 60%;
+    max-width: 240px;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, #c8a96e, transparent);
+    margin: 0 auto;
+  }
+  .verse-shloka-box::before { margin-bottom: 1rem; }
+  .verse-shloka-box::after { margin-top: 1rem; }
+
+  .shloka-line {
+    font-size: 1.65rem;
+    color: #111827;
+    margin-bottom: 0.65rem;
+    letter-spacing: 0.01em;
+  }
+
+  .shloka-line:last-child {
+    margin-bottom: 0;
+  }
+
+  /* ── Roman Transliteration (IAST) ────────────────────────────────────── */
+  .verse-iast-box {
+    text-align: center;
+    margin-bottom: 2.25rem;
+    padding: 1.25rem 1.75rem;
+    background: #faf8f3;
+    border-left: 4px solid #b38b1f;
+    border-top: 1px solid #ede6d9;
+    border-right: 1px solid #ede6d9;
+    border-bottom: 1px solid #ede6d9;
+    border-radius: 0 10px 10px 0;
+    color: #3d3222;
+    line-height: 2;
+    font-size: 1.1rem;
+    font-style: italic;
+  }
+
+  .iast-line {
+    margin-bottom: 0.4rem;
+  }
+  .iast-line:last-child {
+    margin-bottom: 0;
+  }
+
+  /* ── English Translation Card ────────────────────────────────────────── */
+  .verse-translation-box {
+    background: #f1f7fb;
+    border: 1.5px solid #bae6fd;
+    border-left: 5px solid #0284c7;
+    border-radius: 12px;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 4px 16px rgba(2, 132, 199, 0.06);
+    margin-bottom: 2.75rem;
+  }
+
+  .trans-header {
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #dbeafe;
+  }
+
+  .translation-lead {
+    color: #0369a1;
+    font-size: 0.88rem;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .trans-body {
+    font-size: 1.14rem;
+    line-height: 2;
+    color: #0f172a;
+    font-family: var(--font-serif-body);
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     APPARATUS CONTAINER — Generous gaps, prominent headers
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .verse-apparatus-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    margin-top: 0.5rem;
+    padding-top: 2.25rem;
+    border-top: 2px solid #ede6d9;
+    position: relative;
+  }
+
+  /* Decorative "Apparatus" centre label on the divider */
+  .verse-apparatus-wrap::before {
+    content: '— Scholarly Apparatus —';
+    position: absolute;
+    top: -0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    padding: 0.1rem 1.1rem;
+    font-family: var(--font-serif-body);
+    font-size: 0.72rem;
+    font-style: italic;
+    color: #9ca3af;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  .apparatus-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  /* Shared Apparatus Section Header — larger & more prominent */
+  .apparatus-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .apparatus-icon {
+    font-size: 1.15rem;
+  }
+
+  .apparatus-heading-text {
+    flex: 1;
+  }
+
+  .apparatus-badge {
+    font-size: 0.74rem;
+    padding: 0.2rem 0.75rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    text-transform: none;
+    margin-left: auto;
+    white-space: nowrap;
+  }
+
+  /* ── 5a. Classical Commentary Cards (Tilaka, Bhūṣaṇa, Śiromaṇi) ───── */
+  .commentary-block .apparatus-title {
+    background: linear-gradient(90deg, #fdf8ee 0%, #fff9ef 100%);
+    border-left: 4px solid #b38b1f;
+    color: #78350f;
+    padding: 0.65rem 1.1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+
+  .commentary-block .apparatus-badge {
+    background: #fef3c7;
+    border: 1px solid #f59e0b;
+    color: #92400e;
+  }
+
+  .commentary-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .comm-card {
+    background: #fdfbf7;
+    border: 1.5px solid #eedfc9;
+    border-radius: 12px;
+    padding: 1.75rem 2rem;
+    box-shadow: 0 3px 12px rgba(120, 100, 75, 0.06);
+    transition: border-color 0.2s ease;
+  }
+
+  .comm-card:hover {
+    border-color: #d4a850;
+  }
+
+  .comm-header {
+    margin-bottom: 1rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid #f0e7d6;
+  }
+
+  .comm-author-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #fff7ed, #fff2e0);
+    border: 1.5px solid #f97316;
+    color: #9a3412;
+    font-weight: 700;
+    font-size: 0.88rem;
+    padding: 0.3rem 0.95rem;
+    border-radius: 9999px;
+    letter-spacing: 0.03em;
+    box-shadow: 0 1px 4px rgba(249, 115, 22, 0.12);
+  }
+
+  .comm-content {
+    font-size: 1.08rem;
+    line-height: 2;
+    color: #1e293b;
+    font-family: var(--font-serif-body);
+  }
+
+  .comm-content strong {
+    color: #78350f;
+    font-weight: 700;
+  }
+
+  .comm-content em {
+    color: #9a3412;
+    font-weight: 600;
+  }
+
+  .comm-content .dev {
+    color: #854d0e;
+    font-family: var(--font-devanagari);
+    font-size: 1.15em;
+    font-weight: 600;
+    padding: 0 0.2rem;
+  }
+
+  /* ── 5b. Sanskrit Grammar & Padaccheda (व्याकरणम्) ─────────────────── */
+  .grammar-block .apparatus-title {
+    background: linear-gradient(90deg, #f0fdf4 0%, #ecfdf5 100%);
+    border-left: 4px solid #16a34a;
+    color: #14532d;
+    padding: 0.65rem 1.1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+
+  .grammar-items-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .grammar-card {
+    background: #f8fafc;
+    border: 1.5px solid #c7d9e5;
+    border-left: 4px solid #0284c7;
+    border-radius: 12px;
+    padding: 1.5rem 1.85rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.2s ease;
+  }
+
+  .grammar-card:hover {
+    border-color: #60a5fa;
+  }
+
+  .grammar-label {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0c4a6e;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 2px dashed #93c5fd;
+    background: #eff6ff;
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    border-radius: 8px;
+  }
+
+  .grammar-content {
+    font-size: 1.06rem;
+    line-height: 1.95;
+    color: #1e293b;
+  }
+
+  .grammar-content strong {
+    color: #0369a1;
+    font-weight: 700;
+  }
+
+  .grammar-content em {
+    color: #9a3412;
+    font-style: italic;
+  }
+
+  .grammar-content .dev {
+    color: #854d0e;
+    font-family: var(--font-devanagari);
+    font-size: 1.15em;
+    font-weight: 600;
+  }
+
+  /* ── 5c. Metrical Scansion (छन्दोविमर्शः) ──────────────────────────── */
+  .meter-block .apparatus-title {
+    background: linear-gradient(90deg, #faf5ff 0%, #f5f0ff 100%);
+    border-left: 4px solid #9333ea;
+    color: #581c87;
+    padding: 0.65rem 1.1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+
+  .meter-card {
+    background: #fdfaff;
+    border: 1.5px solid #e9d5ff;
+    border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    color: #3b0764;
+    line-height: 1.95;
+    font-size: 1.04rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  }
+
+  .meter-card strong {
+    color: #7e22ce;
+    font-weight: 700;
+  }
+
+  .meter-card code {
+    background: #f3e8ff;
+    color: #6b21a8;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    font-size: 0.95em;
+    font-family: monospace;
+    font-weight: 700;
+    border: 1px solid #d8b4fe;
+  }
+
+  .meter-card .dev {
+    color: #854d0e;
+    font-family: var(--font-devanagari);
+    font-size: 1.12em;
+    font-weight: 600;
+  }
+
+  /* ── 5d. Textual Variants (पाठभेदाः) ───────────────────────────────── */
+  .variants-block .apparatus-title {
+    background: linear-gradient(90deg, #fff1f2 0%, #fff5f5 100%);
+    border-left: 4px solid #e11d48;
+    color: #9f1239;
+    padding: 0.65rem 1.1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+
+  .variants-card-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .concordance-card {
+    background: #fff5f5;
+    border: 1.5px dashed #fca5a5;
+    padding: 1.1rem 1.5rem;
+    border-radius: 10px;
+    color: #9f1239;
+    font-size: 1.02rem;
+    line-height: 1.8;
+  }
+
+  .concordance-card strong {
+    color: #be123c;
+  }
+
+  .variant-card {
+    background: #fffbfb;
+    border: 1.5px solid #fecdd3;
+    border-radius: 12px;
+    padding: 1.35rem 1.65rem;
+    color: #881337;
+    font-size: 1.04rem;
+    line-height: 1.9;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  }
+
+  .variant-card strong {
+    color: #be123c;
+  }
+
+  .variant-card .dev {
+    color: #854d0e;
+    font-family: var(--font-devanagari);
+    font-size: 1.12em;
+    font-weight: 600;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     SARGA FOOTER NAVIGATION
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .sarga-footer-nav {
+    max-width: 960px;
+    margin: 3.5rem auto 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2.25rem 1.25rem 0 1.25rem;
+    border-top: 2px solid #ede6d9;
+  }
+
+  .footer-nav-btn {
+    padding: 0.9rem 1.85rem;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    color: #1e293b;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .footer-nav-btn:hover {
+    background: #c85a17;
+    color: #ffffff;
+    border-color: #c85a17;
+    box-shadow: 0 4px 16px rgba(200, 90, 23, 0.25);
+  }
+
+  .footer-top-btn {
+    padding: 0.9rem 1.5rem;
+    border-radius: var(--radius-md);
+    background: #fdf8ee;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .footer-top-btn:hover {
+    background: #b38b1f;
+    color: #ffffff;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     FLOATING AUDIO DOCK
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .floating-audio-dock {
+    position: fixed;
+    bottom: 1.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 90;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1.5px solid #b38b1f;
+    box-shadow: 0 10px 40px rgba(120, 100, 75, 0.2);
+    backdrop-filter: blur(12px);
+    border-radius: var(--radius-pill);
+    padding: 0.55rem 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+    width: 92%;
+    max-width: 680px;
+  }
+
+  .dock-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .dock-play-btn {
+    width: 2.35rem;
+    height: 2.35rem;
+    border-radius: 50%;
+    background: #b38b1f;
+    border: none;
+    color: #ffffff;
+    font-size: 0.95rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform var(--transition-fast);
+  }
+
+  .dock-play-btn:hover {
+    transform: scale(1.1);
+  }
+
+  .dock-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .dock-verse {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #855d08;
+  }
+
+  .dock-status {
+    font-size: 0.72rem;
+    color: #64748b;
+  }
+
+  .dock-center {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .dock-progress-wrap {
+    width: 100%;
+    height: 5px;
+    background: #e2e8f0;
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+  }
+
+  .dock-progress-bar {
+    height: 100%;
+    background: #b38b1f;
+    transition: width 0.15s linear;
+  }
+
+  .dock-right {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .auto-advance-label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.78rem;
+    color: #334155;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .dock-close-btn {
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+
+  .dock-close-btn:hover {
+    color: #0f172a;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     TOAST NOTIFICATION
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .valmiki-toast {
+    position: fixed;
+    top: 5rem;
+    right: 2rem;
+    z-index: 100;
+    background: #ffffff;
+    border: 1.5px solid #b38b1f;
+    color: #855d08;
+    padding: 0.85rem 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: 0 10px 30px rgba(120, 100, 75, 0.15);
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     RESPONSIVE — Tablet (≤ 1024px) & Mobile (≤ 768px)
+     ═══════════════════════════════════════════════════════════════════════════ */
+  @media (max-width: 1024px) {
+    .valmiki-verse-card {
+      padding: 2.25rem 2rem;
+    }
+
+    .topbar-branding .compendium-title {
+      font-size: 1.1rem;
+    }
+
+    .topbar-branding .compendium-sub {
+      display: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hidden-mobile {
+      display: none;
+    }
+
+    .valmiki-topbar {
+      flex-wrap: wrap;
+      padding: 0.5rem 0.85rem;
+      gap: 0.5rem;
+    }
+
+    .topbar-left {
+      gap: 0.5rem;
+    }
+
+    .topbar-branding .compendium-title {
+      font-size: 0.95rem;
+    }
+
+    .topbar-center {
+      order: 3;
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .selector-capsule {
+      flex: 1;
+      padding: 0.25rem 0.5rem;
+    }
+
+    .nav-select {
+      font-size: 0.78rem;
+      max-width: 160px;
+    }
+
+    .topbar-right {
+      gap: 0.4rem;
+    }
+
+    .view-toggles-group {
+      padding: 0.15rem;
+      gap: 0.1rem;
+    }
+
+    .toggle-tool-btn {
+      padding: 0.28rem 0.45rem;
+      font-size: 0.75rem;
+    }
+
+    .font-controls {
+      display: none;
+    }
+
+    /* Banner */
+    .sarga-header-banner {
+      padding: 2rem 0 1.75rem 0;
+    }
+
+    .sarga-banner-inner {
+      padding: 0 1rem;
+    }
+
+    .sarga-main-title {
+      font-size: 1.7rem;
+    }
+
+    .sarga-sub-title {
+      font-size: 1.05rem;
+    }
+
+    .sarga-meta-strip {
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .sarga-jump-hub {
+      padding: 1rem 1.15rem;
+    }
+
+    .jump-hub-main {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.75rem;
+    }
+
+    .jump-hub-label {
+      justify-content: center;
+    }
+
+    .jump-select-wrap {
+      max-width: 100%;
+      min-width: unset;
+    }
+
+    .verse-direct-input-wrap {
+      justify-content: center;
+    }
+
+    .verse-range-chips {
+      justify-content: center;
+    }
+
+    /* Cards */
+    .valmiki-verse-card {
+      padding: 1.75rem 1.25rem;
+      border-radius: 14px;
+    }
+
+    .valmiki-verse-card + .valmiki-verse-card {
+      margin-top: 2rem;
+    }
+
+    .valmiki-verse-card + .valmiki-verse-card::before {
+      margin-bottom: 2rem;
+      font-size: 0.8rem;
+    }
+
+    .verse-card-topbar {
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.85rem;
+    }
+
+    .verse-id-badge {
+      font-size: 0.95rem;
+      padding: 0.2rem 0.6rem;
+    }
+
+    /* Shloka */
+    .verse-shloka-box {
+      padding: 1rem 0.5rem;
+      margin: 1.25rem 0 1.5rem 0;
+    }
+
+    .shloka-line {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* IAST */
+    .verse-iast-box {
+      padding: 0.95rem 1.1rem;
+      font-size: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    /* Translation */
+    .verse-translation-box {
+      padding: 1.25rem 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .trans-body {
+      font-size: 1.04rem;
+      line-height: 1.85;
+    }
+
+    /* Apparatus */
+    .verse-apparatus-wrap {
+      gap: 2rem;
+      padding-top: 1.75rem;
+    }
+
+    .verse-apparatus-wrap::before {
+      font-size: 0.65rem;
+      padding: 0.1rem 0.75rem;
+    }
+
+    .apparatus-title {
+      font-size: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .apparatus-badge {
+      font-size: 0.68rem;
+    }
+
+    .comm-card {
+      padding: 1.25rem 1.15rem;
+    }
+
+    .comm-content {
+      font-size: 1rem;
+      line-height: 1.85;
+    }
+
+    .grammar-card {
+      padding: 1.15rem 1.1rem;
+    }
+
+    .grammar-label {
+      font-size: 1.15rem;
+    }
+
+    .grammar-content {
+      font-size: 0.98rem;
+    }
+
+    .meter-card {
+      padding: 1.1rem 1.15rem;
+    }
+
+    .variant-card {
+      padding: 1.1rem 1.15rem;
+    }
+
+    /* Footer Nav */
+    .sarga-footer-nav {
+      flex-direction: column;
+      gap: 0.75rem;
+      padding: 1.5rem 1rem 0 1rem;
+    }
+
+    .footer-nav-btn,
+    .footer-top-btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* Floating Audio Dock */
+    .floating-audio-dock {
+      bottom: 0.85rem;
+      padding: 0.45rem 0.75rem;
+      gap: 0.75rem;
+      width: 96%;
+    }
+
+    .dock-right .auto-advance-label span {
+      display: none;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .sarga-main-title {
+      font-size: 1.4rem;
+    }
+
+    .valmiki-verse-card {
+      padding: 1.35rem 1rem;
+    }
+
+    .shloka-line {
+      font-size: 1.15rem;
+    }
+
+    .verse-shloka-box::before,
+    .verse-shloka-box::after {
+      width: 50%;
+    }
+
+    .verse-apparatus-wrap::before {
+      font-size: 0.6rem;
+    }
+
+    .comm-author-badge {
+      font-size: 0.8rem;
+      padding: 0.2rem 0.65rem;
+    }
+  }
+</style>

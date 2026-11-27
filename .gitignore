@@ -29,3 +29,6 @@ seed_d1.sql
 __pycache__/
 *.pyc
 .directory
+
+# Audio binary assets (hosted externally on Cloudflare R2)
+data/valmiki-ramayana/audio/

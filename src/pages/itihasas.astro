@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import { getScriptureById, getScripturesByTradition } from '../data/scriptures';
 
 const itihasaScriptures = getScripturesByTradition('itihasa');
+const valmiki = getScriptureById('valmiki-ramayana')!;
 const gita = getScriptureById('bhagavad-gita')!;
 const ramayana = getScriptureById('adhyatma-ramayana')!;
 const chapters = gita.chapters;
@@ -44,8 +45,8 @@ const yogas = [
 ---
 
 <Layout 
-  title="Itihāsas - The Canonical Epics: Bhagavad Gītā & Adhyātma Rāmāyaṇa | VedāntVāṇī"
-  description="Explore the monumental epics of Sanātana Dharma: Srimad Bhagavad Gītā (701 verses) and Adhyātma Rāmāyaṇa (4,247 verses, 205 events) with non-dual Advaita realization."
+  title="Itihāsas - The Canonical Epics: Vālmīki Rāmāyaṇa, Bhagavad Gītā & Adhyātma Rāmāyaṇa | VedāntVāṇī"
+  description="Explore the monumental epics of Sanātana Dharma: Śrīmad Vālmīki Rāmāyaṇa (23,504 verses, 648 sargas), Śrīmad Bhagavad Gītā (701 verses), and Adhyātma Rāmāyaṇa (4,247 verses) with critical collation, classical commentaries, and metered chants."
 >
   <!-- Hero Section -->
   <section class="itihasa-hero">
@@ -61,7 +62,7 @@ const yogas = [
           रामो विग्रहवान् धर्मः • यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
         </div>
         <p class="hero-tagline font-lora">
-          The monumental narratives of Sanātana Dharma where cosmic philosophy meets heroic righteousness. Explore both the non-dual revelation of the <strong>Adhyātma Rāmāyaṇa</strong> and the battlefield song of the <strong>Śrīmad Bhagavad Gītā</strong>.
+          The monumental narratives of Sanātana Dharma where cosmic philosophy meets heroic righteousness. Explore the foundational <strong>Śrīmad Vālmīki Rāmāyaṇa</strong> (Ādikāvya), the non-dual revelation of the <strong>Adhyātma Rāmāyaṇa</strong>, and the battlefield song of the <strong>Śrīmad Bhagavad Gītā</strong>.
         </p>
 
         <!-- Stats Strip -->
@@ -72,29 +73,33 @@ const yogas = [
           </div>
           <div class="stat-divider"></div>
           <div class="stat-box">
-            <span class="stat-number font-cinzel">83</span>
+            <span class="stat-number font-cinzel">731</span>
             <span class="stat-label">Kāṇḍas & Chapters</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat-box">
-            <span class="stat-number font-cinzel">4,948</span>
+            <span class="stat-number font-cinzel">28,452</span>
             <span class="stat-label">Sacred Verses</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat-box">
-            <span class="stat-number font-cinzel">205</span>
-            <span class="stat-label">Advaita Events</span>
+            <span class="stat-number font-cinzel">23,498</span>
+            <span class="stat-label">Audio Chants</span>
           </div>
         </div>
 
         <!-- CTA Buttons -->
         <div class="hero-cta-group">
-          <a href="/adhyatma-ramayana" class="btn-primary-glow font-cinzel">
-            <span>Open Adhyātma Rāmāyaṇa</span>
+          <a href="/valmiki-ramayana" class="btn-primary-glow font-cinzel">
+            <span>Open Vālmīki Rāmāyaṇa</span>
+            <span>→</span>
+          </a>
+          <a href="/adhyatma-ramayana" class="btn-secondary font-cinzel">
+            <span>Adhyātma Rāmāyaṇa</span>
             <span>→</span>
           </a>
           <a href="/read/bhagavad-gita" class="btn-secondary font-cinzel">
-            <span>Explore Bhagavad Gītā</span>
+            <span>Bhagavad Gītā</span>
             <span>→</span>
           </a>
         </div>
@@ -102,17 +107,38 @@ const yogas = [
     </div>
   </section>
 
-  <!-- The Two Monumental Epics Showcase -->
+  <!-- The Three Monumental Epics Showcase -->
   <section class="epics-portal-section">
     <div class="container">
       <div class="section-title-wrap text-center">
-        <h2 class="section-title font-cinzel">The Two Monumental Epics</h2>
+        <h2 class="section-title font-cinzel">The Canonical Epics Showcase</h2>
         <p class="section-subtitle font-lora">
-          Select an epic to immerse in its verse-level wisdom, philosophical discourses, and commentaries.
+          Select an epic to immerse in its verse-level wisdom, classical commentaries, word-by-word grammar, and sacred chants.
         </p>
       </div>
 
       <div class="epics-grid">
+        <!-- Valmiki Ramayana Card -->
+        <div class="glass-card epic-showcase-card valmiki-card">
+          <div class="epic-badge font-cinzel">
+            <span>👑</span> The Primordial Epic • आदिकाव्यम्
+          </div>
+          <h3 class="epic-title font-cinzel">Vālmīki Rāmāyaṇa</h3>
+          <div class="epic-sanskrit font-devanagari">श्रीमद्वाल्मीकिरामायणम् • २४,००० श्लोकाः</div>
+          <p class="epic-desc font-lora">
+            The foundational epic of classical Sanskrit literature composed by Maharṣi Vālmīki. Complete with Baroda Critical Edition collation, metrical scansion (Chando-vimarśaḥ), textual variants (Pāṭhabhedaḥ), Pāṇinian grammar (Vyākaraṇam), exegesis from the Three Classical Commentaries (Tilaka, Bhūṣaṇa, Śiromaṇi), and metered Sanskrit chant audio.
+          </p>
+          <div class="epic-meta-strip font-cinzel">
+            <span>7 Kāṇḍas</span> • <span>648 Sargas</span> • <span>23,504 Verses</span> • <span>3 Commentaries</span> • <span>Audio</span>
+          </div>
+          <div class="epic-card-actions">
+            <a href="/valmiki-ramayana" class="btn-primary-glow font-cinzel full-width-btn">
+              <span>Open Vālmīki Rāmāyaṇa Reader</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
         <!-- Adhyatma Ramayana Card -->
         <div class="glass-card epic-showcase-card ramayana-card">
           <div class="epic-badge font-cinzel">
@@ -127,8 +153,8 @@ const yogas = [
             <span>7 Kāṇḍas</span> • <span>65 Sargas</span> • <span>4,247 Verses</span> • <span>205 Event IDs</span>
           </div>
           <div class="epic-card-actions">
-            <a href="/adhyatma-ramayana" class="btn-primary-glow font-cinzel full-width-btn">
-              <span>Open Adhyātma Rāmāyaṇa Full Page</span>
+            <a href="/adhyatma-ramayana" class="btn-secondary font-cinzel full-width-btn">
+              <span>Open Adhyātma Rāmāyaṇa</span>
               <span>→</span>
             </a>
           </div>
@@ -148,7 +174,7 @@ const yogas = [
             <span>18 Chapters</span> • <span>701 Verses</span> • <span>16 Commentaries</span> • <span>7 Translations</span>
           </div>
           <div class="epic-card-actions">
-            <a href="/read/bhagavad-gita" class="btn-primary-glow font-cinzel full-width-btn">
+            <a href="/read/bhagavad-gita" class="btn-secondary font-cinzel full-width-btn">
               <span>Explore Bhagavad Gītā Reader</span>
               <span>→</span>
             </a>
@@ -464,6 +490,12 @@ const yogas = [
     }
   }
 
+  @media (min-width: 1100px) {
+    .epics-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
   .epic-showcase-card {
     padding: 2.25rem 2rem;
     display: flex;
@@ -479,6 +511,16 @@ const yogas = [
     transform: translateY(-4px);
     border-color: var(--saffron);
     box-shadow: 0 12px 35px rgba(242, 111, 34, 0.15);
+  }
+
+  .valmiki-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #d4af37, #f26f22);
   }
 
   .ramayana-card::before {
