@@ -71,7 +71,15 @@ const {
           <span>📜</span>
           <span class="hidden-mobile">Commentaries</span>
         </button>
-        <button id="toggleGrammarBtn" class="toggle-tool-btn active" title="Toggle Grammar & Padaccheda">
+        <button id="toggleWordStudyBtn" class="toggle-tool-btn" title="Toggle Word-by-Word Analysis & Padaccheda">
+          <span>🧩</span>
+          <span class="hidden-mobile">Word Analysis</span>
+        </button>
+        <button id="togglePrakriyaBtn" class="toggle-tool-btn" title="Toggle Pāṇinian Prakriyā (Aṣṭādhyāyī Sūtra Derivations)">
+          <span>⚙️</span>
+          <span class="hidden-mobile">Prakriyā</span>
+        </button>
+        <button id="toggleGrammarBtn" class="toggle-tool-btn active" title="Toggle Commentary Grammar">
           <span>🔍</span>
           <span class="hidden-mobile">Grammar</span>
         </button>
@@ -209,6 +217,22 @@ const {
 
   <!-- Toast Notification -->
   <div id="valmikiToast" class="valmiki-toast" style="display: none;"></div>
+
+  <!-- Floating On-Demand Prakriya Modal -->
+  <div id="prakriyaModal" class="prakriya-modal-backdrop" style="display: none;">
+    <div class="prakriya-modal-dialog">
+      <div class="prakriya-modal-header font-cinzel">
+        <div class="modal-header-left">
+          <span>⚙️</span>
+          <span>Pāṇinian Prakriyā (पाणिनीयप्रक्रिया • Live Aṣṭādhyāyī)</span>
+        </div>
+        <button id="closePrakriyaModalBtn" class="modal-close-btn" type="button">✕</button>
+      </div>
+      <div class="prakriya-modal-body" id="prakriyaModalBody">
+        <!-- Live dynamic derivations loaded here -->
+      </div>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -228,6 +252,8 @@ const {
     let sargaCache = {};
 
     let showIast = true;
+    let showWordStudy = false;
+    let showPrakriya = false;
     let showCommentary = true;
     let showGrammar = true;
     let showMeter = true;
@@ -274,6 +300,8 @@ const {
 
     // Toggle Buttons
     const toggleIastBtn = document.getElementById('toggleIastBtn');
+    const toggleWordStudyBtn = document.getElementById('toggleWordStudyBtn');
+    const togglePrakriyaBtn = document.getElementById('togglePrakriyaBtn');
     const toggleCommentaryBtn = document.getElementById('toggleCommentaryBtn');
     const toggleGrammarBtn = document.getElementById('toggleGrammarBtn');
     const toggleMeterBtn = document.getElementById('toggleMeterBtn');
@@ -601,7 +629,20 @@ const {
           unit.appendChild(iastBox);
         }
 
-        // 2c. English Exposition
+        // 2c. English & Hindi Expositions
+        if (v.hindi_translation) {
+          const hiBox = document.createElement('div');
+          hiBox.className = 'unit-trans-box font-devanagari';
+          hiBox.style.marginBottom = '0.75rem';
+          hiBox.innerHTML = `
+            <div class="trans-header">
+              <span class="translation-lead font-cinzel" style="color: #9C5120;">हिन्दी अनुवाद</span>
+            </div>
+            <div class="trans-body" style="font-size: 1.05rem; line-height: 1.7; color: #2C1810;">${v.hindi_translation}</div>
+          `;
+          unit.appendChild(hiBox);
+        }
+
         if (v.translation) {
           const transBox = document.createElement('div');
           transBox.className = 'unit-trans-box font-serif-body';
@@ -613,6 +654,91 @@ const {
           `;
           unit.appendChild(transBox);
         }
+
+        // 2d. Word-by-Word Analysis & Padaccheda (Conditional on showWordStudy)
+        const hasWordStudy = (v.word_study && v.word_study.length > 0) || Boolean(v.anvaya_dev);
+        if (hasWordStudy) {
+          const wsBox = document.createElement('div');
+          wsBox.className = 'unit-word-study-block';
+          wsBox.style.display = showWordStudy ? 'block' : 'none';
+
+          let anvayaHtml = '';
+          if (v.anvaya_dev) {
+            anvayaHtml = `
+              <div class="anvaya-card">
+                <span class="anvaya-badge font-cinzel">अन्वयः (Prose Order)</span>
+                <div class="anvaya-text-dev font-devanagari">${v.anvaya_dev}</div>
+                ${v.anvaya_iast ? `<div class="anvaya-text-iast font-lora">${v.anvaya_iast}</div>` : ''}
+              </div>
+            `;
+          }
+
+          let pillsHtml = '';
+          if (v.word_study && v.word_study.length > 0) {
+            pillsHtml = `
+              <div class="word-pills-wrap">
+                ${v.word_study.map(w => `
+                  <div class="word-study-pill">
+                    <div class="pill-head">
+                      <span class="pill-word font-devanagari">${w.word_dev || ''}</span>
+                      ${w.word_iast ? `<span class="pill-iast font-lora">${w.word_iast}</span>` : ''}
+                      <button class="pill-prakriya-btn font-cinzel" title="Derive Pāṇinian Prakriyā on demand" data-word="${w.word_dev || w.word_iast || ''}">⚙️</button>
+                    </div>
+                    <div class="pill-details font-sans">
+                      ${w.root_dev || w.root_iast ? `<span class="pill-tag pill-tag-root" title="Root / Lemma">√ ${w.root_dev || w.root_iast}</span>` : ''}
+                      ${w.pos ? `<span class="pill-tag pill-tag-pos">${w.pos}</span>` : ''}
+                      ${w.grammar ? `<span class="pill-tag pill-tag-grammar">${w.grammar}</span>` : ''}
+                    </div>
+                    ${w.meaning_hi ? `<div class="pill-meaning font-devanagari" style="color: #8C4318; font-weight: 500;">${w.meaning_hi}</div>` : ''}
+                    ${w.meaning ? `<div class="pill-meaning font-serif-body">${w.meaning}</div>` : ''}
+                    ${w.samasa ? `<div class="pill-samasa font-devanagari">${w.samasa}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            `;
+          } else if (v.padaccheda_hindi && v.padaccheda_hindi.length > 0) {
+            pillsHtml = `
+              <div class="word-pills-wrap">
+                ${v.padaccheda_hindi.map(w => `
+                  <div class="word-study-pill">
+                    <div class="pill-head">
+                      <span class="pill-word font-devanagari">${w.word || ''}</span>
+                    </div>
+                    ${w.meaning_hi ? `<div class="pill-meaning font-devanagari" style="color: #8C4318; font-weight: 500;">${w.meaning_hi}</div>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            `;
+          }
+
+          wsBox.innerHTML = `
+            <div class="apparatus-micro-header font-cinzel">
+              <span class="micro-icon">🧩</span>
+              <span>Word-by-Word Analysis & Padaccheda (पदच्छेदः)</span>
+            </div>
+            ${anvayaHtml}
+            ${pillsHtml}
+          `;
+          unit.appendChild(wsBox);
+        }
+
+        // 2e. Pāṇinian Prakriyā (On-Demand via Vidyut Live Engine)
+        const prBox = document.createElement('div');
+        prBox.className = 'unit-prakriya-block';
+        prBox.style.display = showPrakriya ? 'block' : 'none';
+
+        const versePadasClean = (v.padas || []).join(' ').replace(/"/g, '&quot;');
+        prBox.innerHTML = `
+          <div class="prakriya-ondemand-wrap">
+            <button class="prakriya-fetch-btn font-cinzel" data-verse-num="${v.num}" data-verse-text="${versePadasClean}">
+              <span class="micro-icon">⚙️</span>
+              <span>Compute Pāṇinian Prakriyā for Verse ${v.num} (अष्टाध्यायी)</span>
+              <span class="prakriya-live-tag font-sans">⚡ Vidyut On-Demand</span>
+            </button>
+            <div class="prakriya-results-target" id="prakriya-results-${v.num}"></div>
+          </div>
+        `;
+        unit.appendChild(prBox);
 
         versesStack.appendChild(unit);
 
@@ -845,12 +971,16 @@ const {
     // Apparatus & Transliteration Visibility
     function applyApparatusVisibility() {
       document.querySelectorAll('.unit-iast-box').forEach(el => el.style.display = showIast ? 'block' : 'none');
+      document.querySelectorAll('.unit-word-study-block').forEach(el => el.style.display = showWordStudy ? 'block' : 'none');
+      document.querySelectorAll('.unit-prakriya-block').forEach(el => el.style.display = showPrakriya ? 'block' : 'none');
       document.querySelectorAll('.commentary-block').forEach(el => el.style.display = showCommentary ? 'block' : 'none');
       document.querySelectorAll('.grammar-block').forEach(el => el.style.display = showGrammar ? 'block' : 'none');
       document.querySelectorAll('.meter-block').forEach(el => el.style.display = showMeter ? 'block' : 'none');
       document.querySelectorAll('.variants-block').forEach(el => el.style.display = showVariants ? 'block' : 'none');
 
       toggleIastBtn.classList.toggle('active', showIast);
+      toggleWordStudyBtn?.classList.toggle('active', showWordStudy);
+      togglePrakriyaBtn?.classList.toggle('active', showPrakriya);
       toggleCommentaryBtn.classList.toggle('active', showCommentary);
       toggleGrammarBtn.classList.toggle('active', showGrammar);
       toggleMeterBtn.classList.toggle('active', showMeter);
@@ -957,6 +1087,8 @@ const {
 
       // Toggles
       toggleIastBtn.addEventListener('click', () => { showIast = !showIast; applyApparatusVisibility(); });
+      toggleWordStudyBtn?.addEventListener('click', () => { showWordStudy = !showWordStudy; applyApparatusVisibility(); });
+      togglePrakriyaBtn?.addEventListener('click', () => { showPrakriya = !showPrakriya; applyApparatusVisibility(); });
       toggleCommentaryBtn.addEventListener('click', () => { showCommentary = !showCommentary; applyApparatusVisibility(); });
       toggleGrammarBtn.addEventListener('click', () => { showGrammar = !showGrammar; applyApparatusVisibility(); });
       toggleMeterBtn.addEventListener('click', () => { showMeter = !showMeter; applyApparatusVisibility(); });
@@ -968,6 +1100,142 @@ const {
       });
       decFontBtn.addEventListener('click', () => {
         if (currentFontSizeRem > 0.85) { currentFontSizeRem -= 0.08; applyFontSize(); }
+      });
+
+      // =========================================================================
+      // On-Demand Live Vidyut Prakriyā Controller
+      // =========================================================================
+      const VIDYUT_API_BASE = window.__VIDYUT_API_BASE__ || 'https://screw-dressing-firewire-teachers.trycloudflare.com';
+      const prakriyaCache = new Map();
+
+      async function fetchPrakriyaData(wordOrText) {
+        if (prakriyaCache.has(wordOrText)) return prakriyaCache.get(wordOrText);
+        try {
+          const res = await fetch(`${VIDYUT_API_BASE}/api/prakriya?word=${encodeURIComponent(wordOrText)}`);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+          prakriyaCache.set(wordOrText, data);
+          return data;
+        } catch (e) {
+          console.error("Vidyut Prakriya fetch error:", e);
+          return null;
+        }
+      }
+
+      function renderPrakriyaWordsHtml(wordsList) {
+        if (!wordsList || wordsList.length === 0) {
+          return `<div class="prakriya-empty-msg font-lora">No Pāṇinian derivations found for this text.</div>`;
+        }
+        return wordsList.map(pw => {
+          const derivations = pw.derivations || [];
+          return `
+            <div class="prakriya-word-card">
+              <div class="prakriya-word-header">
+                <div class="word-header-titles">
+                  <span class="pr-word-dev font-devanagari">${pw.surface_dev}</span>
+                  ${pw.surface_iast ? `<span class="pr-word-iast font-lora">${pw.surface_iast}</span>` : ''}
+                  ${pw.lemma_dev ? `<span class="pr-word-lemma font-devanagari">मूल: √ ${pw.lemma_dev}</span>` : ''}
+                </div>
+                <div class="word-header-badges font-sans">
+                  ${pw.meta ? `<span class="pr-badge-meta" title="${pw.meta}">${pw.meta.substring(0, 45)}...</span>` : ''}
+                </div>
+              </div>
+              ${derivations.map((d, dIdx) => `
+                <div class="derivation-block">
+                  ${derivations.length > 1 ? `<div class="derivation-subhead font-cinzel">Option ${dIdx + 1}: ${d.derived_dev}</div>` : ''}
+                  <div class="prakriya-steps-timeline">
+                    ${d.steps.map((st, sIdx) => `
+                      <div class="prakriya-step-row">
+                        <span class="step-num font-mono">${sIdx + 1}</span>
+                        <a href="${st.url}" target="_blank" rel="noopener noreferrer" class="step-sutra-link font-cinzel" title="View rule on ashtadhyayi.com">
+                          Sūtra ${st.code} ↗
+                        </a>
+                        <div class="step-rule-text">
+                          <span class="rule-dev font-devanagari">${st.rule_dev || ''}</span>
+                          ${st.rule_iast ? `<span class="rule-iast font-lora">(${st.rule_iast})</span>` : ''}
+                        </div>
+                        <div class="step-result-arrow font-sans">➔</div>
+                        <div class="step-result-badge font-devanagari">${st.result_dev || st.result_iast || ''}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          `;
+        }).join('');
+      }
+
+      const prakriyaModal = document.getElementById('prakriyaModal');
+      const prakriyaModalBody = document.getElementById('prakriyaModalBody');
+      const closePrakriyaModalBtn = document.getElementById('closePrakriyaModalBtn');
+
+      if (closePrakriyaModalBtn && prakriyaModal) {
+        closePrakriyaModalBtn.addEventListener('click', () => {
+          prakriyaModal.style.display = 'none';
+        });
+        prakriyaModal.addEventListener('click', (e) => {
+          if (e.target === prakriyaModal) prakriyaModal.style.display = 'none';
+        });
+      }
+
+      async function openWordPrakriyaModal(word) {
+        if (!prakriyaModal || !prakriyaModalBody) return;
+        prakriyaModal.style.display = 'flex';
+        prakriyaModalBody.innerHTML = `
+          <div class="modal-loading-state font-cinzel">
+            <span class="spin-icon">⚙️</span>
+            <span>Deriving "${word}" via Aṣṭādhyāyī Sūtras on Vidyut...</span>
+          </div>
+        `;
+        const data = await fetchPrakriyaData(word);
+        if (!data || !data.words || data.words.length === 0) {
+          prakriyaModalBody.innerHTML = `<div class="prakriya-empty-msg font-lora">No Pāṇinian derivations found for "${word}".</div>`;
+          return;
+        }
+        prakriyaModalBody.innerHTML = renderPrakriyaWordsHtml(data.words);
+      }
+
+      // Delegate clicks for on-demand Prakriya
+      document.addEventListener('click', async (e) => {
+        // Verse-level Prakriya fetch button
+        const verseBtn = e.target.closest('.prakriya-fetch-btn');
+        if (verseBtn) {
+          const verseNum = verseBtn.dataset.verseNum;
+          const verseText = verseBtn.dataset.verseText;
+          const target = document.getElementById(`prakriya-results-${verseNum}`);
+          if (!target) return;
+
+          if (target.innerHTML.trim() && target.style.display !== 'none') {
+            target.style.display = 'none';
+            return;
+          }
+          if (target.innerHTML.trim()) {
+            target.style.display = 'block';
+            return;
+          }
+
+          target.style.display = 'block';
+          target.innerHTML = `
+            <div class="prakriya-loading-row font-cinzel">
+              <span class="spin-icon">⚙️</span>
+              <span>Deriving Verse ${verseNum} via Aṣṭādhyāyī Sūtras...</span>
+            </div>
+          `;
+          const data = await fetchPrakriyaData(verseText);
+          if (!data || !data.words || data.words.length === 0) {
+            target.innerHTML = `<div class="prakriya-empty-msg font-lora">No derivations found for Verse ${verseNum}.</div>`;
+            return;
+          }
+          target.innerHTML = renderPrakriyaWordsHtml(data.words);
+        }
+
+        // Word-level pill Prakriya button
+        const pillBtn = e.target.closest('.pill-prakriya-btn');
+        if (pillBtn) {
+          const word = pillBtn.dataset.word;
+          if (word) openWordPrakriyaModal(word);
+        }
       });
     }
 
@@ -2656,4 +2924,567 @@ const {
       padding: 0.2rem 0.65rem;
     }
   }
+
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     WORD ANALYSIS & PADACCHEDA BLOCK
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .unit-word-study-block {
+    margin-top: 1.25rem;
+    padding: 1.1rem 1.35rem;
+    background: #fffdf9;
+    border: 1.5px solid #ebd9c5;
+    border-radius: var(--radius-md);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  }
+
+  .apparatus-micro-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #9a3412;
+    margin-bottom: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid #f1e4d3;
+    padding-bottom: 0.45rem;
+  }
+
+  .anvaya-card {
+    background: #fbf6ee;
+    border-left: 3px solid #c85a17;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+  }
+
+  .anvaya-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #9a3412;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.35rem;
+  }
+
+  .anvaya-text-dev {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #1c1917;
+    font-weight: 500;
+  }
+
+  .anvaya-text-iast {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #57534e;
+    font-style: italic;
+    margin-top: 0.25rem;
+  }
+
+  .word-pills-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .word-study-pill {
+    background: #ffffff;
+    border: 1px solid #e7d8c5;
+    border-radius: var(--radius-sm);
+    padding: 0.55rem 0.75rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 120px;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+  }
+
+  .word-study-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-color: #c85a17;
+  }
+
+  .pill-head {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pill-word {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #7c2d12;
+    line-height: 1.3;
+  }
+
+  .pill-iast {
+    font-size: 0.8rem;
+    color: #78716c;
+    font-style: italic;
+  }
+
+  .pill-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.15rem;
+  }
+
+  .pill-tag {
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    letter-spacing: 0.02em;
+  }
+
+  .pill-tag-root {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+  }
+
+  .pill-tag-pos {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+    text-transform: capitalize;
+  }
+
+  .pill-tag-grammar {
+    background: #f3f4f6;
+    color: #4b5563;
+    border: 1px solid #e5e7eb;
+    font-size: 0.65rem;
+  }
+
+  .pill-meaning {
+    font-size: 0.82rem;
+    color: #292524;
+    line-height: 1.35;
+    margin-top: 0.2rem;
+    border-top: 1px dashed #f1e4d3;
+    padding-top: 0.25rem;
+  }
+
+  .pill-samasa {
+    font-size: 0.75rem;
+    color: #b45309;
+    font-style: italic;
+  }
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+     PĀṆINIAN PRAKRIYĀ BLOCK
+     ═══════════════════════════════════════════════════════════════════════════ */
+  .unit-prakriya-block {
+    margin-top: 1rem;
+    background: #fffcf7;
+    border: 1.5px solid #dec8b0;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  }
+
+  .prakriya-accordion summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 0.85rem 1.25rem;
+    background: #fbf5eb;
+    border-bottom: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background var(--transition-fast);
+  }
+
+  .prakriya-accordion summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .prakriya-accordion summary:hover {
+    background: #f5ebd9;
+  }
+
+  .prakriya-accordion[open] summary {
+    border-bottom-color: #ebd7c2;
+    background: #f7ede0;
+  }
+
+  .prakriya-summary-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #854d0e;
+    letter-spacing: 0.05em;
+  }
+
+  .prakriya-count-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: #fef08a;
+    color: #713f12;
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid #fde047;
+  }
+
+  .accordion-arrow {
+    font-size: 0.9rem;
+    color: #854d0e;
+    transition: transform var(--transition-fast);
+  }
+
+  .prakriya-accordion[open] .accordion-arrow {
+    transform: rotate(180deg);
+  }
+
+  .prakriya-content {
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: #fffdf9;
+  }
+
+  .prakriya-word-card {
+    background: #ffffff;
+    border: 1px solid #ebd9c5;
+    border-radius: var(--radius-sm);
+    padding: 0.85rem 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  }
+
+  .prakriya-word-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    border-bottom: 1px solid #f4e9dc;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .word-header-titles {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .pr-word-dev {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #7c2d12;
+  }
+
+  .pr-word-iast {
+    font-size: 0.9rem;
+    color: #78716c;
+    font-style: italic;
+  }
+
+  .word-header-badges {
+    display: flex;
+    gap: 0.35rem;
+  }
+
+  .pr-badge-kind {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.15rem 0.45rem;
+    border-radius: 3px;
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+  }
+
+  .pr-badge-meta {
+    font-size: 0.68rem;
+    color: #57534e;
+    background: #f5f5f4;
+    padding: 0.15rem 0.45rem;
+    border-radius: 3px;
+    border: 1px solid #e7e5e4;
+  }
+
+  .prakriya-steps-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .prakriya-step-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.82rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 4px;
+    background: #faf7f2;
+    border: 1px solid #f2e7da;
+    flex-wrap: wrap;
+  }
+
+  .step-num {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #a8a29e;
+    min-width: 1.2rem;
+  }
+
+  .step-sutra-link {
+    font-weight: 700;
+    color: #c85a17;
+    text-decoration: none;
+    padding: 0.1rem 0.4rem;
+    background: #fff;
+    border: 1px solid #f97316;
+    border-radius: 3px;
+    white-space: nowrap;
+    transition: all var(--transition-fast);
+  }
+
+  .step-sutra-link:hover {
+    background: #c85a17;
+    color: #ffffff;
+  }
+
+  .step-rule-text {
+    flex: 1;
+    min-width: 160px;
+  }
+
+  .rule-dev {
+    font-weight: 600;
+    color: #1c1917;
+  }
+
+  .rule-iast {
+    color: #78716c;
+    font-size: 0.78rem;
+    margin-left: 0.35rem;
+  }
+
+  .step-result-arrow {
+    color: #d97706;
+    font-weight: 700;
+  }
+
+  .step-result-badge {
+    background: #ffffff;
+    border: 1px solid #e7d8c5;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    font-weight: 600;
+    color: #9a3412;
+  }
+
+  /* =========================================================================
+     ON-DEMAND PRAKRIYA & MODAL DIALOG
+     ========================================================================= */
+  .prakriya-ondemand-wrap {
+    margin-top: 0.75rem;
+    padding: 0.5rem 0;
+  }
+
+  .prakriya-fetch-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 1rem;
+    background: #fffdf9;
+    border: 1.5px solid #e7d8c5;
+    border-radius: var(--radius-sm);
+    color: #8c5807;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: 0 1px 3px rgba(120, 100, 75, 0.05);
+  }
+
+  .prakriya-fetch-btn:hover {
+    background: #fff7ed;
+    border-color: #c85a17;
+    color: #c85a17;
+    box-shadow: 0 2px 6px rgba(200, 90, 23, 0.15);
+  }
+
+  .prakriya-live-tag {
+    font-size: 0.68rem;
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+    padding: 0.1rem 0.45rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    margin-left: 0.35rem;
+  }
+
+  .prakriya-results-target {
+    margin-top: 1rem;
+    display: none;
+  }
+
+  .prakriya-loading-row,
+  .modal-loading-state {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: #fff8f0;
+    border: 1px dashed #fbd38d;
+    border-radius: var(--radius-sm);
+    color: #9c4221;
+    font-size: 0.88rem;
+  }
+
+  .spin-icon {
+    display: inline-block;
+    animation: spinPrakriya 1.8s linear infinite;
+    font-size: 1.1rem;
+  }
+
+  @keyframes spinPrakriya {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .prakriya-empty-msg {
+    padding: 1rem;
+    color: #78716c;
+    font-style: italic;
+    background: #fbf9f6;
+    border-radius: var(--radius-sm);
+    text-align: center;
+  }
+
+  .pill-prakriya-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    background: transparent;
+    border: 1px solid #e2d7c7;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    color: #9a3412;
+    transition: all var(--transition-fast);
+    line-height: 1;
+    margin-left: 0.35rem;
+    vertical-align: middle;
+  }
+
+  .pill-prakriya-btn:hover {
+    background: #ffedd5;
+    border-color: #ea580c;
+    transform: scale(1.15);
+  }
+
+  /* Modal Floating Dialog */
+  .prakriya-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+  }
+
+  .prakriya-modal-dialog {
+    background: #ffffff;
+    border: 1.5px solid #d6c7b2;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 760px;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+  }
+
+  .prakriya-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background: #faf6f0;
+    border-bottom: 1px solid #ebd9c5;
+  }
+
+  .prakriya-modal-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #7c2d12;
+  }
+
+  .prakriya-modal-close {
+    background: transparent;
+    border: none;
+    font-size: 1.25rem;
+    color: #78716c;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    line-height: 1;
+    transition: all var(--transition-fast);
+  }
+
+  .prakriya-modal-close:hover {
+    background: #fee2e2;
+    color: #991b1b;
+  }
+
+  .prakriya-modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .pr-word-lemma {
+    font-size: 0.85rem;
+    color: #c2410c;
+    background: #ffedd5;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+
+  .derivation-block {
+    margin-top: 0.75rem;
+    border-top: 1px dashed #f4e9dc;
+    padding-top: 0.75rem;
+  }
+
+  .derivation-subhead {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #8c5807;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.04em;
+  }
+
 </style>

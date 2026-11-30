@@ -1,0 +1,885 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+  title="Sanskrit Linguistic & Grammar Tools | Pāṇinian Prakriyā, Sandhi & Lexicon | VedāntVāṇī"
+  description="Comprehensive online Sanskrit computational linguistics suite powered by Vidyut and Paninian Astadhyayi: live step-by-step Prakriya derivation, automatic Sandhi Chedaka compound splitting, and the 132,466-term Shankara Bhashya Lexicon."
+>
+  <!-- Hero Section -->
+  <section class="tools-hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="sacred-badge font-cinzel">
+          <span>⚙️</span> व्याकरण-उपकरणानि • Computational Sanskrit Grammar Suite
+        </div>
+        <h1 class="hero-title font-cinzel">
+          Sanskrit Linguistic & Grammar Tools
+        </h1>
+        <div class="sanskrit-motto font-devanagari">
+          माहेश्वर-सूत्राणि • पाणिनीय-अष्टाध्यायी • पदच्छेद-सन्धि-शब्दकोश-सहिता
+        </div>
+        <p class="hero-tagline font-lora">
+          Rigorous computational Sanskrit tools powered by the 3,984 sūtras of Maharṣi Pāṇini’s Aṣṭādhyāyī and the high-performance Ambuda Vidyut engine.
+        </p>
+
+        <!-- Tool Selection Tabs -->
+        <div class="tool-tabs-nav font-cinzel">
+          <button class="tool-tab-btn active" data-tab="prakriya">
+            <span class="tab-icon">⚙️</span>
+            <span>Pāṇinian Prakriyā</span>
+          </button>
+          <button class="tool-tab-btn" data-tab="cheda">
+            <span class="tab-icon">🧩</span>
+            <span>Sandhi Chedaka</span>
+          </button>
+          <button class="tool-tab-btn" data-tab="lexicon">
+            <span class="tab-icon">📖</span>
+            <span>Prasthānatrayī Lexicon</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Tools Container -->
+  <main class="container tools-main-area">
+    
+    <!-- 1. PĀṆINIAN PRAKRIYĀ GENERATOR -->
+    <section id="panel-prakriya" class="tool-panel active">
+      <div class="panel-card">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="panel-icon">⚙️</span>
+            <div>
+              <h2 class="panel-title font-cinzel">Pāṇinian Prakriyā Generator (पाणिनीय-प्रक्रिया)</h2>
+              <p class="panel-subtitle font-lora">Live mathematical derivation of any inflected Sanskrit noun (Subanta) or verb (Tiṅanta) via the 3,984 Aṣṭādhyāyī Sūtras.</p>
+            </div>
+          </div>
+          <div class="engine-badge font-sans">
+            <span class="engine-dot"></span>
+            <span>Vidyut 0.4.0 Engine • Sub-millisecond Rust</span>
+          </div>
+        </div>
+
+        <div class="tool-input-row">
+          <div class="input-wrap">
+            <input 
+              type="text" 
+              id="prakriyaInput" 
+              class="sanskrit-input font-devanagari" 
+              placeholder="Enter word (e.g. रामेण, भवति, परिपप्रच्छ, गच्छति)..."
+              value="रामेण"
+            />
+            <button id="prakriyaSubmitBtn" class="tool-action-btn font-cinzel">
+              <span>Derive</span>
+              <span>➔</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Examples -->
+        <div class="quick-chips-row font-sans">
+          <span class="chips-label font-cinzel">Quick Samples:</span>
+          <button class="sample-chip" data-target="prakriya" data-val="रामेण">रामेण (N. Inst. sg)</button>
+          <button class="sample-chip" data-target="prakriya" data-val="भवति">भवति (V. Pres. 3sg)</button>
+          <button class="sample-chip" data-target="prakriya" data-val="परिपप्रच्छ">परिपप्रच्छ (V. Perf. 3sg)</button>
+          <button class="sample-chip" data-target="prakriya" data-val="धर्मात्मा">धर्मात्मा (Comp. Nom)</button>
+          <button class="sample-chip" data-target="prakriya" data-val="गच्छति">गच्छति (V. Pres. 3sg)</button>
+        </div>
+
+        <!-- Results Output Area -->
+        <div id="prakriyaOutput" class="tool-output-box">
+          <div class="output-placeholder font-lora">
+            Enter a Sanskrit word or click a quick sample above to compute its step-by-step Pāṇinian sūtra proof.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SANDHI CHEDAKA SPLITTER -->
+    <section id="panel-cheda" class="tool-panel">
+      <div class="panel-card">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="panel-icon">🧩</span>
+            <div>
+              <h2 class="panel-title font-cinzel">Sandhi Chedaka & Compound Splitter (सन्धि-विच्छेदक)</h2>
+              <p class="panel-subtitle font-lora">Split complex Sanskrit euphonic junctions (Sandhi) and extract root lemmas with grammatical tags.</p>
+            </div>
+          </div>
+          <div class="engine-badge font-sans">
+            <span class="engine-dot"></span>
+            <span>Vidyut Chedaka • Lexicon Graph</span>
+          </div>
+        </div>
+
+        <div class="tool-input-row">
+          <div class="input-wrap">
+            <input 
+              type="text" 
+              id="chedaInput" 
+              class="sanskrit-input font-devanagari" 
+              placeholder="Enter Sanskrit phrase (e.g. तपःस्वाध्यायिरतं तपस्वी वाग्विदां वरम्)..."
+              value="धर्मात्मा सत्यसन्धश्च रामो दाशरथिर्जयी"
+            />
+            <button id="chedaSubmitBtn" class="tool-action-btn font-cinzel">
+              <span>Split Sandhi</span>
+              <span>➔</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="quick-chips-row font-sans">
+          <span class="chips-label font-cinzel">Samples:</span>
+          <button class="sample-chip" data-target="cheda" data-val="धर्मात्मा सत्यसन्धश्च रामो दाशरथिर्जयी">धर्मात्मा सत्यसन्धश्च...</button>
+          <button class="sample-chip" data-target="cheda" data-val="तपःस्वाध्यायिरतं तपस्वी वाग्विदां वरम्">तपःस्वाध्यायिरतं तपस्वी...</button>
+          <button class="sample-chip" data-target="cheda" data-val="विद्वान् कः कः समर्थश्च कश्चैकप्रियदर्शनः">विद्वान् कः कः समर्थश्च...</button>
+        </div>
+
+        <div id="chedaOutput" class="tool-output-box">
+          <div class="output-placeholder font-lora">
+            Enter any Sanskrit sentence, hemistich, or compound word to parse its Sandhi splits.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRASTHĀNATRAYĪ LEXICON -->
+    <section id="panel-lexicon" class="tool-panel">
+      <div class="panel-card lexicon-spotlight-card">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="panel-icon">📖</span>
+            <div>
+              <h2 class="panel-title font-cinzel">Prasthānatrayī Complete Lexicon (प्रस्थानत्रयी शब्दकोश)</h2>
+              <p class="panel-subtitle font-lora">The premier dictionary indexing 132,466 terms across the Upaniṣads, Brahma Sūtras, Bhagavad Gītā, and Ādi Śaṅkarācārya's commentaries.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lexicon-promo-grid">
+          <div class="promo-metric">
+            <span class="metric-num font-cinzel">132,466</span>
+            <span class="metric-label font-sans">Indexed Sanskrit Terms</span>
+          </div>
+          <div class="promo-metric">
+            <span class="metric-num font-cinzel">36,881</span>
+            <span class="metric-label font-sans">Original Mūla Verses & Sūtras</span>
+          </div>
+          <div class="promo-metric">
+            <span class="metric-num font-cinzel">95,585</span>
+            <span class="metric-label font-sans">Śāṅkara Bhāṣya Commentary Terms</span>
+          </div>
+        </div>
+
+        <div class="lexicon-cta-wrap">
+          <a href="/bhashya-dictionary" class="btn-open-lexicon font-cinzel">
+            <span>Open Full Lexicon Explorer</span>
+            <span>➔</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<script is:inline>
+  const VIDYUT_API_BASE = window.__VIDYUT_API_BASE__ || 'https://screw-dressing-firewire-teachers.trycloudflare.com';
+
+  // 1. Tab Switching
+  const tabBtns = document.querySelectorAll('.tool-tab-btn');
+  const panels = document.querySelectorAll('.tool-panel');
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      tabBtns.forEach(b => b.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+
+      btn.classList.add('active');
+      const targetPanel = document.getElementById(`panel-${target}`);
+      if (targetPanel) targetPanel.classList.add('active');
+    });
+  });
+
+  // Handle URL hash navigation (e.g. /tools#prakriya or /tools#cheda)
+  if (window.location.hash) {
+    const hash = window.location.hash.replace('#', '');
+    const matchingBtn = document.querySelector(`.tool-tab-btn[data-tab="${hash}"]`);
+    if (matchingBtn) matchingBtn.click();
+  }
+
+  // 2. Quick Sample Chips
+  document.querySelectorAll('.sample-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const target = chip.dataset.target;
+      const val = chip.dataset.val;
+      if (target === 'prakriya') {
+        const inp = document.getElementById('prakriyaInput');
+        if (inp) { inp.value = val; runPrakriya(val); }
+      } else if (target === 'cheda') {
+        const inp = document.getElementById('chedaInput');
+        if (inp) { inp.value = val; runCheda(val); }
+      }
+    });
+  });
+
+  // 3. Prakriya Runner
+  async function runPrakriya(word) {
+    const outBox = document.getElementById('prakriyaOutput');
+    if (!outBox) return;
+
+    outBox.innerHTML = `
+      <div class="loading-state font-cinzel">
+        <span class="spin-icon">⚙️</span>
+        <span>Consulting 3,984 Aṣṭādhyāyī Sūtras via Vidyut...</span>
+      </div>
+    `;
+
+    try {
+      const res = await fetch(`${VIDYUT_API_BASE}/api/prakriya?word=${encodeURIComponent(word)}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+
+      if (!data.words || data.words.length === 0) {
+        outBox.innerHTML = `
+          <div class="empty-state font-lora">
+            No exact Pāṇinian derivation found for "<strong>${word}</strong>". Please verify the spelling or try uninflected lemma.
+          </div>
+        `;
+        return;
+      }
+
+      let html = `<div class="prakriya-results-wrap">`;
+      html += `
+        <div class="results-header font-cinzel">
+          <span>Found ${data.words.length} morphological parse(s) in ${data.time_ms || 0} ms</span>
+        </div>
+      `;
+
+      data.words.forEach(w => {
+        html += `
+          <div class="prakriya-word-card">
+            <div class="pr-card-head">
+              <div class="pr-card-title">
+                <span class="dev font-devanagari">${w.surface_dev}</span>
+                <span class="iast font-lora">${w.surface_iast}</span>
+                ${w.lemma_dev ? `<span class="lemma-tag font-devanagari">मूल: √ ${w.lemma_dev} (${w.lemma_iast})</span>` : ''}
+              </div>
+              <div class="pr-card-meta font-mono">${w.meta || ''}</div>
+            </div>
+        `;
+
+        if (w.derivations && w.derivations.length > 0) {
+          w.derivations.forEach((d, dIdx) => {
+            html += `
+              <div class="derivation-block">
+                <div class="derivation-lead font-cinzel">
+                  <span>Derivation #${dIdx + 1}: ${d.derived_dev} (${d.derived_iast}) • ${d.steps.length} Steps</span>
+                </div>
+                <div class="steps-timeline">
+                  ${d.steps.map((s, sIdx) => `
+                    <div class="step-row">
+                      <span class="step-idx font-mono">${sIdx + 1}</span>
+                      <a href="${s.url}" target="_blank" rel="noopener noreferrer" class="step-sutra-link font-cinzel">
+                        Sūtra ${s.code} ↗
+                      </a>
+                      <div class="step-rule-name">
+                        <strong class="font-devanagari">${s.rule_dev}</strong>
+                        ${s.rule_iast ? `<span class="font-lora">(${s.rule_iast})</span>` : ''}
+                      </div>
+                      <span class="step-arrow">➔</span>
+                      <span class="step-result font-devanagari">${s.result_dev || s.result_iast}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            `;
+          });
+        } else {
+          html += `<div class="no-steps font-lora">Morphological tags matched, but step history is not indexed.</div>`;
+        }
+
+        html += `</div>`;
+      });
+
+      html += `</div>`;
+      outBox.innerHTML = html;
+
+    } catch (err) {
+      outBox.innerHTML = `
+        <div class="error-state font-lora">
+          <p>⚠️ Unable to reach the Vidyut Prakriyā Engine (${err.message}).</p>
+          <small>Make sure the backend is active at <code>${VIDYUT_API_BASE}</code>.</small>
+        </div>
+      `;
+    }
+  }
+
+  // 4. Cheda Runner
+  async function runCheda(text) {
+    const outBox = document.getElementById('chedaOutput');
+    if (!outBox) return;
+
+    outBox.innerHTML = `
+      <div class="loading-state font-cinzel">
+        <span class="spin-icon">🧩</span>
+        <span>Splitting Sandhi compounds...</span>
+      </div>
+    `;
+
+    try {
+      const res = await fetch(`${VIDYUT_API_BASE}/api/cheda?text=${encodeURIComponent(text)}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+
+      if (!data.tokens || data.tokens.length === 0) {
+        outBox.innerHTML = `<div class="empty-state font-lora">No splits identified.</div>`;
+        return;
+      }
+
+      let html = `<div class="cheda-results-wrap">`;
+      html += `
+        <div class="results-header font-cinzel">
+          <span>Segmented into ${data.tokens.length} words in ${data.time_ms || 0} ms</span>
+        </div>
+        <div class="cheda-pills-grid">
+      `;
+
+      data.tokens.forEach(t => {
+        html += `
+          <div class="cheda-word-pill">
+            <div class="pill-head">
+              <span class="pill-dev font-devanagari">${t.word_dev}</span>
+              <span class="pill-iast font-lora">${t.word_iast}</span>
+            </div>
+            ${t.lemma_dev ? `
+              <div class="pill-lemma font-devanagari">
+                <span class="lemma-lbl font-sans">Root:</span> √ ${t.lemma_dev} (${t.lemma_iast})
+              </div>
+            ` : ''}
+            <div class="pill-info font-mono">${t.info}</div>
+          </div>
+        `;
+      });
+
+      html += `</div></div>`;
+      outBox.innerHTML = html;
+
+    } catch (err) {
+      outBox.innerHTML = `
+        <div class="error-state font-lora">
+          <p>⚠️ Unable to reach the Vidyut Chedaka Engine (${err.message}).</p>
+        </div>
+      `;
+    }
+  }
+
+  // Form submit listeners
+  document.getElementById('prakriyaSubmitBtn')?.addEventListener('click', () => {
+    const val = document.getElementById('prakriyaInput')?.value.trim();
+    if (val) runPrakriya(val);
+  });
+  document.getElementById('prakriyaInput')?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      const val = e.target.value.trim();
+      if (val) runPrakriya(val);
+    }
+  });
+
+  document.getElementById('chedaSubmitBtn')?.addEventListener('click', () => {
+    const val = document.getElementById('chedaInput')?.value.trim();
+    if (val) runCheda(val);
+  });
+  document.getElementById('chedaInput')?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      const val = e.target.value.trim();
+      if (val) runCheda(val);
+    }
+  });
+
+  // Run initial default
+  runPrakriya('रामेण');
+</script>
+
+<style>
+  .tools-hero {
+    padding: 3.5rem 0 2rem;
+    text-align: center;
+    background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .sacred-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 1rem;
+    background: rgba(242, 111, 34, 0.08);
+    border: 1px solid rgba(242, 111, 34, 0.25);
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    color: var(--saffron);
+    letter-spacing: 0.06em;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+  }
+
+  .sanskrit-motto {
+    font-size: 1.1rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  .hero-tagline {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+    max-width: 680px;
+    margin: 0 auto 2.25rem;
+    line-height: 1.6;
+  }
+
+  /* Tabs Nav */
+  .tool-tabs-nav {
+    display: inline-flex;
+    background: var(--bg-surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.35rem;
+    gap: 0.35rem;
+  }
+
+  .tool-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.4rem;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .tool-tab-btn:hover {
+    color: var(--text-primary);
+  }
+
+  .tool-tab-btn.active {
+    background: var(--saffron);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(242, 111, 34, 0.3);
+  }
+
+  /* Tool Panels */
+  .tools-main-area {
+    margin-top: 2.5rem;
+    margin-bottom: 5rem;
+  }
+
+  .tool-panel {
+    display: none;
+  }
+
+  .tool-panel.active {
+    display: block;
+    animation: fadeIn 0.25s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .panel-card {
+    background: var(--bg-surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .panel-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .panel-icon {
+    font-size: 2rem;
+  }
+
+  .panel-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+  }
+
+  .panel-subtitle {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+
+  .engine-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    background: rgba(34, 197, 94, 0.08);
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    font-size: 0.75rem;
+    color: #4ade80;
+  }
+
+  .engine-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 6px #4ade80;
+  }
+
+  /* Inputs */
+  .tool-input-row {
+    margin-bottom: 1rem;
+  }
+
+  .input-wrap {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 720px;
+  }
+
+  .sanskrit-input {
+    flex: 1;
+    padding: 0.85rem 1.25rem;
+    background: var(--bg-app);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    outline: none;
+    transition: border-color var(--transition-fast);
+  }
+
+  .sanskrit-input:focus {
+    border-color: var(--saffron);
+  }
+
+  .tool-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 1.75rem;
+    background: var(--saffron);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background var(--transition-fast);
+  }
+
+  .tool-action-btn:hover {
+    background: var(--saffron-hover);
+  }
+
+  /* Quick Chips */
+  .quick-chips-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .chips-label {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+  }
+
+  .sample-chip {
+    padding: 0.25rem 0.75rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .sample-chip:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* Output Area */
+  .tool-output-box {
+    background: var(--bg-app);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.75rem;
+    min-height: 200px;
+  }
+
+  .output-placeholder, .loading-state, .empty-state, .error-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: var(--text-muted);
+  }
+
+  .loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--gold);
+    font-size: 1rem;
+  }
+
+  .spin-icon {
+    font-size: 2rem;
+    animation: spin 2s linear infinite;
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Prakriya Card Results */
+  .prakriya-word-card {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .pr-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .pr-card-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+
+  .pr-card-title .dev {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .pr-card-title .iast {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+  }
+
+  .lemma-tag {
+    padding: 0.2rem 0.6rem;
+    background: rgba(242, 111, 34, 0.1);
+    color: var(--saffron);
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+
+  .pr-card-meta {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    max-width: 400px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .derivation-lead {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+  }
+
+  .steps-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .step-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    font-size: 0.88rem;
+  }
+
+  .step-idx {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    min-width: 1.5rem;
+  }
+
+  .step-sutra-link {
+    color: var(--saffron);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    min-width: 5.5rem;
+  }
+
+  .step-sutra-link:hover {
+    text-decoration: underline;
+  }
+
+  .step-rule-name {
+    flex: 1;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+  }
+
+  .step-arrow {
+    color: var(--text-muted);
+  }
+
+  .step-result {
+    font-size: 1rem;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  /* Cheda Results */
+  .cheda-pills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .cheda-word-pill {
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    min-width: 200px;
+    flex: 1;
+  }
+
+  .pill-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .pill-dev {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .pill-iast {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+
+  .pill-lemma {
+    font-size: 0.9rem;
+    color: var(--saffron);
+    margin-bottom: 0.4rem;
+  }
+
+  .pill-info {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  /* Lexicon Spotlight */
+  .lexicon-spotlight-card {
+    text-align: center;
+  }
+
+  .lexicon-promo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2.5rem 0;
+  }
+
+  .promo-metric {
+    padding: 1.5rem;
+    background: var(--bg-surface-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+  }
+
+  .metric-num {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--gold);
+    margin-bottom: 0.25rem;
+  }
+
+  .metric-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .btn-open-lexicon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.85rem 2.5rem;
+    background: var(--saffron);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    transition: background var(--transition-fast);
+  }
+
+  .btn-open-lexicon:hover {
+    background: var(--saffron-hover);
+  }
+</style>

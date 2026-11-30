@@ -11,7 +11,7 @@ const navLinks = [
   { name: 'Itihāsas', href: '/itihasas', id: 'itihasas' },
   { name: 'Purāṇas', href: '/puranas', id: 'puranas' },
   { name: 'Yoga', href: '/yoga', id: 'yoga' },
-  { name: 'Lexicon', href: '/bhashya-dictionary', id: 'dict' },
+  { name: 'Tools', href: '/tools', id: 'tools' },
   { name: 'Library', href: '/scriptures', id: 'scriptures' },
 ];
 ---
@@ -70,6 +70,50 @@ const navLinks = [
                   <div class="sub-divider"></div>
                   <a href="/itihasas" class="sub-menu-link sub-all font-cinzel">
                     <span>Explore Itihāsas Portal →</span>
+                  </a>
+                </div>
+              </div>
+            );
+          }
+
+          if (link.id === 'tools') {
+            return (
+              <div class="nav-dropdown-item-group">
+                <a 
+                  href={link.href} 
+                  class={`nav-item nav-item-has-sub ${isActive ? 'active' : ''}`}
+                >
+                  <span>{link.name}</span>
+                  <span class="nav-caret">▾</span>
+                </a>
+                <div class="nav-sub-menu">
+                  <a href="/tools" class="sub-menu-link">
+                    <span class="sub-icon">🛠️</span>
+                    <div class="sub-info">
+                      <strong class="font-cinzel">Linguistic Tools Suite</strong>
+                      <small>Pāṇinian Grammar & Computational Engines</small>
+                    </div>
+                  </a>
+                  <a href="/bhashya-dictionary" class="sub-menu-link">
+                    <span class="sub-icon">📖</span>
+                    <div class="sub-info">
+                      <strong class="font-cinzel">Prasthānatrayī Lexicon</strong>
+                      <small>132,466 Terms • Mūla & Śāṅkara Bhāṣya</small>
+                    </div>
+                  </a>
+                  <a href="/tools#prakriya" class="sub-menu-link">
+                    <span class="sub-icon">⚙️</span>
+                    <div class="sub-info">
+                      <strong class="font-cinzel">Pāṇinian Prakriyā Generator</strong>
+                      <small>3,984 Aṣṭādhyāyī Sūtras • Vidyut Live</small>
+                    </div>
+                  </a>
+                  <a href="/tools#cheda" class="sub-menu-link">
+                    <span class="sub-icon">🧩</span>
+                    <div class="sub-info">
+                      <strong class="font-cinzel">Sandhi Chedaka Splitter</strong>
+                      <small>Compound Dissolution & Morphological Parse</small>
+                    </div>
                   </a>
                 </div>
               </div>
