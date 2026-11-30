@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pathlib import Path
-import re, time
+import re, time, gc, ctypes, asyncio
 
 from vidyut.prakriya import Vyakarana
 from vidyut.lipi import transliterate, Scheme
@@ -35,8 +35,42 @@ vyakarana = Vyakarana()
 _cheda = None
 _kosha = None
 
+IDLE_TIMEOUT_SECONDS = 15 * 60  # 15 minutes idle threshold
+_last_activity_time = time.time()
+
+def record_activity():
+    global _last_activity_time
+    _last_activity_time = time.time()
+
+def flush_memory():
+    global _cheda, _kosha
+    flushed = False
+    if _cheda is not None or _kosha is not None:
+        _cheda = None
+        _kosha = None
+        gc.collect()
+        try:
+            libc = ctypes.CDLL("libc.so.6")
+            libc.malloc_trim(0)
+        except Exception:
+            pass
+        flushed = True
+    return flushed
+
+@app.on_event("startup")
+async def startup_event():
+    async def idle_cleanup_watchdog():
+        while True:
+            await asyncio.sleep(60)
+            idle_time = time.time() - _last_activity_time
+            if idle_time >= IDLE_TIMEOUT_SECONDS and (_cheda is not None or _kosha is not None):
+                flush_memory()
+                print(f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] Auto-flushed inactive modules from RAM. Idle: {round(idle_time/60, 1)}m. RAM: {get_rss_mb()} MB", flush=True)
+    asyncio.create_task(idle_cleanup_watchdog())
+
 def get_cheda_engine():
     global _cheda
+    record_activity()
     if _cheda is None:
         from vidyut.cheda import Chedaka
         _cheda = Chedaka(DATA_DIR)
@@ -44,6 +78,7 @@ def get_cheda_engine():
 
 def get_kosha_engine():
     global _kosha
+    record_activity()
     if _kosha is None:
         from vidyut.kosha import Kosha
         _kosha = Kosha(DATA_DIR / "kosha")
@@ -113,11 +148,24 @@ def health():
         "engine": "vidyut-prakriya-0.4.0",
         "ram_rss_mb": get_rss_mb(),
         "cheda_loaded": _cheda is not None,
+        "kosha_loaded": _kosha is not None,
+        "idle_minutes": round((time.time() - _last_activity_time) / 60, 2),
+        "auto_flush_timeout_min": round(IDLE_TIMEOUT_SECONDS / 60, 1)
+    }
+
+@app.get("/api/flush")
+def trigger_flush():
+    flushed = flush_memory()
+    return {
+        "flushed": flushed,
+        "ram_rss_mb": get_rss_mb(),
+        "cheda_loaded": _cheda is not None,
         "kosha_loaded": _kosha is not None
     }
 
 @app.get("/api/prakriya")
 def get_prakriya(word: str = Query(..., description="Sanskrit word in Devanagari, IAST, or SLP1")):
+    record_activity()
     t0 = time.time()
     slp_text = clean_input_to_slp(word)
     if not slp_text:
@@ -168,6 +216,7 @@ def get_prakriya(word: str = Query(..., description="Sanskrit word in Devanagari
 
 @app.get("/api/cheda")
 def get_cheda(text: str = Query(..., description="Sanskrit hemistich or sentence to split")):
+    record_activity()
     t0 = time.time()
     slp_text = clean_input_to_slp(text)
     if not slp_text:
@@ -198,6 +247,7 @@ def get_cheda(text: str = Query(..., description="Sanskrit hemistich or sentence
 
 @app.get("/api/kosha")
 def get_kosha(word: str = Query(..., description="Root or word to search in Kosha")):
+    record_activity()
     t0 = time.time()
     slp_text = clean_input_to_slp(word)
     if not slp_text:
