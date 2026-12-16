@@ -65,6 +65,29 @@ Every single one of the 29 scriptures has its own dedicated static route:
 
 ---
 
+## 🤖 AI Agent Integration (MCP Server & Skill)
+
+VedāntVāṇī includes an MCP server and an agent skill file for querying any verse, chapter, or keyword across all scriptures (`public/data/` with automatic HTTP fallback to `https://vedantvani.pages.dev/data`):
+
+- **MCP Server**: [`mcp-server/vedantvani_mcp.py`](mcp-server/vedantvani_mcp.py)
+  - Tools: `list_scriptures`, `get_scripture_info`, `get_verse`, `get_chapter`, `search_verses`
+  - Supports all 3 data layouts: standard chapters, `adhyatma-ramayana` (`kanda`/`sarga`/`events`), and `valmiki-ramayana` (`kanda`/`sarga`).
+  - Client config (`stdio`):
+    ```json
+    {
+      "mcpServers": {
+        "vedantvani": {
+          "command": "/home/anurag/.pyenv/shims/python3",
+          "args": ["/home/anurag/Projects/vedantvani/mcp-server/vedantvani_mcp.py"]
+        }
+      }
+    }
+    ```
+  - Optional env vars: `VEDANTVANI_DATA_DIR`, `VEDANTVANI_BASE_URL`, `VEDANTVANI_HTTP_FALLBACK=0`
+- **Agent Skill**: [`skills/vedantvani/SKILL.md`](skills/vedantvani/SKILL.md) — ready-to-upload skill definition with the full scripture catalog and JSON fetch patterns.
+
+---
+
 ## 🛠️ Local Development & Build
 
 This project is built with **Astro v5** and can be run using Bun, Node, or npm:
